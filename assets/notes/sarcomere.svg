@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" role="img">
+<title>Labelled sarcomere with Z-discs, actin and myosin filaments</title>
+<rect width="760" height="280" rx="18" fill="#f3f8ff"/>
+<g font-family="system-ui,sans-serif" fill="#172f47" text-anchor="middle" font-size="21">
+<text x="380" y="37">One sarcomere runs from Z-disc to Z-disc</text>
+<text x="85" y="76">Z-disc</text><text x="675" y="76">Z-disc</text><text x="380" y="74">M-line</text>
+<text x="168" y="222">Thin filament · actin</text><text x="525" y="222">Thick filament · myosin</text>
+<text x="380" y="260" font-size="18">Actin slides toward the middle during contraction</text>
+</g>
+<g stroke="#416789" stroke-width="2" fill="none"><path d="M380 82v28M168 194v14M525 160v49"/></g>
+<g stroke="#426881" stroke-width="7"><path d="M85 88v108M675 88v108"/></g>
+<g stroke="#4d87bc" stroke-width="7" stroke-linecap="round"><path d="M90 105h220M90 186h220M670 105H450M670 186H450"/></g>
+<g stroke="#ad6952" stroke-width="9" stroke-linecap="round"><path d="M220 145h320"/></g>
+<g stroke="#ad6952" stroke-width="4" fill="none"><path d="M243 145l-12-24m15 24-14 23m52-23-14-24m14 24-14 23m248-23 13-24m-13 24 13 23m-58-23 14-24m-14 24 14 23"/></g>
+<path d="M380 115v60" fill="none" stroke="#416789" stroke-width="4" stroke-dasharray="5 6"/>
+</svg>

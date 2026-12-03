@@ -1,0 +1,749 @@
+{
+  "lectureUnits": 40,
+  "sections": 179,
+  "files": 105,
+  "fileSummary": [
+    {
+      "path": "Biochemistry/10th Feb - Biochemie_Henningfeld2_2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biochemistry/2"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Biochemistry/11th Feb - Biochemie_Henningfeld3_2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biochemistry/3"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Biochemistry/12th Feb - CVS_BC_VL4_2026_BohnsackK.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biochemistry/4"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Biochemistry/13th Feb  - CVS_BC_VL5_2026_BohnsackK.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biochemistry/5"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Biochemistry/16th Feb - CVS_BC_VL6_2026_BohnsackK.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biochemistry/6"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Biochemistry/17th and 18th Feb - cardiovascular science lecture glucose metabolism_2026small.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biochemistry/7",
+        "#notes/Biochemistry/8"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Biochemistry/19th Feb - CVS_BC_VL9_2026_BohnsackK.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biochemistry/9"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Biochemistry/9th Feb - Biochemie_Henningfeld1_2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biochemistry/1"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Biochemistry/Summary notes (Self addition pending).docx",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "CVS_Modul102_WS25_26_finalized-11.xlsx",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biophysics/2",
+        "#notes/Biophysics/3",
+        "#notes/Cell_Biology/8"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell Biology Seminar.pptx",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/10th Feb - Lehnart_2026-02-10_Molecular_force_generation_and_muscle_cells-Handout.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/1"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/11th Feb - Mohamed_BA_The_Membrane_system,_endo-exocytosis_and_the_extracellular_Matrix_11.02.2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biophysics/1",
+        "#notes/Cell_Biology/2"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/12th Feb - El_Kenani_MM-_Mohamed_BA_Destructive_cell_processes_Cell_death,_Proteasomes,_Autophagy_12.02.2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/3"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/12th Feb - UPDATED Cell_death_Part_I_ME_12.02.2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/3"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/13th Feb - Xu_Genome_evolve_20250207.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Epigenetics/1"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/18th Feb - Xu_cell_community_epithelial_endothelials.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/4"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/19th Feb - Metabolism_and_Perixsosomes_19.02.26_-upload.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/5"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/2025-02-27_Molecular_force_generation_and_muscle_cells-Titin-Handout.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/2"
+      ],
+      "duplicateOf": "Signal transduction/27th Feb - Molecular_force_generation_and_muscle_cells-Titin-Handout.pdf"
+    },
+    {
+      "path": "Cell biology/2025-03-04_Cyclic_nucleotide_signaling-Handout.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/5"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/20th Feb - Cytoskeleton_and_mechanical_signalling_16.02.24_5.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/6"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/24th Feb - CVS_Immunity_Stud.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/7"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/CVS_Immunity_Stud.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/7"
+      ],
+      "duplicateOf": "Cell biology/24th Feb - CVS_Immunity_Stud.pdf"
+    },
+    {
+      "path": "Cell biology/Cell_death_Part_I_ME_12.02.2026.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/Cytoskeleton_and_mechanical_signalling_16.02.24_5.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/6"
+      ],
+      "duplicateOf": "Cell biology/20th Feb - Cytoskeleton_and_mechanical_signalling_16.02.24_5.pdf"
+    },
+    {
+      "path": "Cell biology/El_Kenani_MM-_Mohamed_BA_Destructive_cell_processes_Cell_death,_Proteasomes,_Autophagy_12.02.2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/3"
+      ],
+      "duplicateOf": "Cell biology/12th Feb - El_Kenani_MM-_Mohamed_BA_Destructive_cell_processes_Cell_death,_Proteasomes,_Autophagy_12.02.2026.pdf"
+    },
+    {
+      "path": "Cell biology/Lecture_Eildermann_Vascular_cells_and_vascular_inflammation_20260309.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/7"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/Lehnart_2026-02-10_Molecular_force_generation_and_muscle_cells-Handout.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/1"
+      ],
+      "duplicateOf": "Cell biology/10th Feb - Lehnart_2026-02-10_Molecular_force_generation_and_muscle_cells-Handout.pdf"
+    },
+    {
+      "path": "Cell biology/Metabolism_and_Perixsosomes_19.02.26_-upload.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/5"
+      ],
+      "duplicateOf": "Cell biology/19th Feb - Metabolism_and_Perixsosomes_19.02.26_-upload.pdf"
+    },
+    {
+      "path": "Cell biology/Mohamed_BA_The_Membrane_system,_endo-exocytosis_and_the_extracellular_Matrix_11.02.2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biophysics/1",
+        "#notes/Cell_Biology/2"
+      ],
+      "duplicateOf": "Cell biology/11th Feb - Mohamed_BA_The_Membrane_system,_endo-exocytosis_and_the_extracellular_Matrix_11.02.2026.pdf"
+    },
+    {
+      "path": "Cell biology/Routing_Slip_M.CVS.102_26.pdf",
+      "status": "timetable or administration",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/Xu_Control_of_Gene_expression.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Epigenetics/5"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Cell biology/Xu_Genome_evolve_20250207.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Epigenetics/1"
+      ],
+      "duplicateOf": "Cell biology/13th Feb - Xu_Genome_evolve_20250207.pdf"
+    },
+    {
+      "path": "Cell biology/Xu_cell_community_epithelial_endothelials.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Epigenetics/20th Feb - Paul_Basic_Sequence_Analyses_20250214.pdf.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Epigenetics/4th march CVS_2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Epigenetics/7"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Epigenetics/Advanced_Analysis_Sequencing_Data_Paul_20260223.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Epigenetics/3"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Epigenetics/Basic_Analysis_Sequencing_Data_Paul_20260220.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Epigenetics/2"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Epigenetics/CVS_2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Epigenetics/7"
+      ],
+      "duplicateOf": "Epigenetics/4th march CVS_2026.pdf"
+    },
+    {
+      "path": "Epigenetics/CVS_Epigenetics_basic_2026_Xiaoying_Tan.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Epigenetics/4"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Epigenetics/CVS_State_of_the_art_Methods_2026_Xiaoying_Tan.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Epigenetics/CVS_State_of_the_art_Methods_2026_Xiaoying_Tan_new.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Epigenetics/6"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Exam Prep/Biochemistry.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Exam Prep/Cell Biology.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Exam Prep/Cheat Sheet.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Exam Prep/Epigenetics.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Exam Prep/MCQ Solving and Explanation Request.pdf",
+      "status": "question source or key",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Exam Prep/Signal Transduction.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "GPCR Plan.docx",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Graded Seminar/Biochemistry/Biochemistry Seminar_BohnsackK.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Graded Seminar/Biochemistry/Seminar_Wai et al/Wai_2015.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Seminar/1"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Graded Seminar/Biochemistry/Seminar_Wai et al/Wai_2015suppl.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Graded Seminar/Cardiomyocyte Proliferation and Heart Failure.docx",
+      "status": "linked",
+      "destinations": [
+        "#notes/Seminar/2"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Graded Seminar/Cell Biology Script.docx",
+      "status": "linked",
+      "destinations": [
+        "#notes/Seminar/2"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Graded Seminar/Cell Biology_Seminar_10Mar26.pptx",
+      "status": "linked",
+      "destinations": [
+        "#notes/Seminar/2"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Graded Seminar/Heart Failure GPCR Pathophysiology and Therapy.docx",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Graded Seminar/Signal Transduction/Reference Gpcr Cardiac Signaling.pptx",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Graded Seminar/Signal Transduction/Seminar_CVS102_2026.docx",
+      "status": "linked",
+      "destinations": [
+        "#notes/Seminar/3"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Laufzettel_M.CVS.102_26.pdf",
+      "status": "timetable or administration",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Master 102 Note File.docx",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Module102_introduction_Xu.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/102 - MCQ Revision.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biophysics/4"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/102 Notes.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/M.CVS.102 — Answer Key-2.pdf",
+      "status": "question source or key",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 1 - Amino Acids and Post-Translational Modifications.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 12 - Biological Membranes and Cellular Transport.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Biophysics/1"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 13 - Biogenesis of Mitochondrial Metabolic Enzymes.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 14 - Secretory Pathway.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 15 - Destructive Cell Processes and Protein Quality Control.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 18 - Destructive Cell Processes and Programmed Cell Death.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 19 - Basic Cardiac Metabolism.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 2 - Protein Structure and Folding.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 20 - Amino Acid Metabolism and Nitrogen Handling.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 21 - Amino Acid Metabolism in Cardiovascular Sciences.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 22 - Lipid Metabolism in Cardiovascular Sciences.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 24 - GPCR Signaling.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 25 - Receptor Kinases and Kinase Signaling.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 26 - Calcium Signaling and Junctional Complexes.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 27 - Redox Signaling in Cardiovascular Sciences.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 28 - Immunity and Autoimmunity.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 3 - Enzyme Catalysis and Regulation.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 30 - Cardiovascular Development and Stem Cells.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Cell_Biology/8"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 31 - Molecular Motors and Sarcomere Function.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 32 - Junctional Membrane Complexes.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 33 - Titin and the Genetics of Dilated Cardiomyopathy.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 34 - Cardiac Energy Metabolism and Peroxisomes.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 35 - Epigenetics State-of-the-Art Methods.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 37 - Basic Analyses of Sequencing Data.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 4 - Cell Biology, Signal Transduction and Epigenetics.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 5 - Epithelial and Endothelial Cells.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 6 - Genome Evolution and Genetic Variation.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 7 - Control of Gene Expression.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Retake mats/Split Notes/Lecture 8 - Epigenetics.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/2025-02-25_Junctional_complexes_Lehnart-Handout.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/1"
+      ],
+      "duplicateOf": "Signal transduction/27th Feb - Junctional_complexes_Lehnart-Handout.pdf"
+    },
+    {
+      "path": "Signal transduction/27th Feb - Junctional_complexes_Lehnart-Handout.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/1"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/27th Feb - Molecular_force_generation_and_muscle_cells-Titin-Handout.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/2"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/2nd March - CVS_Lecture_Receptor_kinases.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/3"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/CVS_Lecture_Receptor_kinases.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/3"
+      ],
+      "duplicateOf": "Signal transduction/2nd March - CVS_Lecture_Receptor_kinases.pdf"
+    },
+    {
+      "path": "Signal transduction/ChatGPT_GPCR.docx",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/ChatGPT_Redox.docx",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/Lutz_GPCR_2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/4"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/Lutz_Redox_signaling_2026.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/6"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/Module102_introduction_Xu.pdf",
+      "status": "in source inventory",
+      "destinations": [],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/WNT_lecture_Modul_II_MCVS_2025.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/9"
+      ],
+      "duplicateOf": null
+    },
+    {
+      "path": "Signal transduction/beissbarth20260310SysbioCVS.pdf",
+      "status": "linked",
+      "destinations": [
+        "#notes/Signal_Transduction/8"
+      ],
+      "duplicateOf": null
+    }
+  ],
+  "linkedSources": 52,
+  "supplementUnits": 4,
+  "questionCount": 330
+}

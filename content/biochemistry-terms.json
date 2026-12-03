@@ -1,0 +1,242 @@
+[
+  [
+    "Biochemistry",
+    "pKₐ",
+    "The pH where an ionisable group is half protonated.",
+    "pH below pKₐ holds H."
+  ],
+  [
+    "Biochemistry",
+    "Isoelectric point (pI)",
+    "The pH where a molecule has zero average net charge.",
+    "pI = plus and minus balance."
+  ],
+  [
+    "Biochemistry",
+    "Zwitterion",
+    "A molecule with positive and negative groups at the same time. It can have zero net charge.",
+    "Two opposite charges in one molecule."
+  ],
+  [
+    "Biochemistry",
+    "Isopeptide bond",
+    "An amide link using a side-chain group instead of the usual pair of backbone α-groups.",
+    "Iso means the bond follows a side route."
+  ],
+  [
+    "Biochemistry",
+    "Disulfide",
+    "A covalent sulfur–sulfur bond formed by oxidation of two cysteine thiols.",
+    "Two Cys make an S–S clasp."
+  ],
+  [
+    "Biochemistry",
+    "Post-translational modification (PTM)",
+    "A chemical change to a protein after translation, such as phosphorylation or glycosylation.",
+    "PTMs are tags added after assembly."
+  ],
+  [
+    "Biochemistry",
+    "Ramachandran plot",
+    "A map of allowed φ and ψ backbone angles based mainly on steric geometry.",
+    "Two hinges, one map."
+  ],
+  [
+    "Biochemistry",
+    "Amphipathic helix",
+    "An α-helix with a comparatively polar face and a comparatively nonpolar face.",
+    "One face likes water, one likes lipid."
+  ],
+  [
+    "Biochemistry",
+    "Protein domain",
+    "A compact part of a protein that may fold and carry out a function semi-independently.",
+    "A domain is a module, a motif is a pattern."
+  ],
+  [
+    "Biochemistry",
+    "Chaperonin",
+    "A protein folding machine that encloses some substrates in a protected chamber.",
+    "A quiet room for a protein to fold."
+  ],
+  [
+    "Biochemistry",
+    "Anfinsen experiment",
+    "RNase regained activity after removal of denaturing conditions, supporting sequence-encoded folding.",
+    "The sequence keeps the folding recipe."
+  ],
+  [
+    "Biochemistry",
+    "Activation free energy (ΔG‡)",
+    "The energy barrier between reactants and the transition state.",
+    "Double dagger means climb, not destination."
+  ],
+  [
+    "Biochemistry",
+    "Michaelis constant (Kₘ)",
+    "Substrate concentration at which a Michaelis–Menten enzyme reaches half its maximum rate.",
+    "Kₘ is the halfway substrate concentration."
+  ],
+  [
+    "Biochemistry",
+    "Turnover number (kcat)",
+    "Substrate molecules converted per enzyme active site per unit time at saturation.",
+    "How fast one occupied station works."
+  ],
+  [
+    "Biochemistry",
+    "Catalytic efficiency",
+    "The ratio kcat/Kₘ. It describes enzyme performance at low substrate concentration.",
+    "High speed divided by small substrate need."
+  ],
+  [
+    "Biochemistry",
+    "Zymogen",
+    "An inactive enzyme precursor, often activated by proteolytic cleavage.",
+    "A one-use safety tab."
+  ],
+  [
+    "Biochemistry",
+    "Isozyme",
+    "A distinct enzyme form catalysing the same overall reaction with different properties.",
+    "Same job, different settings."
+  ],
+  [
+    "Biochemistry",
+    "Transamination",
+    "Transfer of an amino group between an amino acid and an α-keto acid, typically using PLP.",
+    "Transfer nitrogen without freeing ammonia."
+  ],
+  [
+    "Biochemistry",
+    "PLP",
+    "Pyridoxal phosphate, a vitamin B₆-derived cofactor used by aminotransferases.",
+    "PLP holds the nitrogen until the next substrate."
+  ],
+  [
+    "Biochemistry",
+    "Anaplerosis",
+    "Reactions that replenish metabolic-cycle intermediates removed for other processes.",
+    "Refill the cycle."
+  ],
+  [
+    "Biochemistry",
+    "Ketogenic amino acid",
+    "An amino acid that yields acetyl-CoA or acetoacetate on breakdown.",
+    "Leu and Lys leave glucose out."
+  ],
+  [
+    "Biochemistry",
+    "Apolipoprotein",
+    "A lipoprotein-associated protein that can package lipids, recruit an enzyme or mediate receptor recognition.",
+    "The address label on a lipid parcel."
+  ],
+  [
+    "Biochemistry",
+    "Lipoprotein lipase (LPL)",
+    "An enzyme that hydrolyses lipoprotein triacylglycerol and releases fatty acids to tissues.",
+    "LPL unloads the circulating fat truck."
+  ],
+  [
+    "Biochemistry",
+    "CPT I",
+    "Carnitine palmitoyltransferase I. Transfers a long-chain acyl group to carnitine at the mitochondrial entrance.",
+    "CPT I puts the cargo onto carnitine."
+  ],
+  [
+    "Biochemistry",
+    "Cardiolipin",
+    "A four-acyl-chain phospholipid enriched in the inner mitochondrial membrane.",
+    "Four tails in the respiratory membrane."
+  ],
+  [
+    "Biochemistry",
+    "Signal recognition particle (SRP)",
+    "A complex that recognises an emerging ER targeting sequence and guides its ribosome to the ER.",
+    "SRP recognises the ER address."
+  ],
+  [
+    "Biochemistry",
+    "KDEL",
+    "A C-terminal retrieval signal on many soluble ER-resident proteins.",
+    "KDEL keeps escaped ER residents in circulation back to the ER."
+  ],
+  [
+    "Biochemistry",
+    "Mannose-6-phosphate (M6P)",
+    "A carbohydrate marker that helps sort soluble lysosomal enzymes.",
+    "M6P mails hydrolases to lysosomes."
+  ],
+  [
+    "Biochemistry",
+    "ERAD",
+    "ER-associated degradation. Misfolded ER proteins can be returned to the cytosol for proteasomal removal.",
+    "Failed ER inspection sends cargo for disposal."
+  ],
+  [
+    "Biochemistry",
+    "SNARE",
+    "A fusion protein that pairs across two membranes and helps draw them together.",
+    "SNAREs zip the membranes together."
+  ],
+  [
+    "Biochemistry",
+    "GLUT4",
+    "An insulin-responsive glucose transporter found in muscle and adipose cells.",
+    "Insulin brings the glucose door to the surface."
+  ],
+  [
+    "Biochemistry",
+    "Cori cycle",
+    "The transfer of lactate carbon from tissues to liver and back as glucose.",
+    "Muscle mails lactate and liver sends glucose."
+  ],
+  [
+    "Biochemistry",
+    "PDH",
+    "Pyruvate dehydrogenase complex. Converts pyruvate to acetyl-CoA, CO₂ and NADH.",
+    "PDH opens the acetyl-CoA gate."
+  ],
+  [
+    "Biochemistry",
+    "Proton-motive force",
+    "The electrochemical proton gradient across a membrane, combining voltage and pH difference.",
+    "Two pressures drive H⁺, voltage and concentration."
+  ],
+  [
+    "Biochemistry",
+    "Uncoupling",
+    "Proton return that bypasses ATP synthase, reducing ATP yield and releasing energy as heat.",
+    "The leak drains the dam without running the turbine."
+  ],
+  [
+    "Biochemistry",
+    "Phosphocreatine",
+    "A rapidly available phosphate reserve used by creatine kinase to regenerate ATP from ADP.",
+    "The charged spare battery at the worksite."
+  ],
+  [
+    "Biochemistry",
+    "TOM",
+    "Translocase of the outer mitochondrial membrane. It admits many mitochondrial protein precursors.",
+    "TOM is the first mitochondrial door."
+  ],
+  [
+    "Biochemistry",
+    "TIM23",
+    "An inner-membrane translocase that handles many precursor proteins with N-terminal presequences.",
+    "TIM23 is the presequence door."
+  ],
+  [
+    "Biochemistry",
+    "Heteroplasmy",
+    "A mixture of different mitochondrial DNA genotypes within a cell, tissue or individual.",
+    "Different copies of the mitochondrial instruction card."
+  ],
+  [
+    "Biochemistry",
+    "OPA1",
+    "An inner-membrane dynamin-related protein involved in mitochondrial fusion and crista organisation.",
+    "Long OPA1 helps the inner membranes join."
+  ]
+]

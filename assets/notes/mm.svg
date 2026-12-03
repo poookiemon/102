@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" role="img">
+<title>Velocity plotted against substrate, showing Vmax and Km</title>
+<rect width="760" height="280" rx="18" fill="#f3f8ff"/>
+<g stroke="#416789" stroke-width="2" fill="none"><path d="M100 38v185h588"/><path d="M101 68h570m-570 77h118v78" stroke-dasharray="5 5"/></g>
+<path d="M100 223 C140 178 165 159 219 145 C324 108 497 88 660 82" fill="none" stroke="#0a7a5b" stroke-width="5"/>
+<circle cx="219" cy="145" r="6" fill="#0a7a5b"/>
+<g font-family="system-ui,sans-serif" fill="#172f47" font-size="18">
+<text x="20" y="33">Rate</text><text x="41" y="70">Vmax</text><text x="16" y="149">½ Vmax</text><text x="200" y="249">Km</text><text x="490" y="255">Substrate concentration [S]</text>
+</g></svg>

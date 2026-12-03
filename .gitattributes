@@ -1,0 +1,5 @@
+*.pdf binary
+*.sqlite binary
+*.anki2 binary
+*.apkg binary
+*.wasm binary

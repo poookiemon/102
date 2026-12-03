@@ -1,0 +1,1075 @@
+[
+  {
+    "topic": "Biochemistry",
+    "title": "Amino acids and post-translational modifications",
+    "source": "Biochemistry/9th Feb - Biochemie_Henningfeld1_2026.pdf",
+    "dates": "9 February 2026",
+    "sections": [
+      {
+        "heading": "Water and noncovalent interactions",
+        "pages": "7–16",
+        "intro": "Protein structure depends on how its atoms interact with each other and with water.",
+        "steps": [
+          "Opposite charges attract, but water and dissolved ions screen electrostatic interactions. A salt bridge is strongest when its environment does not strongly compete for the same charges.",
+          "Hydrogen bonds are directional. A donor supplies a hydrogen attached to an electronegative atom and an acceptor supplies a lone pair. A peptide N–H can donate to a backbone carbonyl.",
+          "Van der Waals contacts reward close shape matching at the right distance. Nonpolar side chains tend to cluster in water because doing so reduces the amount of ordered water around them.",
+          "Several individually weak contacts can make one binding interaction specific and strong."
+        ],
+        "points": [
+          "Ionic = opposite charges; H-bond = donor and acceptor; van der Waals = close fit.",
+          "Hydrophobic clustering reduces exposed nonpolar area and releases ordered water."
+        ],
+        "cue": "Water pushes the waxy pieces together."
+      },
+      {
+        "heading": "Amino acid structure and side-chain classes",
+        "pages": "17–30",
+        "intro": "The same backbone can create very different proteins because each side chain changes the local chemistry.",
+        "steps": [
+          "An α-amino acid has an α-carbon bonded to an amino group, a carboxyl group, H and a side chain. Glycine has two hydrogens and is achiral. Ribosomes typically use L-amino acids.",
+          "Aliphatic hydrophobic residues favour buried environments. Aromatic residues can stack or absorb ultraviolet light. Tryptophan dominates many A₂₈₀ readings, with tyrosine also contributing.",
+          "Serine, threonine and asparagine are examples of polar uncharged residues. Asp and Glu usually carry negative charge at physiological pH. Lys and Arg are usually positively charged. Histidine is especially sensitive to its microenvironment.",
+          "Two cysteine thiols can oxidise to one disulfide, called cystine. The bond is covalent and can be reversed by reduction."
+        ],
+        "points": [
+          "Gly is achiral; Pro restricts backbone geometry.",
+          "Acidic: D/E. Basic: K/R/H, with His conditionally protonated.",
+          "Cys pair ⇌ disulfide. A₂₈₀ mostly reflects Trp and Tyr."
+        ],
+        "cue": "DE are acidic; KR carry positive charge; H can flip."
+      },
+      {
+        "heading": "Protonation, buffering and isoelectric point",
+        "pages": "31–38",
+        "intro": "Changing pH changes charge, which affects binding, migration and catalytic behaviour.",
+        "steps": [
+          "At low pH, groups retain protons. At high pH, they lose them. For a simple group, pH = pKₐ means equal protonated and deprotonated populations.",
+          "Titrate each ionisable group separately to work out net charge. At the isoelectric point, net charge is zero; the molecule can still contain both positive and negative groups.",
+          "Buffering is strongest near a relevant pKₐ. Nearby charges and solvent exposure can shift that pKₐ, explaining why a histidine in a protein need not titrate exactly like free histidine."
+        ],
+        "points": [
+          "pH < pKₐ favours protonated state; pH > pKₐ favours deprotonated.",
+          "pI = net charge zero; best buffer range near pKₐ."
+        ],
+        "cue": "Below holds H; above gives H.",
+        "diagram": [
+          "Low pH: more protonation",
+          "pH = pKₐ: half protonated",
+          "High pH: more deprotonation"
+        ]
+      },
+      {
+        "heading": "Dietary classes and selenocysteine",
+        "pages": "39–43",
+        "intro": "Being essential describes whether the body can make enough of an amino acid, not whether proteins require it.",
+        "steps": [
+          "Essential amino acids must be supplied by the diet. Some become conditionally essential when the supply from synthesis cannot meet demand.",
+          "Selenocysteine uses specialised translation machinery. Selected UGA codons are read as selenocysteine when the surrounding mRNA and factors support that interpretation.",
+          "Free amino acids also carry nitrogen, supply precursors for transmitters and nucleotides, and contribute carbon to metabolism."
+        ],
+        "points": [
+          "Essential = dietary supply.",
+          "Selenocysteine uses dedicated machinery and context-dependent UGA recoding.",
+          "Free amino acids also make nitrogen carriers and signalling molecules."
+        ],
+        "cue": "Essential is a shopping list."
+      },
+      {
+        "heading": "Peptide bonds, chain direction and cofactors",
+        "pages": "44–49",
+        "intro": "Backbone chemistry gives every protein a common scaffold, while cofactors add reactions that side chains alone may not support.",
+        "steps": [
+          "A peptide bond is the backbone amide linking one residue’s carboxyl group to the next residue’s amino group. The resulting chain is written from N-terminus to C-terminus.",
+          "An isopeptide bond uses a side-chain group instead of the usual pair of α-groups. A lysine ε-amino group is a common example.",
+          "The backbone carbonyl accepts hydrogen bonds and the amide N–H usually donates them. Some proteins use inorganic ions or organic coenzymes. A prosthetic group is tightly associated with the protein."
+        ],
+        "points": [
+          "Peptide chain direction: N → C.",
+          "Isopeptide bond uses a side chain, e.g. lysine ε-NH₂.",
+          "Cofactors assist function; prosthetic groups bind tightly."
+        ],
+        "cue": "N comes first; side-chain linking is iso."
+      },
+      {
+        "heading": "Post-translational modifications and the proteome",
+        "pages": "50–63",
+        "intro": "A single protein sequence can exist in several functional states because its residues can be modified after translation.",
+        "steps": [
+          "Kinases transfer phosphate to selected residues, commonly Ser, Thr or Tyr. Phosphatases remove phosphate. The additional charge can alter activity, binding or location.",
+          "Glycosylation can affect folding, stability, trafficking and recognition. Lys acetylation neutralises its positive charge, while lysine or arginine methylation can create recognition sites for specific readers.",
+          "Lipids attached to proteins can increase membrane association. Hydroxylated proline in collagen stabilises the triple helix. Cleavage can mature a precursor and is generally not reversed by simply removing a tag.",
+          "Mass spectrometry can localise candidate modifications to peptides. Mutating a residue or testing a phospho-specific antibody helps establish what the site does."
+        ],
+        "points": [
+          "PTMs alter charge, interactions, activity, lifetime or address.",
+          "Kinase adds phosphate; phosphatase removes it.",
+          "Glycans affect trafficking; acetyl neutralises Lys; lipid anchors membranes."
+        ],
+        "cue": "PTMs are tags that change where a protein goes or what it does.",
+        "diagram": [
+          "Protein translated",
+          "Chemical group added or residue cleaved",
+          "Activity, binding or location changes"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Biochemistry",
+    "title": "Protein structure and folding",
+    "source": "Biochemistry/10th Feb - Biochemie_Henningfeld2_2026.pdf",
+    "dates": "10 February 2026",
+    "sections": [
+      {
+        "heading": "Primary structure and peptide geometry",
+        "pages": "2–11",
+        "intro": "The linear sequence determines what a chain can fold into, but not every backbone rotation is possible.",
+        "steps": [
+          "Primary structure is the order of residues joined by peptide bonds. Substitution can change function by removing an interaction, adding charge or creating a hydrophobic patch.",
+          "Resonance gives the C–N peptide bond partial double-bond character. It is nearly planar and usually trans. The adjacent φ and ψ bonds retain more freedom.",
+          "A Ramachandran plot maps allowed φ/ψ combinations. Steric clashes exclude much of the plot, with glycine often less restricted and proline more restricted."
+        ],
+        "points": [
+          "Primary = sequence. Peptide bond = planar, usually trans.",
+          "φ/ψ describe allowed backbone rotation. Gly freer; Pro more constrained."
+        ],
+        "cue": "The peptide bond is a flat plate between two hinges."
+      },
+      {
+        "heading": "Secondary structure: helices, sheets and turns",
+        "pages": "12–22",
+        "intro": "Regular backbone hydrogen bonding supports local folds even when side chains vary.",
+        "steps": [
+          "An α-helix is usually right-handed. The carbonyl oxygen of residue i hydrogen-bonds with the N–H of i+4. It has about 3.6 residues per turn; outward side chains can form a polar and a nonpolar face.",
+          "β-sheets join extended strands through backbone hydrogen bonds. Strands may point in the same or opposite directions, and side chains alternate above and below the sheet.",
+          "β-turns reverse chain direction over a short span. Glycine permits tight geometry and proline can support or interrupt local structure depending on position."
+        ],
+        "points": [
+          "α-helix: i → i+4 H bonds, 3.6 residues per turn.",
+          "β-sheet: interstrand H bonds and alternating side chains.",
+          "β-turn reverses direction; Gly and Pro frequently help."
+        ],
+        "cue": "Helix hugs four ahead; sheet stitches strands."
+      },
+      {
+        "heading": "Tertiary structure, motifs, domains and assemblies",
+        "pages": "23–32",
+        "intro": "Proteins use both folded regions within a chain and associations between chains to create functional machines.",
+        "steps": [
+          "Tertiary structure describes the overall fold of one polypeptide, stabilised by noncovalent contacts and, where present, disulfides.",
+          "A motif is a recurring arrangement of structural elements. A domain is a compact unit that often folds or functions semi-independently. The words are not interchangeable.",
+          "Quaternary structure is association between chains, such as the α₂β₂ haemoglobin tetramer. Fibrous proteins typically provide mechanical support; globular proteins often perform catalytic or binding roles."
+        ],
+        "points": [
+          "Tertiary = whole single-chain fold; quaternary = multiple chains.",
+          "Motif = recurring local pattern; domain = compact functional unit."
+        ],
+        "cue": "Four levels: letters, local shapes, whole chain, team."
+      },
+      {
+        "heading": "Collagen and environment-specific folding",
+        "pages": "33–47",
+        "intro": "A stable fold depends on where a protein must operate, from water to membranes to fibrous tissue.",
+        "steps": [
+          "Collagen contains Gly–X–Y repeats. Glycine fits at the restricted centre of the triple helix, and hydroxylated proline contributes stability. Proline hydroxylation requires vitamin C for effective enzyme activity.",
+          "After triple-helix formation and secretion, procollagen propeptides are cleaved. Extracellular crosslinking stabilises the fibril.",
+          "Water-soluble myoglobin buries many nonpolar groups, whereas many transmembrane segments expose nonpolar residues to membrane lipids. Intrinsically disordered regions can gain structure when binding. A predicted structure should be evaluated with confidence and experimental context."
+        ],
+        "points": [
+          "Collagen: Gly every third; hydroxylation uses vitamin C; extracellular processing and crosslinks.",
+          "Globular proteins hide hydrophobes; membrane proteins may expose them to lipid.",
+          "Disordered regions can fold upon binding."
+        ],
+        "cue": "Three collagen strands need tiny glycine at their centre.",
+        "diagram": [
+          "Gly–X–Y strands",
+          "Triple helix",
+          "Propeptide cleavage",
+          "Crosslinked fibril"
+        ]
+      },
+      {
+        "heading": "Folding energetics and the ribonuclease experiment",
+        "pages": "48–59",
+        "intro": "A sequence can contain enough information to specify its fold, though unfolding and refolding depend on the experimental conditions.",
+        "steps": [
+          "Heat, urea and altered pH can disrupt native interactions; a reducing reagent can break disulfides. Denaturation removes native structure without necessarily cutting peptide bonds.",
+          "Anfinsen’s ribonuclease refolded and regained activity after removal of denaturing and reducing conditions. Oxidising an unfolded chain first can trap incorrect disulfides, showing why timing and environment matter.",
+          "Folding does not sample every possible conformation at random. A favourable energy landscape guides a chain through productive intermediates and away from some high-energy alternatives."
+        ],
+        "points": [
+          "Denaturation usually leaves sequence intact.",
+          "RNase refolding supports sequence-encoded structure; wrong disulfides can trap misfolds.",
+          "Energy landscape guides folding rather than exhaustive search."
+        ],
+        "cue": "Sequence is the recipe, solvent is the kitchen."
+      },
+      {
+        "heading": "Chaperones, disulfide editing and misfolding",
+        "pages": "60–78",
+        "intro": "Crowded cells need systems that prevent exposed hydrophobic surfaces from sticking before folding is complete.",
+        "steps": [
+          "Chaperones bind vulnerable folding intermediates, reducing aggregation. Hsp70 uses ATP-regulated binding and release. Chaperonins enclose clients in a protected folding chamber.",
+          "Protein disulfide isomerase reshuffles incorrect disulfides in the secretory pathway. Prolyl isomerases speed cis–trans changes at proline sites.",
+          "Failed folding can expose hydrophobic surfaces that associate with other chains. Some aggregates form β-rich amyloid fibrils rather than normal functional assemblies. Quality control can refold or remove damaged proteins."
+        ],
+        "points": [
+          "Hsp70 shields exposed patches; chaperonin supplies a chamber.",
+          "PDI rearranges disulfides; prolyl isomerase changes cis/trans.",
+          "Misfolding can cause aggregation or degradation."
+        ],
+        "cue": "Shield, reshape, or remove.",
+        "diagram": [
+          "New or unfolded chain",
+          "Chaperone-protected intermediate",
+          "Native fold or quality-control removal"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Biochemistry",
+    "title": "Enzyme catalysis and regulation",
+    "source": "Biochemistry/11th Feb - Biochemie_Henningfeld3_2026.pdf",
+    "dates": "11 February 2026",
+    "sections": [
+      {
+        "heading": "Enzyme classes and reaction chemistry",
+        "pages": "2–16",
+        "intro": "Identify what changes in the reaction to recognise its enzyme class before learning individual names.",
+        "steps": [
+          "Oxidoreductases transfer electrons; transferases move a chemical group between substrates. Hydrolases break bonds by adding water.",
+          "Lyases add or remove groups without hydrolysis or oxidation, often creating or consuming a double bond. Isomerases rearrange atoms within a molecule; ligases join substrates, typically coupled to nucleotide hydrolysis.",
+          "The lecture lists these six classical groups. ATP-dependent pumps can also be classified as translocases in modern nomenclature."
+        ],
+        "points": [
+          "Oxidoreductase: electrons. Transferase: group. Hydrolase: H₂O.",
+          "Lyase: add/remove without hydrolysis. Isomerase: rearrange. Ligase: join."
+        ],
+        "cue": "Electrons, groups, water, double bonds, shuffle, join."
+      },
+      {
+        "heading": "Thermodynamics, coupling and transition states",
+        "pages": "17–28",
+        "intro": "A favourable reaction may be slow. Its direction and its rate depend on different energy quantities.",
+        "steps": [
+          "ΔG describes direction under actual conditions. ΔG°′ is the biochemical standard-state value. Changing the substrate-to-product ratio can make an otherwise unfavourable standard reaction proceed.",
+          "Coupling a reaction to a sufficiently favourable one can make the combined ΔG negative. The reactions must share a mechanism or intermediate for coupling to carry useful work.",
+          "A catalyst lowers the activation barrier ΔG‡ and accelerates approach to equilibrium. It does not change overall ΔG, equilibrium or how much energy can ultimately be obtained."
+        ],
+        "points": [
+          "ΔG → direction; ΔG‡ → rate.",
+          "ΔG = ΔG°′ + RT ln Q. Coupled ΔG values add.",
+          "Catalyst lowers barrier, leaves equilibrium unchanged."
+        ],
+        "cue": "Lower the pass, not the valley.",
+        "diagram": [
+          "Reactants",
+          "Lower enzyme-catalysed transition-state barrier",
+          "Same products and equilibrium"
+        ]
+      },
+      {
+        "heading": "Active-site specificity and catalytic strategies",
+        "pages": "29–46",
+        "intro": "Active sites favour the transition state through geometry and chemistry, then release products so the enzyme can act again.",
+        "steps": [
+          "An active site positions substrates and can change shape after binding. Acid–base groups donate or accept protons, a nucleophile can form a transient covalent intermediate, and metal ions can stabilise charge or orient molecules.",
+          "In trypsin-like serine proteases, histidine activates serine and aspartate helps position and polarise histidine. The oxyanion hole stabilises the tetrahedral intermediate.",
+          "The specificity pocket helps decide which side chain fits, separately from the catalytic triad. An activated water then hydrolyses the acyl-enzyme intermediate, regenerating serine."
+        ],
+        "points": [
+          "Induced fit positions substrates. Acid–base, covalent and metal catalysis lower ΔG‡.",
+          "Ser–His–Asp catalyse; pocket chooses substrate; oxyanion hole stabilises intermediate."
+        ],
+        "cue": "Pocket picks; triad cuts; water resets."
+      },
+      {
+        "heading": "Michaelis–Menten kinetics and plots",
+        "pages": "47–58",
+        "intro": "Initial-rate curves distinguish how fast a saturated enzyme works from how much substrate is needed to approach saturation.",
+        "steps": [
+          "Measure v₀ before product accumulation and substrate depletion matter. With Michaelis–Menten behaviour, v₀ = Vmax[S]/(Kₘ + [S]). At Kₘ, velocity is half of Vmax.",
+          "At low substrate, velocity is approximately proportional to [S]; at high substrate, active sites saturate. Increasing enzyme concentration raises Vmax but need not change Kₘ.",
+          "kcat = Vmax divided by total enzyme concentration; kcat/Kₘ compares low-substrate catalytic efficiency. Kₘ is a kinetic quantity and is not universally equal to a binding dissociation constant.",
+          "A double reciprocal plot has intercepts 1/Vmax and −1/Kₘ on the vertical and horizontal axes. It exaggerates noise at low substrate, so nonlinear fits can be preferable."
+        ],
+        "points": [
+          "[S] = Kₘ → v₀ = Vmax/2.",
+          "Vmax = kcat[E]total; kcat/Kₘ = low-[S] efficiency.",
+          "Lineweaver–Burk: y = 1/Vmax at x=0, x = −1/Kₘ at y=0."
+        ],
+        "cue": "Kₘ is the halfway substrate concentration."
+      },
+      {
+        "heading": "Reversible and mechanism-based inhibition",
+        "pages": "59–66",
+        "intro": "Inhibitor patterns reveal whether excess substrate can overcome inhibition and what enzyme form the inhibitor binds.",
+        "steps": [
+          "Competitive inhibition raises apparent Kₘ and leaves Vmax unchanged. High substrate can outcompete inhibitor. A statin inhibits HMG-CoA reductase by competing at its catalytic site.",
+          "Pure noncompetitive inhibition lowers Vmax without changing Kₘ. Mixed inhibition also changes apparent Kₘ because the inhibitor binds free enzyme and the ES complex with unequal affinities.",
+          "Uncompetitive inhibition binds only the ES complex; apparent Vmax and Kₘ both fall. A mechanism-based inhibitor is processed by the enzyme into an inhibitory species and can trap the active site."
+        ],
+        "points": [
+          "Competitive: Kₘ ↑, Vmax same. Pure noncompetitive: Kₘ same, Vmax ↓.",
+          "Uncompetitive: Kₘ ↓, Vmax ↓. Mixed: Vmax ↓ and Kₘ shifts."
+        ],
+        "cue": "Competition needs more substrate; uncompetitive needs ES."
+      },
+      {
+        "heading": "Allostery, zymogens, isozymes and cofactors",
+        "pages": "67–85",
+        "intro": "Cells regulate enzyme output by changing conformation, modifying proteins and expressing different variants.",
+        "steps": [
+          "Allosteric ligands bind away from the active site and alter activity. Cooperative enzymes can show a sigmoidal response. In feedback inhibition, a downstream product limits an early step.",
+          "Zymogens are inactive precursors activated by proteolytic cleavage, usually an irreversible switch. Reversible phosphorylation can instead be switched in both directions.",
+          "Isozymes perform the same overall reaction but differ in kinetics or regulation. Hepatic glucokinase supports glucose handling when glucose is high, whereas many hexokinases work effectively at lower concentrations.",
+          "Metal ions or organic coenzymes support chemistry. Ribozymes are catalytic RNA and catalytic antibodies are called abzymes."
+        ],
+        "points": [
+          "Allostery changes conformation; feedback limits flux.",
+          "Proteolysis activates zymogens; phosphorylation can reverse.",
+          "Isozymes: same reaction, different settings. Cofactors expand chemistry."
+        ],
+        "cue": "Feedback taps the brakes; cleavage flips a one-way switch."
+      }
+    ]
+  },
+  {
+    "topic": "Biochemistry",
+    "title": "Amino acid metabolism and nitrogen handling",
+    "source": "Biochemistry/12th Feb - CVS_BC_VL4_2026_BohnsackK.pdf",
+    "dates": "12 February 2026",
+    "sections": [
+      {
+        "heading": "Amino acid supply, turnover and dual fates",
+        "pages": "5–13, 45, 59–60",
+        "intro": "Unlike triacylglycerol and glycogen, the body does not keep a dedicated degradable store of surplus amino acids.",
+        "steps": [
+          "Dietary digestion and intracellular protein turnover supply the free amino acid pool. New proteins and compounds such as neurotransmitters and nucleotides draw on this pool.",
+          "Catabolism separates handling of the α-amino group from use of the carbon skeleton. Nitrogen must be reused or safely excreted; the skeleton can enter energy, glucose or ketone production.",
+          "The ubiquitin–proteasome and lysosomal pathways degrade proteins through different routes. Their products may be reused rather than being immediately oxidised."
+        ],
+        "points": [
+          "Pool = diet plus turnover.",
+          "Remove nitrogen safely; use carbon skeleton for synthesis or fuel."
+        ],
+        "cue": "Amino acid = nitrogen package plus carbon fuel."
+      },
+      {
+        "heading": "Transamination, PLP and oxidative deamination",
+        "pages": "13–37",
+        "intro": "Most amino groups are collected onto a few carriers, avoiding free ammonia release at every reaction.",
+        "steps": [
+          "Aminotransferases transfer an α-amino group to an α-keto acid, often α-ketoglutarate, yielding glutamate. ALT couples alanine to pyruvate and AST couples aspartate to oxaloacetate.",
+          "Pyridoxal phosphate (PLP, vitamin B₆ derivative) temporarily accepts the amino group as pyridoxamine phosphate. A second substrate receives it and PLP is regenerated.",
+          "Mitochondrial glutamate dehydrogenase can oxidatively deaminate glutamate to α-ketoglutarate plus ammonium. This is different from transamination, which moves nitrogen without releasing ammonia in the transfer step.",
+          "PLP also supports reactions such as decarboxylation to biogenic amines. The enzyme determines which reaction the cofactor facilitates."
+        ],
+        "points": [
+          "ALT: Ala ↔ pyruvate. AST: Asp ↔ OAA. α-KG ↔ Glu collects N.",
+          "PLP accepts then donates the amino group.",
+          "GDH releases NH₄⁺ from Glu."
+        ],
+        "cue": "ALT gives alanine a lift; AST is aspartate’s shuttle.",
+        "diagram": [
+          "Amino acid donates N",
+          "PLP temporarily carries N",
+          "Glutamate collects N",
+          "GDH can release NH₄⁺"
+        ]
+      },
+      {
+        "heading": "Nitrogen transport: alanine and glutamine",
+        "pages": "38–44",
+        "intro": "Tissues move nitrogen to the liver in forms safer than circulating free ammonia.",
+        "steps": [
+          "Muscle transfers nitrogen to pyruvate to form alanine. Liver ALT returns its carbon skeleton to pyruvate and passes nitrogen to glutamate. Liver-generated glucose can return to muscle.",
+          "Glutamine synthetase adds ammonium to glutamate, using ATP. Glutamine is carried to tissues including liver and kidney, where glutaminase releases its amide nitrogen as ammonium.",
+          "The glucose–alanine cycle couples carbon and nitrogen traffic. The glutamine route can carry an extra nitrogen on its side chain and is particularly important for renal acid handling."
+        ],
+        "points": [
+          "Muscle pyruvate + N → alanine → liver pyruvate + N.",
+          "Glu + NH₄⁺ + ATP → glutamine; glutaminase reverses amidation in recipient tissue."
+        ],
+        "cue": "Alanine mails both carbon and nitrogen; glutamine mails extra nitrogen."
+      },
+      {
+        "heading": "Using amino acids to build nucleotides",
+        "pages": "46–50",
+        "intro": "Amino acid metabolism feeds nucleotide synthesis as well as fuel metabolism.",
+        "steps": [
+          "A nucleoside is a base plus a sugar. A nucleotide adds one or more phosphates. Nucleotides also store chemical energy and serve in signalling and cofactors.",
+          "Purine synthesis builds a ring on a ribose-derived scaffold. Glycine contributes several ring atoms, glutamine contributes nitrogen, and aspartate contributes nitrogen.",
+          "Pyrimidine synthesis makes a ring before attaching it to the ribose-derived scaffold. Aspartate and carbamoyl phosphate join in the pathway."
+        ],
+        "points": [
+          "Base + sugar = nucleoside; + phosphate = nucleotide.",
+          "Purines built on ribose; pyrimidine ring made before attachment.",
+          "Gln, Gly and Asp provide atoms."
+        ],
+        "cue": "Purine builds on the plate; pyrimidine brings a prepared ring."
+      },
+      {
+        "heading": "Urea cycle and renal ammonium",
+        "pages": "51–58",
+        "intro": "Nitrogen needs a safe exit. Liver packages it as urea while kidney ammonium excretion also helps regulate acid balance.",
+        "steps": [
+          "In liver mitochondria, CPS I combines ammonium and bicarbonate to make carbamoyl phosphate, using two ATP and requiring N-acetylglutamate. Ornithine transcarbamylase transfers the group to ornithine, forming citrulline.",
+          "Citrulline enters the cytosol and combines with aspartate. Argininosuccinate splits into arginine and fumarate. Arginase produces urea and regenerates ornithine.",
+          "Urea nitrogen comes from ammonium and aspartate. Each turn uses three ATP molecules but consumes four high-energy phosphate equivalents because one ATP is split to AMP.",
+          "Kidney glutamine breakdown supports NH₄⁺ excretion and new bicarbonate generation, helping manage an acid load."
+        ],
+        "points": [
+          "Mitochondria: CPS I and OTC. Cytosol: citrulline → argininosuccinate → arginine → urea.",
+          "Urea N = NH₄⁺ + Asp; 3 ATP = 4 phosphate equivalents.",
+          "Renal glutamine metabolism supports acid excretion."
+        ],
+        "cue": "One nitrogen arrives free; one arrives from Asp.",
+        "diagram": [
+          "NH₄⁺ + bicarbonate",
+          "Carbamoyl phosphate",
+          "Citrulline leaves mitochondria",
+          "Asp adds second N",
+          "Urea exits; ornithine returns"
+        ]
+      },
+      {
+        "heading": "Carbon skeletons, anaplerosis and organ specialisation",
+        "pages": "59–73",
+        "intro": "Carbon routing determines whether an amino acid can support net glucose production, ketone formation or replenishment of cycle intermediates.",
+        "steps": [
+          "Glucogenic amino acids yield pyruvate or intermediates such as oxaloacetate, α-ketoglutarate, succinyl-CoA or fumarate. Anaplerosis replenishes intermediates withdrawn for biosynthesis.",
+          "Ketogenic amino acids give acetyl-CoA or acetoacetate. Leucine and lysine are exclusively ketogenic. Some amino acids, including isoleucine, have both fates.",
+          "Acetyl-CoA is fuel for the citric acid cycle, but humans cannot turn its two carbons into net glucose. In the fed versus fasted state, muscle, heart and liver route substrates differently.",
+          "Branched-chain amino acids are significantly metabolised outside liver. The heart draws on several fuels and adapts oxidation to supply, workload and disease."
+        ],
+        "points": [
+          "Glucogenic → pyruvate or TCA intermediate. Ketogenic → acetyl-CoA/acetoacetate.",
+          "Leu + Lys only ketogenic. Acetyl-CoA does not yield net glucose.",
+          "Anaplerosis refills TCA pools."
+        ],
+        "cue": "Leu and Lys leave glucose out."
+      }
+    ]
+  },
+  {
+    "topic": "Biochemistry",
+    "title": "Lipid metabolism and lipoproteins",
+    "source": "Biochemistry/13th Feb  - CVS_BC_VL5_2026_BohnsackK.pdf",
+    "dates": "13 February 2026",
+    "sections": [
+      {
+        "heading": "Lipid families and cardiolipin",
+        "pages": "3–10",
+        "intro": "Storage lipids, membrane lipids and signalling lipids solve different problems because their structures differ.",
+        "steps": [
+          "Fatty acids differ in chain length and saturation. Cis double bonds bend chains and usually reduce how tightly they pack. Triacylglycerols esterify three fatty acids to glycerol and store energy without a large water load.",
+          "Glycerophospholipids and sphingolipids have polar and nonpolar parts and form membranes. Cholesterol changes membrane organisation and is a precursor for steroids and bile acids.",
+          "Cardiolipin has four fatty-acyl chains and is enriched in the inner mitochondrial membrane. Its interactions help support respiratory membrane proteins and membrane architecture."
+        ],
+        "points": [
+          "TAG stores fuel. Phospholipids/sphingolipids form membranes.",
+          "Cis unsaturation alters packing. Cholesterol modulates membranes and supplies precursors.",
+          "Cardiolipin: four tails, inner mitochondrial membrane."
+        ],
+        "cue": "Cardiolipin has four anchors in the mitochondrial membrane."
+      },
+      {
+        "heading": "Digestion, absorption and chylomicron transport",
+        "pages": "11–22",
+        "intro": "Lipoproteins make hydrophobic lipid cargo travel through water-rich lymph and plasma.",
+        "steps": [
+          "Bile salts support emulsification and pancreatic lipases hydrolyse dietary lipids. Mixed micelles help deliver products to enterocytes.",
+          "Enterocytes re-esterify absorbed long-chain lipid products and package them with ApoB48 into chylomicrons, which enter lymph before reaching blood.",
+          "Lipoprotein lipase releases fatty acids from circulating triacylglycerol for storage or oxidation. Chylomicron remnants are taken up by the liver."
+        ],
+        "points": [
+          "Dietary fat → micelles → enterocyte → ApoB48 chylomicron → lymph → blood.",
+          "LPL delivers fatty acids; remnant returns to liver."
+        ],
+        "cue": "Chylomicrons ship the meal.",
+        "diagram": [
+          "Dietary TAG",
+          "Micelle to enterocyte",
+          "ApoB48 chylomicron",
+          "LPL delivers fatty acids",
+          "Remnant to liver"
+        ]
+      },
+      {
+        "heading": "Lipoprotein routes and apolipoproteins",
+        "pages": "20–28",
+        "intro": "A lipoprotein’s surface proteins determine where its cargo can be delivered and which enzymes it recruits.",
+        "steps": [
+          "Liver-derived VLDL carries triacylglycerol and is remodelled by lipolysis through IDL toward LDL. LDL is cholesterol-rich and can bind LDL receptors through ApoB100.",
+          "Intestinal ApoB mRNA editing introduces a premature stop to make ApoB48. ApoB100 is the full-length liver form. ApoC-II supports LPL activity and ApoE supports remnant recognition.",
+          "HDL participates in cholesterol efflux and reverse cholesterol transport. ApoA-I helps support LCAT-dependent esterification of cholesterol on HDL."
+        ],
+        "points": [
+          "Chylomicron = gut/ApoB48. VLDL → IDL → LDL = liver/ApoB100.",
+          "ApoC-II activates LPL; ApoE remnant uptake; ApoA-I supports LCAT.",
+          "HDL participates in reverse cholesterol transport."
+        ],
+        "cue": "ApoC-II calls lipase; ApoE takes remnants home."
+      },
+      {
+        "heading": "LDL uptake, cholesterol feedback and atherosclerosis",
+        "pages": "28–40",
+        "intro": "Hepatic LDL clearance and cholesterol synthesis jointly determine the circulating LDL pool.",
+        "steps": [
+          "LDL binds its receptor, enters a clathrin-coated vesicle and dissociates in an acidic endosome. The receptor can recycle while LDL proceeds toward lysosomal processing.",
+          "Low intracellular cholesterol activates SREBP-dependent transcription of genes including LDLR and HMG-CoA reductase. Statins inhibit HMG-CoA reductase and can increase hepatic LDL clearance through compensatory receptor expression.",
+          "Defective receptor-mediated clearance can increase circulating LDL. Retained ApoB-containing particles in the arterial wall contribute to foam-cell and plaque formation over time."
+        ],
+        "points": [
+          "LDL endocytosis → acid release → LDLR recycling; LDL processed in lysosome.",
+          "Low sterol → SREBP → ↑ LDLR and synthesis machinery.",
+          "Statin → ↓ synthesis → compensatory ↑ LDL uptake."
+        ],
+        "cue": "LDL receptor is a reusable delivery dock.",
+        "diagram": [
+          "LDL binds LDLR",
+          "Endocytosis",
+          "Acidic endosome separates cargo",
+          "Receptor returns; cargo is processed"
+        ]
+      },
+      {
+        "heading": "Activation, carnitine shuttle and β-oxidation",
+        "pages": "41–52",
+        "intro": "The mitochondrion shortens fatty acids in repeatable two-carbon steps, capturing both acetyl units and reducing equivalents.",
+        "steps": [
+          "Acyl-CoA synthetase activates a fatty acid using ATP to AMP and pyrophosphate, costing two ATP equivalents. Long-chain acyl groups cross using CPT I, a translocase and CPT II.",
+          "β-oxidation cycles through oxidation, hydration, oxidation and thiolysis. One round yields one FADH₂ and one NADH plus a two-carbon acetyl-CoA and a shorter acyl-CoA.",
+          "Palmitate yields eight acetyl-CoA, seven NADH and seven FADH₂. Under the lecture’s accounting this gives 108 ATP equivalents before activation and approximately 106 net.",
+          "Odd-chain oxidation ends with propionyl-CoA, convertible to succinyl-CoA. Unsaturated substrates require additional processing and typically yield fewer reducing equivalents."
+        ],
+        "points": [
+          "Activation costs 2 ATP equivalents; long chains use carnitine.",
+          "Oxidise → hydrate → oxidise → thiolyse. C16 → 8 acetyl-CoA + 7 NADH + 7 FADH₂.",
+          "Palmitate net ≈106 ATP under lecture assumptions."
+        ],
+        "cue": "O-H-O-T takes off two carbons each round.",
+        "diagram": [
+          "Acyl-CoA formation",
+          "Carnitine shuttle",
+          "Oxidation, hydration, oxidation, thiolysis",
+          "Shorter acyl-CoA + acetyl-CoA"
+        ]
+      },
+      {
+        "heading": "Ketone bodies and tissue fuel choice",
+        "pages": "53–54",
+        "intro": "Ketone production lets liver export fuel when it has more acetyl-CoA than its citric acid cycle can readily process.",
+        "steps": [
+          "When fatty acid oxidation is high and oxaloacetate is recruited for gluconeogenesis, liver can direct acetyl-CoA to acetoacetate and β-hydroxybutyrate. Acetone can form by decarboxylation of acetoacetate.",
+          "Extrahepatic tissues such as heart oxidise ketone bodies back to acetyl-CoA. Liver makes ketones but lacks the usual SCOT pathway needed to use them.",
+          "Ketone use depends on transport, concentration and the metabolic state of the receiving tissue. Ketones are a fuel, whereas excessive uncontrolled accumulation can cause acidosis."
+        ],
+        "points": [
+          "Hepatic acetyl-CoA → acetoacetate / β-hydroxybutyrate.",
+          "Heart can convert ketones to acetyl-CoA; liver lacks SCOT."
+        ],
+        "cue": "Liver ships ketones; heart can burn them."
+      }
+    ]
+  },
+  {
+    "topic": "Biochemistry",
+    "title": "Protein targeting and the secretory pathway",
+    "source": "Biochemistry/16th Feb - CVS_BC_VL6_2026_BohnsackK.pdf",
+    "dates": "16 February 2026",
+    "sections": [
+      {
+        "heading": "Compartment signals and membrane protein topology",
+        "pages": "4–14",
+        "intro": "New proteins require addresses. An address also determines which side of a membrane a domain will face.",
+        "steps": [
+          "Many secreted and membrane proteins begin translation in the cytosol. A hydrophobic ER signal is recognised by signal recognition particle (SRP), which guides the ribosome to the ER receptor and Sec61 translocon.",
+          "Soluble cargo can cross into the ER lumen and lose a cleavable signal peptide. A hydrophobic stop-transfer segment can remain in the bilayer. Internal start-transfer and stop-transfer signals help set the spans and orientation of multipass proteins.",
+          "Peripheral proteins can associate through protein interactions, and lipid-anchored proteins through an attached lipid. Some tail-anchored proteins use post-translational targeting routes because their membrane segment emerges only at the end of translation."
+        ],
+        "points": [
+          "SRP → ER receptor → Sec61. Soluble cargo enters lumen; stop-transfer stays in bilayer.",
+          "Alternate topogenic sequences define multipass topology. Tail anchors can insert after translation."
+        ],
+        "cue": "SRP reads the ER address; Sec61 is the door.",
+        "diagram": [
+          "Hydrophobic signal emerges",
+          "SRP docks ribosome at ER",
+          "Sec61 transfers chain",
+          "Lumen cargo or membrane protein"
+        ]
+      },
+      {
+        "heading": "ER maturation and folding quality control",
+        "pages": "15–26",
+        "intro": "A secretory protein is checked and modified before its active form reaches the right destination.",
+        "steps": [
+          "Proteolysis can remove signal peptides and activate other precursors. The oxidising ER lumen supports disulfides, and protein disulfide isomerase reshuffles incorrect pairings.",
+          "N-linked glycosylation starts in the ER by transferring a preassembled glycan onto an Asn in a suitable Asn–X–Ser/Thr motif. Golgi enzymes then remodel glycans; many O-linked additions are made in the Golgi.",
+          "ER lectin chaperones such as calnexin and calreticulin recognise processing states of N-glycans. A persistently misfolded protein may be retrotranslocated, ubiquitinated and degraded via ER-associated degradation (ERAD).",
+          "Glycans can support trafficking and recognition. In the ABO example, glycosyltransferases add different terminal sugars to the same underlying antigen scaffold."
+        ],
+        "points": [
+          "ER: cleavage, disulfides, N-glycan transfer/quality control.",
+          "Golgi: glycan remodelling and many O-linked additions.",
+          "ERAD: retrotranslocation → ubiquitin → proteasome."
+        ],
+        "cue": "ER checks the fold; Golgi edits the label."
+      },
+      {
+        "heading": "ER retrieval, lysosomal targeting and polarised sorting",
+        "pages": "27–29",
+        "intro": "Cells sort proteins in both directions. A later stop can send escaped residents back to an earlier compartment.",
+        "steps": [
+          "Soluble ER residents with a KDEL retrieval signal can escape to cis-Golgi, bind their retrieval receptor and return in COPI carriers.",
+          "Lysosomal hydrolases receive a mannose-6-phosphate (M6P) marker. M6P receptors sort them from trans-Golgi toward endosomes, where lower pH promotes release.",
+          "Polarised cells use separate delivery routes for apical and basolateral surfaces. Sorting signals and lipid environment help keep those domains functionally distinct."
+        ],
+        "points": [
+          "KDEL → return to ER. M6P → lysosomal enzyme address.",
+          "Apical and basolateral destinations are sorted separately."
+        ],
+        "cue": "KDEL keeps ER residents; M6P mails enzymes to lysosomes."
+      },
+      {
+        "heading": "Endocytosis, receptor recycling and iron uptake",
+        "pages": "30–34",
+        "intro": "A cargo and its receptor can separate after entry, letting the receptor return to the surface.",
+        "steps": [
+          "Adaptors capture cargo in a clathrin-coated pit. Clathrin builds a curved coat and dynamin assists scission of many coated vesicles from the plasma membrane.",
+          "After uncoating, vesicles fuse with early endosomes. Cargo can return by recycling or move toward degradation through later endosomal compartments.",
+          "Transferrin binds its receptor while carrying iron. Acidic endosomes release iron but keep apo-transferrin associated with receptor. At neutral extracellular pH, apo-transferrin dissociates and the receptor is reused."
+        ],
+        "points": [
+          "Clathrin + adaptors select cargo; dynamin scissions.",
+          "Early endosome sorts recycling versus degradation.",
+          "Acid releases iron; neutral pH releases apo-transferrin at surface."
+        ],
+        "cue": "Transferrin unloads iron underground and leaves the dock at the surface.",
+        "diagram": [
+          "Iron–transferrin binds receptor",
+          "Coated uptake",
+          "Acidic endosome unloads iron",
+          "Recycling returns receptor and apo-transferrin"
+        ]
+      },
+      {
+        "heading": "Vesicle coats, Rab identity and SNARE fusion",
+        "pages": "35–39",
+        "intro": "Budding selects cargo, targeting finds the compartment and fusion makes one continuous membrane.",
+        "steps": [
+          "COPII mediates much anterograde exit from ER, COPI supports retrieval and intra-Golgi traffic, and clathrin participates in plasma-membrane uptake and selected trans-Golgi traffic.",
+          "Rab GTPases and tethering proteins promote recognition and docking. Complementary SNAREs assemble across the two membranes, helping pull them together for fusion.",
+          "Lumenal cargo stays topologically outside the cytosol. When a secretory vesicle fuses with plasma membrane, lumenal material becomes extracellular and lumen-facing domains face outward."
+        ],
+        "points": [
+          "COPII forward from ER; COPI back; clathrin selected uptake/TGN routes.",
+          "Rab/tethers dock; SNARE complexes fuse.",
+          "Lumen becomes exterior after exocytosis."
+        ],
+        "cue": "Coat packs, Rab docks, SNARE zips.",
+        "diagram": [
+          "Coat buds carrier",
+          "Rab and tethers recognise target",
+          "SNAREs bring membranes together",
+          "Fusion preserves topology"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Biochemistry",
+    "title": "Cardiac carbohydrate metabolism I: glucose supply, glycogen and glycolysis",
+    "source": "Biochemistry/17th and 18th Feb - cardiovascular science lecture glucose metabolism_2026small.pdf",
+    "dates": "17–18 February 2026 · shared deck, part I",
+    "sections": [
+      {
+        "heading": "Cardiac demand and electron carriers",
+        "pages": "3–8",
+        "intro": "Continuous contraction and ion transport require continuous ATP regeneration, so the heart adjusts its fuel use to demand.",
+        "steps": [
+          "Cardiomyocytes need ATP for myosin and pumps that restore ionic gradients. Fatty acids, carbohydrates and other substrates can all supply reducing equivalents or acetyl-CoA.",
+          "In catabolism, NAD⁺ and FAD accept electrons. NADH and FAD-linked electrons feed respiration when oxygen and mitochondrial capacity support it.",
+          "Recognise the compartments before tracing a pathway. Glycolysis is cytosolic, the citric acid cycle is mostly matrix-based, and respiratory ATP production relies on the inner mitochondrial membrane."
+        ],
+        "points": [
+          "Heart continually regenerates ATP for contraction and pumps.",
+          "NAD⁺/FAD accept electrons. Glycolysis: cytosol; TCA: matrix; OXPHOS: inner membrane."
+        ],
+        "cue": "Split the fuel outside; finish the burn inside mitochondria."
+      },
+      {
+        "heading": "Glucose transport and insulin action",
+        "pages": "9–21",
+        "intro": "Glucose cannot freely cross a lipid bilayer; cells control delivery through transporter identity and location.",
+        "steps": [
+          "Intestinal sodium-coupled uptake can draw on the Na⁺ gradient; glucose then exits toward blood through facilitated transport. GLUTs use concentration gradients and are saturable.",
+          "Tissues express different GLUTs. Basal uptake and regulated uptake need not use the same isoform; GLUT4 recruitment increases insulin-responsive transport in muscle and adipose cells.",
+          "In pancreatic β-cells, greater glucose metabolism increases the ATP/ADP ratio, inhibits KATP channels, depolarises the membrane and promotes Ca²⁺-triggered secretion. Insulin is processed from preproinsulin through proinsulin to insulin and C-peptide.",
+          "Glucagon is released by α-cells and opposes insulin in key hepatic pathways. Glucose-6-phosphatase allows liver to export free glucose, whereas muscle uses its glycogen locally."
+        ],
+        "points": [
+          "Gut: Na⁺-coupled entry and GLUT-mediated exit.",
+          "GLUT4 moves to the surface during insulin signalling.",
+          "β-cell: glucose → ATP↑ → KATP closes → Ca²⁺ entry → insulin."
+        ],
+        "cue": "GLUT4 is a movable glucose door.",
+        "diagram": [
+          "Glucose metabolism raises ATP/ADP",
+          "KATP closes and membrane depolarises",
+          "Ca²⁺ channels open",
+          "Insulin granules fuse"
+        ]
+      },
+      {
+        "heading": "Glycogen synthesis, breakdown and control",
+        "pages": "22–32",
+        "intro": "Branching makes glycogen compact and provides many ends for rapid addition or removal of glucose units.",
+        "steps": [
+          "Glycogen synthase uses UDP-glucose to extend α(1→4) chains. Branching enzyme creates α(1→6) branch points; glycogenin helps initiate a new particle.",
+          "Glycogen phosphorylase releases glucose-1-phosphate from accessible α(1→4) bonds. Debranching enzyme transfers a short chain and hydrolyses the α(1→6) branch, releasing one free glucose.",
+          "Insulin generally favours storage. cAMP–PKA signalling in appropriate tissues activates phosphorylase kinase and favours breakdown. Ca²⁺ can help stimulate phosphorylase kinase in muscle, coupling demand to fuel delivery."
+        ],
+        "points": [
+          "Synthesis: UDP-glucose → α(1→4) extension; branches α(1→6).",
+          "Breakdown: phosphorylase releases G1P; debranching opens branch points.",
+          "Insulin stores; appropriate cAMP/Ca²⁺ signalling favours mobilisation."
+        ],
+        "cue": "Four extends; six forks."
+      },
+      {
+        "heading": "Glycolysis: investment, cleavage and payoff",
+        "pages": "33–46",
+        "intro": "Glycolysis turns one six-carbon glucose into two three-carbon pyruvates and makes a small amount of ATP directly.",
+        "steps": [
+          "Hexokinase and PFK-1 use ATP in the investment phase. Aldolase cleaves fructose-1,6-bisphosphate, and triose phosphate isomerase makes both three-carbon units available as GAP.",
+          "GAP dehydrogenase oxidises GAP and generates NADH. Phosphoglycerate kinase and pyruvate kinase make ATP by substrate-level phosphorylation.",
+          "Per glucose, four ATP are made after two were invested, giving two net ATP, two NADH and two pyruvate. Downstream NAD⁺ regeneration is essential to sustain the oxidation step."
+        ],
+        "points": [
+          "Spend 2 ATP; split into 2 GAP; make 4 ATP and 2 NADH.",
+          "Net per glucose: 2 ATP + 2 NADH + 2 pyruvate."
+        ],
+        "cue": "Spend two, split once, earn four.",
+        "diagram": [
+          "Glucose invests 2 ATP",
+          "Two three-carbon units",
+          "NADH and ATP payoff",
+          "Two pyruvates"
+        ]
+      },
+      {
+        "heading": "Regulating glycolysis and restoring NAD⁺",
+        "pages": "47–61",
+        "intro": "Glycolytic throughput adjusts to energy need, and the pathway stalls if its oxidised cofactor runs out.",
+        "steps": [
+          "Hexokinase, PFK-1 and pyruvate kinase are the main irreversible control points. PFK-1 catalyses the first committed glycolytic step. ATP and citrate can signal high energy; AMP and fructose-2,6-bisphosphate stimulate PFK-1.",
+          "PFK-2/FBPase-2 sets fructose-2,6-bisphosphate. Its response is isoform-dependent; the liver response to glucagon should not be assumed for every muscle or cardiac isoform.",
+          "Lactate dehydrogenase transfers electrons from NADH to pyruvate, yielding lactate and restoring NAD⁺. Lactate can be oxidised by other tissues or returned to liver for gluconeogenesis in the Cori cycle."
+        ],
+        "points": [
+          "Irreversible gates: hexokinase, PFK-1, pyruvate kinase.",
+          "F2,6BP and AMP stimulate PFK-1; ATP/citrate can inhibit.",
+          "LDH regenerates NAD⁺; Cori cycle returns lactate carbon through liver glucose."
+        ],
+        "cue": "Lactate formation returns the NAD⁺ ticket."
+      }
+    ]
+  },
+  {
+    "topic": "Biochemistry",
+    "title": "Cardiac carbohydrate metabolism II: pyruvate, respiration and energy transfer",
+    "source": "Biochemistry/17th and 18th Feb - cardiovascular science lecture glucose metabolism_2026small.pdf",
+    "dates": "17–18 February 2026 · shared deck, part II",
+    "sections": [
+      {
+        "heading": "Pyruvate dehydrogenase: linking glycolysis to the cycle",
+        "pages": "62–68",
+        "intro": "Pyruvate entry into oxidative metabolism depends on whether its carbon is transferred to acetyl-CoA.",
+        "steps": [
+          "In mitochondria, the pyruvate dehydrogenase complex converts pyruvate, CoA and NAD⁺ into acetyl-CoA, CO₂ and NADH. The physiological reaction is strongly forward driven.",
+          "TPP, lipoamide, CoA, FAD and NAD⁺ cooperate in oxidative decarboxylation. PDH kinase phosphorylates and inhibits the complex; PDH phosphatase activates it by dephosphorylation.",
+          "High NADH and acetyl-CoA signal plentiful products and restrain the pathway directly and through regulation. In working muscle, Ca²⁺ can favour phosphatase activity and support fuel oxidation."
+        ],
+        "points": [
+          "Pyruvate → acetyl-CoA + CO₂ + NADH.",
+          "TPP–lipoate–CoA–FAD–NAD⁺.",
+          "PDK turns PDH off; PDP removes phosphate and activates it."
+        ],
+        "cue": "PDH is the one-way gate from pyruvate to acetyl-CoA."
+      },
+      {
+        "heading": "Citric acid cycle outputs and alternative inputs",
+        "pages": "64–69",
+        "intro": "The cycle captures electrons and replenishes its starting acceptor while supporting biosynthesis.",
+        "steps": [
+          "Acetyl-CoA condenses with oxaloacetate to form citrate. Successive oxidation and decarboxylation generate three NADH, one FAD-linked pair of electrons, one GTP-equivalent and two CO₂ per acetyl-CoA.",
+          "Oxaloacetate is regenerated, so it is not a net product of burning acetyl-CoA. Carbon atoms released in an early turn need not be the same ones that just entered.",
+          "Fuel-specific pathways converge at acetyl-CoA or cycle intermediates. Refill reactions such as pyruvate carboxylation support continued cycling when intermediates are withdrawn."
+        ],
+        "points": [
+          "Per acetyl-CoA: 3 NADH, 1 FADH₂-equivalent, 1 GTP, 2 CO₂.",
+          "OAA is regenerated; anaplerosis replaces withdrawn intermediates."
+        ],
+        "cue": "Oxaloacetate takes another lap; the acetyl group pays the toll."
+      },
+      {
+        "heading": "Respiratory chain and routes into ubiquinone",
+        "pages": "70–81",
+        "intro": "Electron entry point affects proton pumping and the ATP yield of a fuel.",
+        "steps": [
+          "Complex I passes electrons from NADH to ubiquinone and pumps protons. Complex II connects succinate oxidation to ubiquinone and does not itself pump protons.",
+          "Ubiquinol carries electrons within the membrane to complex III. Cytochrome c carries them on the outer side of the inner membrane to complex IV, where O₂ is reduced to water.",
+          "Complexes I, III and IV build the gradient. Electrons delivered downstream of I generally support less pumping than NADH entering I. Bound flavins, iron–sulfur centres, hemes and copper centres help transfer electrons."
+        ],
+        "points": [
+          "NADH → I → Q → III → cytochrome c → IV → O₂.",
+          "II feeds Q and does not pump. I/III/IV build proton gradient.",
+          "Skipping I reduces proton pumping."
+        ],
+        "cue": "One, three and four pump; two feeds the queue.",
+        "diagram": [
+          "Complex I or II",
+          "Ubiquinone",
+          "Complex III",
+          "Cytochrome c",
+          "Complex IV makes water"
+        ]
+      },
+      {
+        "heading": "ATP synthase, coupling, inhibitors and uncoupling",
+        "pages": "82–87",
+        "intro": "The proton gradient links respiration to ATP synthesis; breaking that link can leave oxygen consumption high while ATP generation falls.",
+        "steps": [
+          "The F₀ membrane motor conducts protons downhill and drives F₁ conformational changes that synthesise ATP from ADP and phosphate. The electrochemical gradient includes voltage and pH difference.",
+          "Respiratory demand is coupled to availability of ADP and the gradient. Blocking ATP synthase can let the gradient build up and slow further pumping.",
+          "An uncoupler provides a path for proton return without ATP synthase. The gradient collapses, energy is dissipated as heat, and respiration can increase if substrates and oxygen are available. UCP1 is a regulated physiological example."
+        ],
+        "points": [
+          "H⁺ gradient → F₀ rotation → F₁ makes ATP.",
+          "ATP synthase block limits proton return; uncoupling bypasses ATP production.",
+          "Uncoupling: ATP efficiency ↓, heat ↑, O₂ use can ↑."
+        ],
+        "cue": "A leaky dam can spin the river faster without powering the turbine.",
+        "diagram": [
+          "Electron transport pumps protons",
+          "Gradient stores energy",
+          "ATP synthase makes ATP",
+          "Bypass produces heat instead"
+        ]
+      },
+      {
+        "heading": "Phosphocreatine shuttle and local energy buffering",
+        "pages": "88–90",
+        "intro": "ATP demand occurs at specific sites. Phosphocreatine helps transfer and buffer usable energy close to those sites.",
+        "steps": [
+          "Mitochondrial creatine kinase transfers a phosphate from ATP to creatine. Phosphocreatine diffuses to ATP-consuming regions, where cytosolic creatine kinase transfers it back to ADP.",
+          "This rapidly buffers ATP at myofibrils and ion pumps while returning creatine toward the source. It redistributes energy and cannot replace continued metabolic ATP production.",
+          "Changing the phosphocreatine-to-ATP ratio can reveal altered energetic reserve even when bulk ATP remains relatively stable for a time."
+        ],
+        "points": [
+          "Mitochondria charge creatine → PCr. Local CK transfers phosphate to ADP.",
+          "PCr buffers local ATP; oxidation must recharge the shuttle."
+        ],
+        "cue": "Phosphocreatine is the charged spare battery.",
+        "diagram": [
+          "Mitochondrial ATP charges creatine",
+          "Phosphocreatine travels to work site",
+          "Creatine kinase regenerates ATP locally",
+          "Creatine returns"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Biochemistry",
+    "title": "Biogenesis of mitochondrial enzymes and OXPHOS complexes",
+    "source": "Biochemistry/19th Feb - CVS_BC_VL9_2026_BohnsackK.pdf",
+    "dates": "19 February 2026",
+    "sections": [
+      {
+        "heading": "Mitochondrial architecture and localisation assays",
+        "pages": "3–7",
+        "intro": "Protein function often depends on which mitochondrial compartment it occupies, and protection from protease helps distinguish them.",
+        "steps": [
+          "Mitochondria have an outer membrane, intermembrane space, inner membrane and matrix. Inner membrane cristae expand the area available for oxidative phosphorylation.",
+          "In a protease protection assay, an intact outer membrane can shield interior proteins from added protease. After opening the outer membrane, exposed intermembrane-space regions become susceptible while intact inner membrane still protects matrix targets.",
+          "Full lysis exposes all compartments. Marker proteins, a loading control and tests that membranes were opened as intended are necessary for interpreting a protected band."
+        ],
+        "points": [
+          "Intact organelle protects internal cargo; opened outer membrane exposes IMS; full disruption exposes matrix.",
+          "Use known localisation markers and membrane integrity controls."
+        ],
+        "cue": "Open one door at a time to see which proteins become exposed."
+      },
+      {
+        "heading": "Nuclear expression and RNA maturation",
+        "pages": "8–17",
+        "intro": "Most mitochondrial proteins are encoded in the nucleus and translated by cytosolic ribosomes before they reach mitochondria.",
+        "steps": [
+          "RNA polymerase II generates nuclear pre-mRNA. The 5′ cap supports stability and processing. The 3′ end is cleaved and a poly(A) tail added; both ends support export and translation.",
+          "Splicing removes introns and joins exons. Alternative splicing can change the encoded protein, and RNA editing can alter selected bases.",
+          "Cytosolic ribosomes decode the processed mRNA, using aminoacyl-tRNAs to form peptide bonds. The finished or emerging protein’s targeting information directs its destination."
+        ],
+        "points": [
+          "Nuclear gene → pre-mRNA → cap, splice, polyadenylate → export → cytosolic translation.",
+          "Most mitochondrial cargo begins outside the organelle."
+        ],
+        "cue": "Nucleus writes, cytosol translates, mitochondrion imports."
+      },
+      {
+        "heading": "Presequence targeting, TOM–TIM23 and energetics",
+        "pages": "18–23",
+        "intro": "A targeting sequence helps the importer identify mitochondrial cargo before it folds into a large, stable structure.",
+        "steps": [
+          "Often a positively charged amphipathic N-terminal presequence contacts TOM receptors. The chain passes through the TOM outer-membrane pore and can transfer to the TIM23 complex.",
+          "The inner-membrane potential favours movement of a positively charged presequence. A matrix ATP-dependent import motor helps pull difficult cargo through, and matrix processing peptidase can remove the presequence.",
+          "A stop-transfer segment can release some proteins into the inner membrane rather than giving full matrix import. Losing the membrane potential particularly obstructs potential-dependent steps."
+        ],
+        "points": [
+          "Presequence → TOM → TIM23, driven by Δψ and, for matrix import, ATP-dependent motor.",
+          "MPP can cleave signal; stop transfer can retain protein in inner membrane."
+        ],
+        "cue": "TOM is the outer door; TIM23 is the presequence inner door.",
+        "diagram": [
+          "Cytosolic precursor",
+          "TOM outer membrane",
+          "TIM23 + membrane potential",
+          "Matrix import or inner-membrane insertion"
+        ]
+      },
+      {
+        "heading": "Alternative import routes: carriers, β-barrels and oxidative folding",
+        "pages": "24–30",
+        "intro": "Different cargo topologies require different import systems even when they share the first outer-membrane doorway.",
+        "steps": [
+          "Small IMS proteins can pass through TOM and be trapped by oxidative folding supported by the MIA system. New disulfides stabilise the imported form.",
+          "Multi-pass metabolite carriers with internal signals travel through TOM, are shielded by small TIM chaperones in the IMS and insert using TIM22.",
+          "Outer-membrane β-barrel proteins pass through TOM and are assembled by SAM. Tail-anchored and other α-helical outer-membrane proteins can use different insertion pathways."
+        ],
+        "points": [
+          "MIA → IMS oxidative folding. TIM22 → inner-membrane carriers. SAM → outer β-barrels.",
+          "Internal signals distinguish many carrier precursors from cleavable presequences."
+        ],
+        "cue": "23 carries presequences; 22 installs carriers; SAM slots barrels."
+      },
+      {
+        "heading": "Mitochondrial genome and OXPHOS assembly",
+        "pages": "31–38",
+        "intro": "Respiratory complexes combine many nuclear products with a small but essential set of mitochondrially encoded subunits.",
+        "steps": [
+          "Human mtDNA is circular and encodes 13 OXPHOS proteins plus 22 tRNAs and 2 rRNAs. Complex II is entirely nuclear encoded; complexes I, III, IV and V use contributions from both genomes.",
+          "Long mitochondrial transcripts are processed into individual RNAs, often by cleavage around tRNAs. Mitochondrial genetic-code assignments differ from the standard nuclear code at some codons.",
+          "Assembly needs compatible subunits delivered from two expression systems. A defect in import, mtDNA expression or a dedicated assembly factor can lower functional complex levels without deleting the entire organelle."
+        ],
+        "points": [
+          "mtDNA: 13 protein subunits, 22 tRNAs, 2 rRNAs.",
+          "II is nuclear-only; I/III/IV/V have dual origin.",
+          "Mitochondria use polycistronic transcripts and a variant code."
+        ],
+        "cue": "Complex II is the nuclear-only exception."
+      },
+      {
+        "heading": "Mitochondrial translation, tRNA disease and membrane insertion",
+        "pages": "39–43",
+        "intro": "A variant in a mitochondrial tRNA can impair several respiratory complexes together because the same translation system feeds them.",
+        "steps": [
+          "Mitochondrial ribosomes translate mt-mRNAs using locally encoded tRNAs and imported nuclear factors. Several nascent hydrophobic subunits are inserted into the inner membrane as they are made.",
+          "OXA1L supports insertion from the matrix side. Assembly pairs the locally made subunits with imported partners to form functional enzymes.",
+          "Some MELAS-associated variants affect a mitochondrial tRNA and can disrupt translation and energy metabolism. Heteroplasmy and tissue energy demand help explain variability rather than a single uniform phenotype."
+        ],
+        "points": [
+          "Mitoribosome + mt-tRNAs → membrane subunits; OXA1L inserts.",
+          "Imported partners assemble with mtDNA products.",
+          "tRNA defect can affect several complexes; heteroplasmy influences severity."
+        ],
+        "cue": "Two factories build parts for the same respiratory machine.",
+        "diagram": [
+          "Mitochondrial ribosome makes membrane subunits",
+          "OXA1L supports insertion",
+          "Imported nuclear subunits meet local products",
+          "OXPHOS complex assembles"
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Seminar",
+    "title": "Biochemistry seminar: OPA1 processing, mitochondrial dynamics and heart failure",
+    "source": "Graded Seminar/Biochemistry/Seminar_Wai et al/Wai_2015.pdf",
+    "dates": "16 March 2026 · seminar on Wai et al. (2015)",
+    "sections": [
+      {
+        "heading": "OPA1 processing and study design",
+        "pages": "1–3, figures 1 and 3",
+        "intro": "The study tested whether disrupted mitochondrial membrane dynamics can contribute to heart failure, separately from a simple loss of respiratory capacity.",
+        "steps": [
+          "Long OPA1 supports inner-membrane fusion. YME1L and stress-responsive OMA1 produce different short OPA1 forms. Changing this balance can favour mitochondrial fragmentation.",
+          "The authors compared wild-type mice, cardiomyocyte-specific Yme1l deletion and double deletion including Oma1. Cardiomyocyte targeting helps distinguish effects in heart muscle from whole-body deletion.",
+          "In the Yme1l-deficient hearts, the YME1L-dependent short form d was lost and OMA1-associated short forms c and e accumulated. SDHA supports comparison of loading; PRELID1 accumulation is consistent with lost YME1L substrate processing."
+        ],
+        "points": [
+          "YME1L generates short d; OMA1 generates short c/e.",
+          "Cardiac Yme1l deletion → abnormal OPA1 processing and fragmentation.",
+          "SDHA loading control; PRELID1 helps track YME1L activity."
+        ],
+        "cue": "YME1L makes d; OMA1 adds the stress bands.",
+        "diagram": [
+          "YME1L loss",
+          "OMA1 activity becomes prominent",
+          "L-OPA1 falls; short c/e rise",
+          "Mitochondria fragment"
+        ]
+      },
+      {
+        "heading": "Interpreting cardiac phenotypes and tissue stains",
+        "pages": "3–4, figure 2",
+        "intro": "A dilated, poorly emptying ventricle supports a different diagnosis from a thickened ventricle with preserved chamber dimensions.",
+        "steps": [
+          "Longitudinal echocardiography showed enlarged LV internal dimension and reduced ejection fraction. The reported preservation of LV mass does not erase the dilation or impaired pump function.",
+          "Trichrome and Sirius red show fibrotic matrix accumulation. Evans blue entry marks cells with damaged membranes in the study, and circulating cardiac troponin supports myocardial injury.",
+          "Multiple orthogonal endpoints strengthen a disease interpretation. No single stain by itself establishes systolic pump failure or the molecular cause."
+        ],
+        "points": [
+          "DCM pattern: LV cavity ↑ and EF ↓; fibrosis and injury markers support tissue damage.",
+          "Echo measures function; stains report tissue features."
+        ],
+        "cue": "DCM dilates; echocardiography tests emptying."
+      },
+      {
+        "heading": "Metabolic and respiratory readouts answer different questions",
+        "pages": "3–5, figures 2–3",
+        "intro": "Fuel uptake, pathway flux and respiratory capacity are not interchangeable measurements.",
+        "steps": [
+          "FDG PET-CT supported increased cardiac glucose uptake. It did not by itself establish complete oxidation of glucose.",
+          "Extracellular acidification supported a glycolytic change in cells, while metabolic profiling showed lower acylcarnitines and altered substrate handling. Concentrations and acidification are indirect evidence and should be interpreted with the other assays.",
+          "Resting ex-vivo respiration was not substantially depressed during the reported comparison, and assembly profiles did not show a simple global loss of respiratory complexes. These results argue against broad respiratory collapse as the sole explanation."
+        ],
+        "points": [
+          "FDG = glucose handling/uptake, not full oxidation.",
+          "Acidification and metabolites support a fuel shift; enzyme activity and native assembly assays test distinct hypotheses."
+        ],
+        "cue": "Uptake, oxidation and capacity have different meters."
+      },
+      {
+        "heading": "Rescue, causality and model limits",
+        "pages": "4–9, figures 4–6",
+        "intro": "A rescue tests whether a downstream step is necessary for the phenotype in that model, while other rescue routes reveal parallel mechanisms.",
+        "steps": [
+          "Additional Oma1 deletion protected cardiac function and mitochondrial morphology despite persistent loss of YME1L and accumulation of some other substrates. This supports an OMA1-dependent mechanism within the mouse model.",
+          "Changing systemic fuel context also protected cardiac function while fragmentation could persist. The functional phenotype therefore depends on more than a single morphology reading.",
+          "Microscopy establishes the morphology phenotype; molecular measurements, functional assays and independent perturbations are needed to connect it to disease. The study does not justify high-fat dietary treatment for humans."
+        ],
+        "points": [
+          "Oma1 deletion rescues structure and function in the model.",
+          "Metabolic rescue can preserve function despite fragmentation.",
+          "Model intervention is mechanistic evidence, not a human treatment conclusion."
+        ],
+        "cue": "A rescue tests the chain; different rescues can act at different links."
+      }
+    ]
+  }
+]

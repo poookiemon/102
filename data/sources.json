@@ -1,0 +1,31 @@
+[
+  {
+    "file": "102 - MCQ Revision.pdf",
+    "pages": 41,
+    "importedQuestions": 283,
+    "sha256": "bc455f00c0c891a196f58ff6604676c3c827d1647c846e05395fefe2d64f27d0",
+    "reviewRequired": 79
+  },
+  {
+    "file": "M.CVS.102 — Answer Key-2.pdf",
+    "pages": 2,
+    "importedQuestions": 0,
+    "sha256": "3e11d405c6606fc8de343f1883b8d2af4751e241d41a1955dca3452b7431827a",
+    "reviewRequired": 0
+  },
+  {
+    "file": "MCQ Solving and Explanation Request.pdf",
+    "pages": 25,
+    "importedQuestions": 14,
+    "sha256": "669ca6c20d1418ee2c2012a70316fa93757523fec1d172c6e1c5de9316ba572a",
+    "reviewRequired": 6
+  },
+  {
+    "file": "ChatGPT-made · supplementary lecture practice",
+    "pages": null,
+    "importedQuestions": 0,
+    "generatedQuestions": 33,
+    "provenance": "chatgpt",
+    "sha256": "cafbb526c618bab805b15fa10f1d55d91aadbe30758881c0071dcce85569b5ed"
+  }
+]

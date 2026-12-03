@@ -1,0 +1,1356 @@
+[
+  {
+    "topic": "Cell_Biology",
+    "title": "Molecular force generation and muscle cells",
+    "source": "Cell biology/10th Feb - Lehnart_2026-02-10_Molecular_force_generation_and_muscle_cells-Handout.pdf",
+    "sections": [
+      {
+        "heading": "Where active force comes from",
+        "intro": "A muscle cell needs both a molecular machine that uses energy and an ordered structure that transmits force.",
+        "steps": [
+          "Myosin II is the contractile motor in striated muscle. Each molecule has ATPase heads that bind actin, necks that act as lever arms, and a tail that assembles into thick filaments.",
+          "Thick filaments are bipolar. Heads at either end pull oppositely oriented thin filaments towards the middle.",
+          "Heads may be recruited from resting configurations. A super-relaxed head consumes ATP slowly and does not contribute actively to an actin power stroke in that state."
+        ],
+        "points": [
+          "Myosin II head: binds actin and ATP. Neck: lever. Tail: assembly.",
+          "Bipolar thick filament pulls two opposing thin sets inward.",
+          "Resting head availability affects force and ATP turnover."
+        ],
+        "cue": "Head grips, neck swings, tail builds.",
+        "diagram": [
+          "ATP hydrolysis",
+          "Myosin head movement",
+          "Thin filament slides",
+          "Tension"
+        ],
+        "pages": "pp. 1–5, 12"
+      },
+      {
+        "heading": "Sarcomere landmarks and sliding",
+        "intro": "A sarcomere is the repeating contractile unit. Band widths identify what slides and what remains the same length.",
+        "steps": [
+          "Trace from Z disc to Z disc. Z discs anchor thin actin filaments. Thick myosin filaments lie centrally around the M line.",
+          "A band spans the length of thick filaments, including overlap with thin filaments. I band contains thin filaments only; the H zone is thick filaments only.",
+          "During shortening the Z discs approach, overlap increases, and I band and H zone narrow. The length of myosin and actin filaments stays essentially the same, so the A band stays the same length."
+        ],
+        "points": [
+          "Z to Z = sarcomere. M line = centre.",
+          "A band = thick filament length; I = thin only; H = thick only.",
+          "Shortening: Z distance, I, H ↓; A constant."
+        ],
+        "cue": "A band Always stays the same.",
+        "diagram": [
+          "Left Z disc",
+          "Thin filament",
+          "Thick filament / M line",
+          "Thin filament",
+          "Right Z disc"
+        ],
+        "pages": "pp. 13–15"
+      },
+      {
+        "heading": "Cross-bridge cycle and ATP",
+        "intro": "ATP is required to let myosin release actin as well as to support sustained force generation.",
+        "steps": [
+          "ATP binding reduces myosin affinity for actin and detaches the head.",
+          "ATP hydrolysis leaves ADP and phosphate bound and repositions the head. The head can bind at a new position on actin.",
+          "Phosphate release strengthens binding and is coupled to the force-producing stroke. ADP leaves and the head remains strongly attached until another ATP binds.",
+          "Reduced ATP can trap strongly bound actomyosin; it does not simply switch off actin attachment."
+        ],
+        "points": [
+          "ATP binds → detach. Hydrolysis → cock. Pi release → stroke. ADP leaves → tight binding.",
+          "ATP depletion can trap attached heads."
+        ],
+        "cue": "Buy release with ATP; Pi pays for the pull.",
+        "diagram": [
+          "ATP binds / detaches",
+          "ATP hydrolysis / cocks",
+          "Actin binding",
+          "Pi release / power stroke",
+          "ADP release"
+        ],
+        "pages": "pp. 16–17"
+      },
+      {
+        "heading": "Calcium turns the thin filament on",
+        "intro": "Cytosolic calcium controls access to the actin binding sites without replacing ATP in the motor cycle.",
+        "steps": [
+          "When calcium is low, tropomyosin restricts actin–myosin interaction. Troponin T attaches the complex to tropomyosin, I is inhibitory, and C binds calcium.",
+          "Calcium binding to troponin C shifts the regulatory complex so myosin can bind actin.",
+          "When calcium falls, the inhibitory position is restored and active tension declines. Cardiac troponin I and T are also measured in blood as indicators of cardiomyocyte injury. Elevation alone does not identify the cause of injury."
+        ],
+        "points": [
+          "T = tropomyosin tether; I = inhibition; C = Ca²⁺ binding.",
+          "Ca²⁺ exposes myosin sites. Low Ca²⁺ restores inhibition.",
+          "cTnI/cTnT indicate myocardial injury."
+        ],
+        "cue": "C catches calcium, I inhibits, T tethers.",
+        "diagram": [
+          "Ca²⁺ rises",
+          "Troponin C binds Ca²⁺",
+          "Tropomyosin moves",
+          "Cross-bridges form"
+        ],
+        "pages": "pp. 20–26"
+      },
+      {
+        "heading": "Sarcomeric variation and cardiomyopathy",
+        "intro": "A variant can alter force production or transmission. The phenotype depends on the affected protein, variant and context.",
+        "steps": [
+          "MYH7 encodes β-myosin heavy chain, the predominant adult ventricular heavy-chain isoform. Pathogenic variants can affect head movement, force or energetics.",
+          "HCM often presents with wall thickening, myocyte disarray and impaired filling. Physiological exercise-associated hypertrophy is a different response from pathological remodelling.",
+          "DCM shows ventricular dilation and reduced systolic function. MYH7 and thin-filament genes can be implicated in more than one phenotype; the gene name alone does not determine the diagnosis.",
+          "ACTC1 encodes cardiac α-actin. TPM1 encodes α-tropomyosin. Their location helps explain changes in thin-filament regulation or force transmission."
+        ],
+        "points": [
+          "MYH7 → β-myosin. ACTC1 → cardiac α-actin. TPM1 → α-tropomyosin.",
+          "HCM: thickened wall, often filling impairment. DCM: dilated chamber, systolic impairment.",
+          "Different variants in one gene can yield different phenotypes."
+        ],
+        "cue": "HCM adds thickness; DCM adds diameter.",
+        "diagram": [
+          "Variant",
+          "Motor or thin-filament change",
+          "Altered tension / ATP use",
+          "Ventricular remodelling"
+        ],
+        "pages": "pp. 6–11, 18–23"
+      }
+    ],
+    "dates": "10 February 2026"
+  },
+  {
+    "topic": "Cell_Biology",
+    "title": "Membranes, endocytosis, exocytosis and the extracellular matrix",
+    "source": "Cell biology/11th Feb - Mohamed_BA_The_Membrane_system,_endo-exocytosis_and_the_extracellular_Matrix_11.02.2026.pdf",
+    "sections": [
+      {
+        "heading": "Bilayer architecture and asymmetry",
+        "intro": "The bilayer is a selective boundary because its centre excludes water and many polar solutes.",
+        "steps": [
+          "Amphipathic lipids turn polar heads toward water and shield hydrocarbon tails in the bilayer core.",
+          "Phosphatidylcholine and sphingomyelin are enriched outside; phosphatidylserine and phosphatidylethanolamine are enriched inside. Cholesterol changes packing and buffers fluidity.",
+          "Lipids move laterally much more readily than they spontaneously cross leaflets. Flippases maintain selected asymmetry; scramblases dissipate it. Outer exposure of PS helps mark apoptotic cells for clearance."
+        ],
+        "points": [
+          "Polar heads out, nonpolar tails in.",
+          "Outer: PC, SM. Inner: PS, PE.",
+          "Flip-flop usually requires a protein; scramblase exposes PS during apoptosis."
+        ],
+        "cue": "PC and SM greet the street; PS and PE sit inside.",
+        "diagram": [
+          "Outside: PC / sphingomyelin",
+          "Hydrophobic tails",
+          "Inside: PS / PE"
+        ],
+        "pages": "pp. 4–11, 17–18"
+      },
+      {
+        "heading": "Membrane proteins, glycosylation and glycocalyx",
+        "intro": "Proteins give the lipid barrier specificity, and extracellular sugars carry information about the surface.",
+        "steps": [
+          "Integral proteins penetrate or span the bilayer, while peripheral proteins associate with a membrane face. They support transport, signalling, adhesion and anchoring.",
+          "N-linked glycosylation begins in the ER and is processed in the Golgi; typical O-linked glycosylation occurs in the Golgi. Luminal glycans become extracellular after vesicle fusion.",
+          "Glycolipids, glycoproteins and proteoglycans form a surface glycocalyx. On endothelium it contributes to barrier properties, flow sensing and regulated cell interactions."
+        ],
+        "points": [
+          "Integral crosses/inserts; peripheral associates.",
+          "N-linked starts in ER. Many O-linked added in Golgi.",
+          "Endothelial glycocalyx: hydration, barrier, shear sensing."
+        ],
+        "cue": "Inside a vesicle becomes outside the cell.",
+        "diagram": [
+          "ER lumen",
+          "Golgi lumen",
+          "Vesicle lumen",
+          "Extracellular glycocalyx"
+        ],
+        "pages": "pp. 12–18"
+      },
+      {
+        "heading": "Passive and active transport",
+        "intro": "Transport classification follows the direction of the transported solute relative to its electrochemical gradient and the energy source.",
+        "steps": [
+          "Simple diffusion takes membrane-permeable solutes downhill without a transporter. Facilitated diffusion uses channels or alternating-access carriers, still downhill.",
+          "Primary active transport couples uphill transport directly to an energy source such as ATP. The Na⁺/K⁺ ATPase exports three Na⁺ and imports two K⁺ per cycle.",
+          "Secondary active transport spends one downhill exchange to drive another uphill. A symporter moves both in the same direction; an antiporter sends them in opposite directions.",
+          "CFTR uses ATP for regulation and conducts chloride; the ion moves through the channel according to its electrochemical gradient."
+        ],
+        "points": [
+          "Simple: downhill, no protein. Facilitated: downhill, channel/carrier.",
+          "Primary pump spends ATP; secondary spends a gradient.",
+          "Na⁺/K⁺ ATPase: 3 out, 2 in.",
+          "CFTR conducts Cl⁻."
+        ],
+        "cue": "Pump pays ATP; cotransporter spends the gradient.",
+        "diagram": [
+          "ATP",
+          "Primary pump",
+          "Ion gradient",
+          "Secondary transport"
+        ],
+        "pages": "pp. 20–28"
+      },
+      {
+        "heading": "Endosomal sorting and LDL uptake",
+        "intro": "Endocytosis internalises material. Sorting decides what returns to the membrane and what is degraded.",
+        "steps": [
+          "Endocytosis includes selective receptor-mediated uptake, nonspecific fluid uptake and uptake of large particles by phagocytosis.",
+          "Clathrin and adaptors make a coated pit around selected membrane cargo. Dynamin helps pinch off the budding vesicle, which sheds its coat and reaches an early endosome.",
+          "Rab5-enriched early endosomes sort traffic. LDL dissociates from its receptor at lower pH; many receptors recycle while the lipoprotein proceeds toward lysosomal breakdown. Later endosomes gain late identities such as Rab7.",
+          "Pinocytosis samples fluid; phagocytosis internalises larger particulate cargo, including cellular debris."
+        ],
+        "points": [
+          "Clathrin/adaptors bend; dynamin scissions.",
+          "Early endosome sorts; recycling returns receptor; late endosome sends cargo onward.",
+          "Pinocytosis: fluid. Phagocytosis: large particles."
+        ],
+        "cue": "Borrow the receptor, digest the LDL.",
+        "diagram": [
+          "LDL receptor",
+          "Clathrin pit",
+          "Early endosome",
+          "Receptor recycled / cargo degraded"
+        ],
+        "pages": "pp. 30–40"
+      },
+      {
+        "heading": "Constitutive and regulated exocytosis",
+        "intro": "Fusion expands the plasma membrane and releases cargo. Regulation determines when delivery occurs.",
+        "steps": [
+          "Constitutive traffic continually supplies membrane and secretes proteins. In regulated secretion, cargo waits in vesicles until stimulation.",
+          "Motor proteins can carry vesicles along microtubules; tethering and docking bring the membranes close.",
+          "Vesicle and target SNAREs assemble into a complex that promotes fusion. In many regulated secretory cells a Ca²⁺ rise triggers the final step through a calcium sensor."
+        ],
+        "points": [
+          "Constitutive: ongoing. Regulated: waits for trigger.",
+          "Transport → tether/dock → SNARE pairing → fusion.",
+          "Ca²⁺ often triggers regulated release."
+        ],
+        "cue": "SNAREs zip the two membranes together.",
+        "diagram": [
+          "Vesicle transport",
+          "Docking",
+          "SNARE assembly",
+          "Fusion and release"
+        ],
+        "pages": "pp. 42–45"
+      },
+      {
+        "heading": "Cardiac ECM and fibrosis",
+        "intro": "The extracellular matrix supports force transmission and the diastolic mechanics of the heart.",
+        "steps": [
+          "The matrix contains collagens, glycoproteins and proteoglycans. It provides mechanical support, signalling cues and anchorage.",
+          "Cardiac fibroblasts produce much of the interstitial ECM. Type I collagen gives tensile strength; type III contributes a finer network. Basement membrane has different components, including type IV collagen and laminin.",
+          "After injury, persistent activation of fibroblasts increases deposition or reduces net clearance. Excess ECM can stiffen myocardium and limit filling; after infarction a scar also has a structural repair role."
+        ],
+        "points": [
+          "Fibroblasts make ECM; interstitial fibrillar collagen I/III.",
+          "Basement membrane: collagen IV and laminin.",
+          "Excess persistent collagen → stiffness → impaired filling.",
+          "Scar can stabilise damaged tissue."
+        ],
+        "cue": "Matrix supports the wall; excess matrix stiffens the pump.",
+        "diagram": [
+          "Injury signals",
+          "Fibroblast activation",
+          "Collagen accumulation",
+          "Diastolic stiffness"
+        ],
+        "pages": "pp. 47–51"
+      }
+    ],
+    "dates": "11 February 2026"
+  },
+  {
+    "topic": "Cell_Biology",
+    "title": "Cell death, proteasomes and autophagy",
+    "source": "Cell biology/12th Feb - El_Kenani_MM-_Mohamed_BA_Destructive_cell_processes_Cell_death,_Proteasomes,_Autophagy_12.02.2026.pdf",
+    "sections": [
+      {
+        "heading": "Recognising apoptosis and necrosis",
+        "intro": "Cell shrinkage or swelling reflects distinct mechanisms, but a single marker rarely identifies the death pathway by itself.",
+        "steps": [
+          "Apoptosis typically condenses chromatin, shrinks the cell and packages fragments into membrane-bound bodies. Surface PS attracts phagocytes and organised clearance tends to limit inflammation.",
+          "Severe ATP loss in necrotic injury disrupts ion gradients, promotes swelling and leads to membrane failure. Released damage signals can recruit inflammation.",
+          "Annexin V detects exposed PS; propidium iodide enters membrane-compromised cells. Their combination and timing distinguish early apoptotic from late or permeabilised populations better than either alone. Caspase and morphology support interpretation."
+        ],
+        "points": [
+          "Apoptosis: shrink, condense, bleb; PS outside.",
+          "Necrosis: ATP loss, swelling, rupture, DAMP release.",
+          "Annexin V+/PI− supports early apoptosis; double positive needs context."
+        ],
+        "cue": "Annexin sees the outside label; PI sees a leaky door.",
+        "diagram": [
+          "Injury",
+          "Shrink and package / swell and rupture",
+          "Distinct clearance and inflammatory effects"
+        ],
+        "pages": "pp. 4–14, 20–30"
+      },
+      {
+        "heading": "Intrinsic and extrinsic apoptosis",
+        "intro": "Different signals activate initiator caspases, but the branches can reinforce one another before execution.",
+        "steps": [
+          "Stress activates BH3-only BCL-2-family proteins. When Bax/Bak are unleashed, the mitochondrial outer membrane permeabilises and cytochrome c reaches the cytosol.",
+          "Cytochrome c and Apaf-1 assemble an apoptosome, recruiting caspase-9, which activates executioner caspases. Anti-apoptotic BCL-2 proteins restrain outer membrane permeabilisation.",
+          "Fas-family death receptors recruit adaptor proteins such as FADD and form a DISC, activating caspase-8. Caspase-8 can activate executioners and cut Bid into tBid, engaging the mitochondrial arm.",
+          "Executioner caspases cleave cellular substrates. DNA fragmentation, apoptotic bodies and PS exposure are downstream consequences."
+        ],
+        "points": [
+          "Intrinsic: Bax/Bak → cytochrome c → Apaf-1 → caspase-9.",
+          "Extrinsic: Fas/FADD/DISC → caspase-8.",
+          "Caspase-8 → tBid bridge. Both recruit executioners."
+        ],
+        "cue": "Eight starts at the gate; nine starts inside.",
+        "diagram": [
+          "Damage or death ligand",
+          "Caspase-9 or caspase-8",
+          "Executioner caspases",
+          "Apoptotic dismantling"
+        ],
+        "pages": "pp. 9–19"
+      },
+      {
+        "heading": "Necroptosis and permeability transition",
+        "intro": "A cell can die by a regulated route that still ruptures membranes. Identify the mechanism rather than classifying from appearance alone.",
+        "steps": [
+          "When death-receptor signalling occurs with caspase-8 suppressed, RIPK1/RIPK3 complexes can support activation of RIPK3 and downstream phosphorylation of MLKL.",
+          "Activated MLKL changes the plasma membrane and contributes to permeabilisation. This execution step differs from caspase-driven apoptosis.",
+          "Mitochondrial permeability transition involves a high-conductance event in the inner mitochondrial membrane. Ca²⁺ loading and oxidative stress can favour it, dissipating Δψ and compromising ATP production.",
+          "Ischaemia-reperfusion illustrates why restoration of flow is essential while the reoxygenation transition can also impose oxidative and calcium stress."
+        ],
+        "points": [
+          "RIPK3 → MLKL → plasma-membrane permeabilisation.",
+          "mPTP: inner mitochondrial membrane; Ca²⁺/ROS sensitivity; Δψ and ATP ↓.",
+          "Reperfusion can add injury even as it restores flow."
+        ],
+        "cue": "MLKL breaches the cell; mPTP breaches mitochondrial control.",
+        "diagram": [
+          "RIPK3 activation",
+          "MLKL phosphorylation",
+          "Plasma membrane disruption"
+        ],
+        "pages": "pp. 31–43"
+      },
+      {
+        "heading": "Protein quality control and chaperones",
+        "intro": "The cell can repair a protein or remove it before it disrupts the surrounding machinery.",
+        "steps": [
+          "Chaperones recognise exposed features of improperly folded proteins and help refolding or safe handling. Heat-shock proteins include ATP-dependent folding machinery.",
+          "Proteasomes preferentially remove many soluble, tagged proteins. Larger aggregates and damaged organelles are often handled through lysosome-dependent autophagy.",
+          "Defects can cause accumulation of material even when ubiquitin tagging is intact, so the presence of ubiquitinated proteins does not prove sufficient clearance."
+        ],
+        "points": [
+          "Chaperones: repair/assist. UPS: many soluble tagged substrates.",
+          "Autophagy: aggregates/organelles, lysosome.",
+          "Accumulation may indicate blocked clearance."
+        ],
+        "cue": "Refold, shred, or recycle.",
+        "diagram": [
+          "Misfolded protein",
+          "Chaperone triage",
+          "Refolding or degradation"
+        ],
+        "pages": "pp. 49–55, 62–64"
+      },
+      {
+        "heading": "Ubiquitin and the 26S proteasome",
+        "intro": "A degradation tag is installed by enzymes, then read by a separate machine.",
+        "steps": [
+          "E1 activates ubiquitin with ATP. E2 carries activated ubiquitin. E3 brings the right substrate into the transfer reaction and provides much of substrate specificity.",
+          "Proteasomal K48-linked ubiquitin chains are a common degradation signal. Other ubiquitin topologies can support other signals.",
+          "The 19S regulatory cap recognises substrates, removes and recycles ubiquitin, unfolds proteins with ATPases and feeds them into the 20S core. Catalytic β subunits cleave incoming protein into peptides."
+        ],
+        "points": [
+          "E1 activates; E2 carries; E3 selects.",
+          "K48 chains often target degradation.",
+          "19S selects/unfolds; 20S cleaves."
+        ],
+        "cue": "E1 energises, E2 escorts, E3 chooses.",
+        "diagram": [
+          "E1",
+          "E2",
+          "E3 + substrate",
+          "19S cap",
+          "20S core"
+        ],
+        "pages": "pp. 55–62"
+      },
+      {
+        "heading": "Autophagy and measuring flux",
+        "intro": "A rise in autophagosomes can indicate more formation or slower clearance. Distinguish the pool from the flow.",
+        "steps": [
+          "Macroautophagy expands a phagophore around cargo to produce a double-membrane autophagosome. Fusion with lysosome exposes its contents to hydrolases; useful components are recycled.",
+          "In microautophagy the lysosomal membrane participates directly in uptake. Chaperone-mediated autophagy allows selected substrates to cross the lysosomal membrane via recognition machinery.",
+          "LC3 lipidation helps label autophagosomal membranes. A larger LC3-II pool alone is ambiguous. Compare conditions with and without lysosomal degradation blocked to estimate turnover, integrating cargo markers and microscopy."
+        ],
+        "points": [
+          "Phagophore → autophagosome → autolysosome → degradation.",
+          "Macro encloses; micro internalises at lysosome; CMA translocates selected proteins.",
+          "LC3-II abundance ≠ flux."
+        ],
+        "cue": "A full bin can mean more dumping or slower collection.",
+        "diagram": [
+          "Phagophore",
+          "Double-membrane autophagosome",
+          "Lysosome fusion",
+          "Recycling"
+        ],
+        "pages": "pp. 63–68"
+      }
+    ],
+    "dates": "12 February 2026",
+    "additionalSources": [
+      "Cell biology/12th Feb - UPDATED Cell_death_Part_I_ME_12.02.2026.pdf"
+    ]
+  },
+  {
+    "topic": "Cell_Biology",
+    "title": "Epithelial and endothelial cell communities",
+    "source": "Cell biology/18th Feb - Xu_cell_community_epithelial_endothelials.pdf",
+    "sections": [
+      {
+        "heading": "Epithelial polarity and basement membrane",
+        "intro": "Polarised sheets can direct transport and maintain a boundary between two environments.",
+        "steps": [
+          "Epithelial cells form continuous sheets with little extracellular space. Apical faces a free surface or lumen; basal faces a basement membrane; lateral contacts connect neighbours.",
+          "Epithelium usually has no blood vessels within its sheet. Nutrients diffuse from underlying connective tissue. The basement membrane anchors and supports the sheet.",
+          "Apical microvilli increase surface area for exchange; motile cilia move fluid or mucus. Proliferation can replace rapidly lost cells in epithelia such as skin and intestine."
+        ],
+        "points": [
+          "Apical lumen; lateral neighbours; basal basement membrane.",
+          "Avascular, nourished by diffusion.",
+          "Microvilli increase area; cilia move material."
+        ],
+        "cue": "Microvilli multiply area; cilia carry.",
+        "diagram": [
+          "Lumen",
+          "Apical specialisations",
+          "Epithelial cell",
+          "Basement membrane",
+          "Connective tissue"
+        ],
+        "pages": "pp. 3–18, 37–38"
+      },
+      {
+        "heading": "Cell junctions and their jobs",
+        "intro": "Two junctions can be adjacent in a cell while solving entirely different mechanical, barrier or electrical problems.",
+        "steps": [
+          "Tight junctions regulate paracellular passage and help maintain apical/basolateral identity. They support selective rather than identical sealing in every tissue.",
+          "Adherens junctions link actin through cadherin-associated complexes. Desmosomes anchor intermediate filaments between cells and resist stretch.",
+          "Hemidesmosomes connect the cell’s intermediate filament system to basement membrane via integrins. Gap junction connexons pass ions and small molecules between cells."
+        ],
+        "points": [
+          "Tight: barrier. Adherens: actin belt.",
+          "Desmosome: cell-to-cell IF anchor. Hemidesmosome: cell-to-matrix IF anchor.",
+          "Gap: communicating channel."
+        ],
+        "cue": "Tight seals; gap talks; desmosome holds.",
+        "diagram": [
+          "Tight junction barrier",
+          "Adherens belt",
+          "Desmosomal anchoring",
+          "Basal hemidesmosome"
+        ],
+        "pages": "pp. 9–15"
+      },
+      {
+        "heading": "Layers, shapes and function",
+        "intro": "Name the number of layers before the superficial cell shape, then infer what the tissue is designed to do.",
+        "steps": [
+          "Simple squamous sheets are thin for exchange, including endothelium. Simple cuboidal and columnar types often support secretion or absorption.",
+          "Stratified squamous tissue gives abrasion resistance. The superficial layer gives the shape name, even if basal cells are cuboidal.",
+          "Pseudostratified epithelium looks multilayered because its nuclei are at different heights, but all cells contact the basement membrane. Transitional urothelium changes shape as the urinary tract stretches."
+        ],
+        "points": [
+          "Simple = one layer; stratified = multiple.",
+          "Thin squamous promotes exchange; many layers protect.",
+          "Pseudostratified: all touch basement membrane.",
+          "Transitional: stretches."
+        ],
+        "cue": "Look at the floor before counting layers.",
+        "diagram": [
+          "Basement contact",
+          "Number of layers",
+          "Surface shape",
+          "Epithelial classification"
+        ],
+        "pages": "pp. 19–29, 40–47"
+      },
+      {
+        "heading": "Glands and secretion modes",
+        "intro": "Route and mechanism are different. A gland can be classified by where secretion goes and how it leaves the cell.",
+        "steps": [
+          "Endocrine glands release products into interstitial fluid and circulation without an excretory duct. Exocrine secretion goes to a surface, often through a duct. A goblet cell can act as a unicellular secretory gland.",
+          "Merocrine secretion releases vesicle contents by exocytosis. Apocrine secretion releases a portion of apical cytoplasm. Holocrine secretion releases contents as the whole cell breaks down."
+        ],
+        "points": [
+          "Endocrine: ductless to blood. Exocrine: to surface/lumen.",
+          "Merocrine: vesicle. Apocrine: apical piece. Holocrine: whole cell."
+        ],
+        "cue": "Mero sends a parcel, apo loses a piece, holo loses the whole.",
+        "diagram": [
+          "Merocrine: vesicle",
+          "Apocrine: apical part",
+          "Holocrine: whole cell"
+        ],
+        "pages": "pp. 30–37"
+      },
+      {
+        "heading": "Vessel walls and arterial classes",
+        "intro": "Endothelium lines the lumen, while deeper layers adapt each vessel to a different haemodynamic task.",
+        "steps": [
+          "Tunica intima includes endothelium and supporting subendothelial tissue. The media contains smooth muscle and elastic material. Adventitia is outer connective tissue and may contain nerves and vasa vasorum.",
+          "Elastic arteries stretch and recoil with pulsatile output. Muscular arteries distribute blood. Small arteries and arterioles regulate resistance by changing radius.",
+          "Lumen calibre and wall structure jointly determine function. Capillaries minimise diffusion distance while retaining a selective endothelial barrier."
+        ],
+        "points": [
+          "Intima: inner endothelial lining. Media: smooth muscle. Adventitia: support.",
+          "Elastic buffers pulses; muscular distributes; arterioles regulate resistance."
+        ],
+        "cue": "I line, M moves, A anchors.",
+        "diagram": [
+          "Blood",
+          "Intima",
+          "Media",
+          "Adventitia"
+        ],
+        "pages": "pp. 49–73"
+      },
+      {
+        "heading": "Continuous, fenestrated and sinusoidal capillaries",
+        "intro": "Capillary structure controls how readily cells and solutes can exchange between blood and tissue.",
+        "steps": [
+          "Continuous capillaries have an uninterrupted endothelial lining and basement membrane. Tissue-specific restrictions differ; brain capillaries are a specialised continuous barrier.",
+          "Fenestrated capillaries have pores that enhance exchange, for example in endocrine organs and renal filtration beds.",
+          "Sinusoidal capillaries have wider gaps and/or a discontinuous basement membrane, supporting exchange of larger material in tissues such as liver."
+        ],
+        "points": [
+          "Continuous: intact lining. Fenestrated: pores. Sinusoidal: larger discontinuities.",
+          "Compare permeability and tissue task, not diameter alone."
+        ],
+        "cue": "Continuous wall, fenestrated windows, sinusoidal open bays.",
+        "diagram": [
+          "Continuous lining",
+          "Fenestrated pores",
+          "Sinusoidal gaps"
+        ],
+        "pages": "pp. 75–86"
+      }
+    ],
+    "dates": "18 February 2026"
+  },
+  {
+    "topic": "Cell_Biology",
+    "title": "Cardiac energy metabolism and peroxisomes",
+    "source": "Cell biology/19th Feb - Metabolism_and_Perixsosomes_19.02.26_-upload.pdf",
+    "sections": [
+      {
+        "heading": "Substrate flexibility and the fetal-to-adult switch",
+        "intro": "The heart continually needs ATP for active contraction and ion homeostasis. Being able to switch fuel protects output when conditions change.",
+        "steps": [
+          "The healthy adult heart obtains much ATP by mitochondrial oxidation and commonly oxidises fatty acids, but glucose, lactate, ketones and amino acids can contribute. Fuel share depends on diet, workload, oxygen supply and hormones.",
+          "Fetal hearts rely relatively more on carbohydrates and glycolysis. Higher oxygen and lipid supply after birth promote an oxidative programme and fatty-acid use.",
+          "Heart failure or diabetes can reduce metabolic flexibility, so one substrate profile does not apply to all diseases or stages."
+        ],
+        "points": [
+          "Adult heart: oxidative and flexible; fatty acids often major.",
+          "Fetal → adult: carbohydrate emphasis shifts toward oxidative FA use.",
+          "Disease changes flexibility and fuels contextually."
+        ],
+        "cue": "The heart is an omnivore with changing menus.",
+        "diagram": [
+          "Fetal glycolytic emphasis",
+          "Birth: oxygen and lipid supply rise",
+          "Adult oxidative flexibility"
+        ],
+        "pages": "pp. 3–12"
+      },
+      {
+        "heading": "Fatty-acid entry and oxidation",
+        "intro": "Fatty-acid uptake, transport into mitochondria and oxidation are separately regulated and must be matched to demand.",
+        "steps": [
+          "Fatty acids enter cardiomyocytes by several routes, including CD36-associated transport. They are activated to fatty acyl-CoA.",
+          "Long-chain acyl groups cross the inner mitochondrial membrane using the carnitine shuttle: CPT1, translocase and CPT2.",
+          "β-oxidation generates acetyl-CoA and reduced electron carriers, feeding the TCA cycle and respiratory chain. PPARα controls expression of several genes supporting fatty-acid use.",
+          "Increased uptake without matched oxidation can increase storage or accumulation of lipid intermediates."
+        ],
+        "points": [
+          "CD36 supports uptake. CPT1 → translocase → CPT2 transports long-chain groups.",
+          "β-oxidation → acetyl-CoA, NADH, FADH₂.",
+          "PPARα regulates capacity."
+        ],
+        "cue": "CD36 gets through the cell door; carnitine gets through the mitochondrial door.",
+        "diagram": [
+          "Fatty-acid uptake",
+          "Acyl-CoA",
+          "Carnitine shuttle",
+          "β-oxidation",
+          "TCA/respiration"
+        ],
+        "pages": "pp. 13–21"
+      },
+      {
+        "heading": "Glucose, ketones and the creatine kinase reserve",
+        "intro": "Fuels supply ATP, while phosphocreatine buffers ATP delivery when demand changes rapidly.",
+        "steps": [
+          "Glucose uptake uses transporters, then glycolysis yields pyruvate and a small amount of ATP. Pyruvate can be oxidised through mitochondrial acetyl-CoA or converted to lactate. Glycolytic rate and complete oxidation need not change together.",
+          "Circulating ketone bodies can be oxidised by the heart to acetyl-CoA. Some failing hearts increase ketone use, which is an observed adaptation rather than proof of a universal benefit.",
+          "Creatine kinase transfers a phosphoryl group between phosphocreatine and ADP. The phosphocreatine pool buffers local ATP availability when demand rises."
+        ],
+        "points": [
+          "Glucose → glycolysis → pyruvate → acetyl-CoA or lactate.",
+          "Ketones can supply acetyl-CoA.",
+          "PCr + ADP ↔ creatine + ATP."
+        ],
+        "cue": "Phosphocreatine is the rechargeable spare battery.",
+        "diagram": [
+          "Mitochondrial ATP",
+          "Phosphocreatine reserve",
+          "Local ATP regeneration",
+          "Contraction"
+        ],
+        "pages": "pp. 22–29"
+      },
+      {
+        "heading": "Respiration and redox control",
+        "intro": "Electron transport supports ATP synthesis, but diverted electrons can produce reactive oxygen species.",
+        "steps": [
+          "Electron flow to oxygen is coupled to proton pumping, establishing the membrane potential and proton gradient that drive ATP synthase.",
+          "A fraction of electrons can reduce oxygen incompletely to superoxide. Mitochondrial superoxide dismutase produces H₂O₂, which is removed or used in controlled signalling.",
+          "Peroxide removal systems and antioxidant capacity normally keep oxidant production in balance. Persistent excess can damage proteins, lipids or nucleic acids."
+        ],
+        "points": [
+          "ETC → proton gradient → ATP synthase.",
+          "Electron leak → superoxide → H₂O₂.",
+          "Balanced peroxide can signal; persistent excess injures."
+        ],
+        "cue": "Useful electrons take the chain; leaked electrons start ROS.",
+        "diagram": [
+          "Electron transport",
+          "Proton gradient",
+          "ATP synthase / electron leak produces superoxide"
+        ],
+        "pages": "pp. 32–35"
+      },
+      {
+        "heading": "Peroxisome biogenesis and protein import",
+        "intro": "Peroxisomes have no genome or ribosomes. Correct targeting supplies their enzymes and membranes.",
+        "steps": [
+          "Peroxisomal proteins are made in the cytosol; peroxins govern assembly and import. Matrix proteins with a C-terminal PTS1, often SKL, bind PEX5; appropriate PTS2 cargo binds PEX7 and associated machinery.",
+          "Protein import can accommodate folded cargo. Important membrane proteins use PEX19-mediated targeting and related peroxins.",
+          "Existing peroxisomes can enlarge and divide; production from precursor membranes also contributes in appropriate contexts. Defective biogenesis can produce broad multisystem phenotypes."
+        ],
+        "points": [
+          "Single membrane; no DNA or ribosomes.",
+          "PTS1 → PEX5; PTS2 → PEX7; many membrane proteins → PEX19.",
+          "Growth/division and de novo biogenesis."
+        ],
+        "cue": "SKL is the address; PEX5 reads the label.",
+        "diagram": [
+          "Cytosolic synthesis",
+          "Targeting sequence recognised",
+          "Peroxisomal import"
+        ],
+        "pages": "pp. 36–45, 51–52"
+      },
+      {
+        "heading": "Peroxisomal versus mitochondrial oxidation",
+        "intro": "Both organelles process fatty acids, but they pass the first electrons to different destinations.",
+        "steps": [
+          "Peroxisomes shorten very-long-chain fatty acids and produce H₂O₂ at the first β-oxidation step because acyl-CoA oxidase transfers electrons directly to oxygen. Catalase helps remove H₂O₂.",
+          "Shortened products can be passed to mitochondria for further oxidation. Mitochondria deliver electrons to respiration and couple energy conservation to ATP production.",
+          "Branched phytanic acid requires α-oxidation before subsequent shortening. Peroxisomes also participate in ether-lipid synthesis, including plasmalogen pathways."
+        ],
+        "points": [
+          "Peroxisome: VLCFA shortening; acyl-CoA oxidase → H₂O₂; catalase.",
+          "Mitochondria finish oxidation and conserve energy as ATP.",
+          "Phytanic acid: α-oxidation; peroxisomes also support ether lipids."
+        ],
+        "cue": "Peroxisomes trim long chains and mop up peroxide.",
+        "diagram": [
+          "Very-long-chain fatty acid",
+          "Peroxisomal shortening and H₂O₂",
+          "Mitochondrial oxidation"
+        ],
+        "pages": "pp. 38–40, 46–52"
+      }
+    ],
+    "dates": "19 February 2026"
+  },
+  {
+    "topic": "Cell_Biology",
+    "title": "Cytoskeleton and mechanical signalling",
+    "source": "Cell biology/20th Feb - Cytoskeleton_and_mechanical_signalling_16.02.24_5.pdf",
+    "sections": [
+      {
+        "heading": "Three filament systems",
+        "intro": "The cytoskeleton combines dynamic force generation, directional transport and resistance to deformation.",
+        "steps": [
+          "Actin microfilaments are polar and participate in cortex, adhesions, protrusions and contractile structures. Myosins use them as tracks or to generate tension.",
+          "Microtubules are polar α/β-tubulin polymers, supporting long-distance transport, the mitotic spindle and cilia. Many kinesins move toward plus ends and cytoplasmic dynein toward minus ends.",
+          "Intermediate filaments have rope-like organisation without intrinsic track polarity. They reinforce tissue and can reorganise during regulation."
+        ],
+        "points": [
+          "Actin: cortex, migration, tension.",
+          "Microtubules: tracks, spindle, cilia.",
+          "Intermediate filaments: load-bearing, no polarity."
+        ],
+        "cue": "Actin acts, tubules transport, intermediate fibres insure.",
+        "diagram": [
+          "Actin cortex",
+          "Microtubule tracks",
+          "Intermediate-filament reinforcement"
+        ],
+        "pages": "pp. 3–14, 23–31"
+      },
+      {
+        "heading": "Actin treadmilling and protrusion",
+        "intro": "Cells move the actin network toward a protruding edge while recovering old subunits.",
+        "steps": [
+          "ATP-actin is added preferentially at a growing barbed end under treadmilling conditions; ATP hydrolysis and phosphate loss destabilise older ADP-rich regions.",
+          "Formins support elongation of linear filaments. Arp2/3 helps nucleate branching, often important for sheet-like lamellipodia. Capping, severing, stabilisation and crosslinking alter network architecture.",
+          "Actin growth can push outward; actomyosin tension can pull against adhesions."
+        ],
+        "points": [
+          "Barbed (+) adds preferentially; older ADP-actin can dissociate.",
+          "Formin → linear. Arp2/3 → branched.",
+          "Polymerisation pushes; myosin pulls."
+        ],
+        "cue": "Build at the front, recycle at the back.",
+        "diagram": [
+          "Actin nucleation",
+          "Barbed-end elongation",
+          "Older ADP-actin disassembly",
+          "Recycling"
+        ],
+        "pages": "pp. 14–22"
+      },
+      {
+        "heading": "Microtubule instability and cilia",
+        "intro": "GTP-dependent stability lets microtubules search space, while ciliary structures support specialised movement or sensing.",
+        "steps": [
+          "Newly added GTP-tubulin supports a stable growing end. Loss of the GTP cap permits rapid shortening, called catastrophe; renewed growth is rescue.",
+          "Motile cilia use axonemal motor activity to bend. A typical primary cilium is a nonmotile sensory compartment rich in receptors.",
+          "Ciliary proteins such as polycystins influence signalling, so disrupted cilia can impair more than movement; avoid assuming every cilium has the same architecture."
+        ],
+        "points": [
+          "GTP cap stabilises growing end. Cap loss → catastrophe. Rescue → regrowth.",
+          "Motile cilia move fluid; primary cilia usually sense."
+        ],
+        "cue": "Cap on, keep growing; cap off, shrink.",
+        "diagram": [
+          "GTP-tubulin addition",
+          "Stable cap",
+          "Cap loss",
+          "Catastrophe"
+        ],
+        "pages": "pp. 23–27, 54"
+      },
+      {
+        "heading": "Desmin and cardiomyocyte organisation",
+        "intro": "Mechanical stability requires linking sarcomeres and organelles across the cell.",
+        "steps": [
+          "Desmin intermediate filaments link Z-disc regions across adjacent myofibrils and connect to other structural compartments, including membrane-associated structures and mitochondria.",
+          "These links help align force-producing units and maintain organelle positioning. Abnormal desmin organisation can compromise force transmission and contribute to myopathy or cardiomyopathy.",
+          "Connectivity and anchoring are distinct from ATP-driven movement by actomyosin."
+        ],
+        "points": [
+          "Desmin links myofibrils at Z regions and supports organelle organisation.",
+          "Desminopathy may impair mechanical integrity."
+        ],
+        "cue": "Desmin is the tie between neighbouring sarcomeres.",
+        "diagram": [
+          "Z disc",
+          "Desmin network",
+          "Adjacent myofibril / membrane / organelles"
+        ],
+        "pages": "pp. 28–36, 55"
+      },
+      {
+        "heading": "Mechanotransduction from adhesions to gene expression",
+        "intro": "A cell can convert physical load into changes in cytoskeleton, signalling and transcription.",
+        "steps": [
+          "Integrins communicate between ECM and cytoskeleton through focal-adhesion complexes. Cadherins link cells to neighbours. Mechanical load can alter protein conformation, recruitment and signalling.",
+          "Rho-family GTPases shape different actin responses. RhoA promotes contractility and stress fibres, Rac1 supports lamellipodia, and Cdc42 supports polarity and filopodia.",
+          "Force can reach the nuclear envelope through LINC complexes. Nuclear organisation and transcriptional regulators respond to mechanical context.",
+          "Different cells adapt differently: cardiomyocytes alter force and architecture, smooth muscle regulates tone, endothelium controls barrier properties, and fibroblasts remodel ECM."
+        ],
+        "points": [
+          "Integrin: ECM–cell. Cadherin: cell–cell.",
+          "RhoA: tension. Rac1: lamellipodia. Cdc42: polarity/filopodia.",
+          "LINC links cytoskeleton and nucleus."
+        ],
+        "cue": "Rac reaches, Cdc directs, Rho contracts.",
+        "diagram": [
+          "Matrix force",
+          "Integrin and focal adhesion",
+          "Actin / Rho signals",
+          "LINC / nucleus",
+          "Gene response"
+        ],
+        "pages": "pp. 37–58"
+      }
+    ],
+    "dates": "20 February 2026"
+  },
+  {
+    "topic": "Cell_Biology",
+    "title": "Immunity and autoimmunity in the cardiovascular system",
+    "source": "Cell biology/24th Feb - CVS_Immunity_Stud.pdf",
+    "sections": [
+      {
+        "heading": "Innate detection and adaptive specificity",
+        "intro": "Innate immunity detects context quickly, while adaptive clones expand after recognising selected targets.",
+        "steps": [
+          "Barriers, phagocytes and pattern-recognition receptors provide rapid defence. PAMPs represent conserved microbial features; DAMPs can signal host-cell injury without infection.",
+          "Adaptive immunity uses diverse, clonally expressed antigen receptors. Antigen selects compatible clones, which expand and generate effectors and memory.",
+          "B and T cells develop in primary lymphoid sites. Secondary lymphoid sites, including lymph nodes and spleen, organise encounters between antigen, antigen-presenting cells and lymphocytes."
+        ],
+        "points": [
+          "Innate: fast PRRs detect PAMPs/DAMPs.",
+          "Adaptive: clone selection, expansion, effectors and memory.",
+          "Primary: develop; secondary: encounter/activate."
+        ],
+        "cue": "Primary schools train; secondary stations meet antigen.",
+        "diagram": [
+          "Barrier / cell injury",
+          "Innate detection",
+          "Antigen presentation",
+          "Clonal expansion",
+          "Memory"
+        ],
+        "pages": "pp. 3–14"
+      },
+      {
+        "heading": "Antigen presentation and T-cell activation",
+        "intro": "T cells recognise peptide in a presenting molecule, with context shaping whether they expand or become tolerant.",
+        "steps": [
+          "CD8 T cells recognise peptide on MHC I and can kill antigen-bearing cells. CD4 T cells recognise peptide on MHC II of appropriate antigen-presenting cells and coordinate responses.",
+          "A peptide–MHC signal is accompanied by co-stimulation such as B7 on an activated APC binding CD28 on a T cell. Antigen without suitable co-stimulation can promote anergy or tolerance.",
+          "Dendritic cells link innate sensing to adaptive activation. They carry antigen and express co-stimulatory molecules after activation."
+        ],
+        "points": [
+          "MHC I → CD8. MHC II → CD4.",
+          "Peptide/MHC + B7–CD28 supports activation.",
+          "Dendritic cells bridge innate and adaptive."
+        ],
+        "cue": "I × 8 and II × 4 both give 8.",
+        "diagram": [
+          "Antigen uptake",
+          "Dendritic-cell activation",
+          "Peptide–MHC + B7",
+          "T-cell activation"
+        ],
+        "pages": "pp. 9–18, 21–22, 32–34"
+      },
+      {
+        "heading": "Effector cells and inflammatory recruitment",
+        "intro": "Effector populations solve different problems and produce signals that change the local blood vessel response.",
+        "steps": [
+          "Neutrophils are a rapid recruited defence; monocytes and macrophages phagocytose, signal and can support repair. Macrophage states vary with context rather than forming an absolute M1/M2 binary.",
+          "Mast cells can release mediators that alter vascular permeability. Cytokines coordinate activation, and chemokines guide movement.",
+          "CD4 subsets support different tasks: Th1 promotes macrophage responses, Th2 supports type-2 responses, Th17 recruits barrier defence, and Tfh supports germinal-centre B-cell maturation and antibody selection.",
+          "Inflammatory endothelial changes promote leukocyte adhesion and movement into tissue. Excess or prolonged activity can contribute to tissue dysfunction."
+        ],
+        "points": [
+          "Neutrophils early; macrophages clear and instruct repair.",
+          "Chemokines guide movement; cytokines coordinate.",
+          "Tfh helps B cells, Th1 macrophages, Th17 barrier recruitment."
+        ],
+        "cue": "Tfh helps follicles; chemokines call cells to a place.",
+        "diagram": [
+          "Local injury",
+          "Cytokines / chemokines",
+          "Endothelial recruitment",
+          "Effector response"
+        ],
+        "pages": "pp. 15–26"
+      },
+      {
+        "heading": "Central tolerance, peripheral tolerance and autoimmunity",
+        "intro": "Developing and mature lymphocytes are subject to different safeguards that prevent damaging self-reactivity.",
+        "steps": [
+          "Central tolerance acts during development, including deletion of strongly self-reactive clones, B-cell receptor editing and selection of some regulatory T cells.",
+          "Peripheral tolerance includes anergy, deletion and suppression by regulatory T cells. Antigen recognition without adequate co-stimulation can be tolerising.",
+          "Genetic susceptibility and inflammatory environmental context can combine to breach tolerance. Self antigen is not necessarily new; its presentation context and inflammatory signals may change."
+        ],
+        "points": [
+          "Central: developing cells, selection/editing.",
+          "Peripheral: anergy, deletion, Treg suppression.",
+          "Genetic susceptibility + inflammatory triggers can enable autoimmunity."
+        ],
+        "cue": "Central removes candidates; peripheral controls escapees.",
+        "diagram": [
+          "Self recognition",
+          "Central selection / peripheral restraint",
+          "Loss of tolerance can activate self-reactive clones"
+        ],
+        "pages": "pp. 28–37"
+      },
+      {
+        "heading": "Sterile injury, myocarditis and remodelling",
+        "intro": "Dying cardiomyocytes can activate inflammation without pathogens, and prolonged immune responses can participate in dysfunction.",
+        "steps": [
+          "Ischaemic injury releases DAMPs and exposes intracellular material. Innate sensing promotes local inflammation and recruitment, followed by phases of clearance and repair.",
+          "Cardiac self antigens exposed in a pro-inflammatory context can feed adaptive responses. This helps frame how tissue damage and immunity may reinforce each other.",
+          "Myocarditis can have infectious or immune-associated drivers; clinical categories and evidence matter. Mechanistic observations or a selected patient group do not establish a universal treatment effect."
+        ],
+        "points": [
+          "Ischaemia → DAMPs → sterile inflammation → clearance and repair.",
+          "Persistent or dysregulated responses can contribute to remodelling.",
+          "Infection-related and immune-associated myocarditis require distinction."
+        ],
+        "cue": "Damage can sound the alarm without an invader.",
+        "diagram": [
+          "Cardiac injury",
+          "DAMP release / antigen exposure",
+          "Inflammation",
+          "Repair or maladaptive remodelling"
+        ],
+        "pages": "pp. 27, 38–44"
+      }
+    ],
+    "dates": "24 February 2026"
+  },
+  {
+    "topic": "Cell_Biology",
+    "title": "Stem cells, cardiogenesis and cardiac regeneration",
+    "source": "Retake mats/Split Notes/Lecture 30 - Cardiovascular Development and Stem Cells.pdf",
+    "sections": [
+      {
+        "heading": "Embryonic origins and heart fields",
+        "intro": "Distinct progenitor populations contribute to different parts of the forming heart; timing and position explain how the fields connect.",
+        "steps": [
+          "During gastrulation, mesoderm forms and cardiogenic progenitors acquire position and identity. The primitive heart tube forms from migrating precursors.",
+          "The first heart field contributes strongly to the left ventricle. Second heart field additions are especially important for the right ventricle and outflow tract, and also contribute to other compartments.",
+          "The neural crest and epicardium also provide specialised cardiac and vascular contributions. These origins are different from adult tissue markers used to identify mature cell types."
+        ],
+        "points": [
+          "Gastrulation → cardiogenic mesoderm → heart fields → heart tube.",
+          "FHF prominent in LV; SHF adds RV/outflow and other contributions.",
+          "Neural crest/epicardium add specialised lineages."
+        ],
+        "cue": "First builds the tube; second keeps adding at the ends.",
+        "diagram": [
+          "Mesoderm",
+          "First and second heart fields",
+          "Heart tube and pole additions",
+          "Chamber patterning"
+        ],
+        "pages": "pp. 2–4"
+      },
+      {
+        "heading": "Pluripotency, lineage choice and reprogramming",
+        "intro": "Pluripotent capacity must be channelled into the right lineage before the culture becomes a useful heart model.",
+        "steps": [
+          "Embryonic stem cells and induced pluripotent stem cells can make cell types of all three germ layers. Reprogrammed lines can carry patient genotypes and be compared with closely matched controls.",
+          "Cardiogenesis requires a sequence of state transitions: pluripotency, mesoderm, cardiac progenitors, differentiating cardiomyocytes. Signalling pathways can have different functions at successive stages.",
+          "Verify identity and relevant function. A contractile, troponin-positive culture can still differ from an adult heart in architecture, metabolism and electrophysiology."
+        ],
+        "points": [
+          "iPSC ≠ adult cardiomyocyte.",
+          "Pluripotency → mesoderm → cardiac progenitor → cardiomyocyte.",
+          "Check marker identity and functional maturity separately."
+        ],
+        "cue": "Potential is a passport, not a finished profession.",
+        "diagram": [
+          "iPSC",
+          "Mesoderm",
+          "Cardiac progenitor",
+          "Cardiomyocyte",
+          "Functional assessment"
+        ],
+        "pages": "pp. 3–5"
+      },
+      {
+        "heading": "Cardiovascular lineages and model choice",
+        "intro": "The best experiment matches the cell type, readout and required tissue environment to the mechanism being tested.",
+        "steps": [
+          "Contractile cardiomyocytes, vessel-lining endothelial cells and ECM-producing fibroblasts represent distinct lineages and functions. Check marker combinations rather than equating one stain with a complete identity.",
+          "A patient-derived line may reproduce effects of a cardiovascular variant, but differentiation batch, maturity and control background affect interpretation.",
+          "A functional comparison can separate effects on lineage specification from effects on mature contraction or organisation. A model does not reproduce every organ-level interaction."
+        ],
+        "points": [
+          "CM: contraction; endothelial: barrier and vascular interface; fibroblast: ECM.",
+          "Use markers plus function.",
+          "Match genetic background and differentiation state."
+        ],
+        "cue": "A marker says whom you found; function says what they do.",
+        "pages": "pp. 4–5"
+      },
+      {
+        "heading": "Repair strategies and evidence of regeneration",
+        "intro": "Benefit depends on a graft or endogenous response becoming safe, integrated working tissue.",
+        "steps": [
+          "Adult cardiomyocyte renewal is limited. Cleavage or proliferation markers and DNA synthesis are evidence of parts of the cycle but may not establish successful division.",
+          "Cell delivery can supply contractile material, yet retention, vascular supply, immune compatibility and synchronised activation can limit benefit.",
+          "Gene- or cell-based approaches differ in persistence and targeting. Judge outcomes by functional repair, integration and safety as well as a molecular or staining endpoint."
+        ],
+        "points": [
+          "Cell-cycle signals ≠ completed cytokinesis.",
+          "Grafts need survival, perfusion, coupling and safety.",
+          "Evidence: new cells plus durable functional integration."
+        ],
+        "cue": "A patch must join the beat.",
+        "diagram": [
+          "Intervention",
+          "Cell production or delivery",
+          "Vascular/electrical integration",
+          "Durable function"
+        ],
+        "pages": "pp. 5–6; regeneration evidence cross-referenced to the supplied cell seminar"
+      }
+    ],
+    "dates": "Scheduled 3 March 2026",
+    "additionalSources": [
+      "CVS_Modul102_WS25_26_finalized-11.xlsx"
+    ]
+  },
+  {
+    "topic": "Biophysics",
+    "title": "Membrane transport, equilibrium potentials and excitability",
+    "source": "Retake mats/Split Notes/Lecture 12 - Biological Membranes and Cellular Transport.pdf",
+    "sections": [
+      {
+        "heading": "Chemical and electrical driving forces",
+        "intro": "An ion senses concentration and voltage together. A favourable concentration gradient can be opposed by the electrical gradient.",
+        "steps": [
+          "For a neutral solute only the chemical gradient matters in simple diffusion. For a charged solute, compare chemical and electrical contributions to the electrochemical gradient.",
+          "Channels supply a selective path and change how quickly ions approach equilibrium. Pumps use energy to maintain the gradients that make membrane voltage possible.",
+          "Under the usual convention, the membrane potential is inside relative to outside. For a cation, a voltage below its equilibrium potential favours net inward current if the channel is open."
+        ],
+        "points": [
+          "Electrochemical drive = concentration plus electrical force.",
+          "Channel: passive path; pump maintains gradient.",
+          "Cation: Vₘ below Eᵢₒₙ favours inward drive."
+        ],
+        "cue": "An ion reads two arrows: concentration and voltage.",
+        "diagram": [
+          "Concentration gradient + voltage gradient",
+          "Electrochemical driving force",
+          "Ion flow through open channel"
+        ],
+        "pages": "Retake notes sections 2.10 and 3.2; OpenStax for electrical interpretation"
+      },
+      {
+        "heading": "Single-ion equilibrium and resting voltage",
+        "intro": "The equilibrium potential for one ion is the voltage that exactly balances that ion’s chemical gradient.",
+        "steps": [
+          "For one permeant ion, the Nernst relation is E = RT/(zF) ln([out]/[in]); z includes the ion’s sign. Increasing extracellular potassium makes Eₖ less negative when intracellular potassium is held constant.",
+          "The resting potential of a real cell reflects multiple conductances and ion gradients. If potassium conductance dominates, Vₘ tends toward Eₖ without needing to equal it.",
+          "The Na⁺/K⁺ ATPase maintains the Na⁺ and K⁺ gradients and slightly contributes directly to current through its 3-to-2 stoichiometry."
+        ],
+        "points": [
+          "Eᵢₒₙ balances one ion.",
+          "Vₘ reflects the combined open conductances.",
+          "External K⁺ ↑ → Eₖ less negative, holding internal K⁺ fixed."
+        ],
+        "cue": "Nernst is one ion’s target, not the whole cell’s vote.",
+        "diagram": [
+          "Ion concentrations",
+          "Single-ion E",
+          "Conductance-weighted balance",
+          "Resting Vₘ"
+        ],
+        "pages": "Supplement · OpenStax action potential; transport context in supplied retake notes"
+      },
+      {
+        "heading": "Action potential and channel-state timing",
+        "intro": "Opening an ion pathway changes conductance; the current’s direction and size then depend on the driving force.",
+        "steps": [
+          "Fast ventricular action potentials typically begin with inward Na⁺ current, sustain a plateau with inward Ca²⁺ opposed by outward currents, and recover as outward K⁺ currents dominate. Nodal and ventricular waveforms differ.",
+          "Fast Na⁺ channels inactivate after opening and recover at sufficiently negative voltages. This explains why immediately repeated stimuli can fail despite a stimulus large enough in a rested cell.",
+          "The membrane pump keeps ion gradients available over time. Repolarisation of each action potential mainly involves changing channel currents."
+        ],
+        "points": [
+          "Ventricular upstroke: fast Na⁺. Plateau: Ca²⁺ opposed by K⁺. Repolarisation: outward currents dominate.",
+          "Inactivation → refractoriness; recovery requires repolarisation."
+        ],
+        "cue": "Channels run the beat; pumps maintain the battery.",
+        "diagram": [
+          "Fast Na⁺ in",
+          "Ca²⁺/K⁺ balance",
+          "K⁺-dominated recovery"
+        ],
+        "pages": "Supplement · OpenStax action potential; cardiovascular context in supplied notes"
+      }
+    ],
+    "dates": "23 February 2026 session marked cancelled in schedule",
+    "supplement": true,
+    "additionalSources": [
+      "Cell biology/11th Feb - Mohamed_BA_The_Membrane_system,_endo-exocytosis_and_the_extracellular_Matrix_11.02.2026.pdf"
+    ],
+    "references": [
+      [
+        "OpenStax · The action potential",
+        "https://openstax.org/books/anatomy-and-physiology/pages/12-4-the-action-potential"
+      ]
+    ]
+  },
+  {
+    "topic": "Biophysics",
+    "title": "Osmosis and diffusion",
+    "source": "CVS_Modul102_WS25_26_finalized-11.xlsx",
+    "sections": [
+      {
+        "heading": "Diffusion and the scale of transport",
+        "intro": "Diffusion spreads material by random motion. It works well for small distances but gets much slower as distance increases.",
+        "steps": [
+          "Molecules move in both directions. The concentration difference produces a net flow down the gradient. At equilibrium there is still movement, but there is no net flow.",
+          "Fick’s first law describes flux per unit area as J = −D dC/dx. For a slab with approximately linear gradient, increasing area or difference increases total transfer, and increasing thickness reduces it.",
+          "Characteristic diffusion time scales roughly with distance squared. Circulation handles long-distance transport; tissue exchange can rely on short diffusion paths."
+        ],
+        "points": [
+          "Fick flux J = −D dC/dx.",
+          "Transfer rises with area and gradient, falls with distance.",
+          "Diffusion time ∝ distance²."
+        ],
+        "cue": "Double the distance, roughly four times the wait.",
+        "diagram": [
+          "High concentration",
+          "Net movement across barrier",
+          "Low concentration"
+        ]
+      },
+      {
+        "heading": "Osmosis, osmolarity and tonicity",
+        "intro": "A solution’s total particle count and its sustained effect on cell volume answer different questions.",
+        "steps": [
+          "Water moves across a selectively permeable membrane according to its chemical potential, often toward the side with more nonpenetrating solute if hydrostatic pressure does not counter it.",
+          "Osmolarity counts total dissolved particles per volume. Tonicity predicts steady volume effects from effectively nonpenetrating solutes on the relevant timescale.",
+          "Hypertonic surroundings shrink cells and hypotonic surroundings swell them. Equal total particle counts need not give equal tonicity if one solute crosses the membrane."
+        ],
+        "points": [
+          "Osmolarity: all particles. Tonicity: sustained cell-volume effect.",
+          "Nonpenetrating outside solute ↑ → water leaves → shrinkage.",
+          "Permeant solute can equilibrate."
+        ],
+        "cue": "Count all for osmolarity; count the ones stuck for tonicity.",
+        "diagram": [
+          "Nonpenetrating solute gradient",
+          "Water redistribution",
+          "Cell volume change"
+        ]
+      },
+      {
+        "heading": "Osmotic pressure and selective membranes",
+        "intro": "Osmosis can be opposed by a hydrostatic pressure difference. Permeability determines what actually provides the opposing osmotic force.",
+        "steps": [
+          "Osmotic pressure is the hydrostatic pressure required to stop net solvent movement in the specified system. In dilute ideal solutions, π ≈ iCRT; i accounts for particles produced per formula unit.",
+          "Aquaporins speed water exchange but do not determine the final direction independent of solute and pressure gradients.",
+          "Endothelial water transfer also depends on hydrostatic and oncotic forces, the glycocalyx and the local barrier. Simple cell tonicity experiments do not capture every capillary exchange mechanism."
+        ],
+        "points": [
+          "Ideal dilute π ≈ iCRT.",
+          "Hydrostatic backpressure can stop solvent flux.",
+          "Aquaporins change rate; driving forces set direction."
+        ],
+        "cue": "Water channels open the door; the gradient chooses the direction.",
+        "diagram": [
+          "Solute difference",
+          "Osmotic tendency",
+          "Hydrostatic pressure can balance flow"
+        ]
+      }
+    ],
+    "dates": "Scheduled 5 March 2026 · no matching lecture handout supplied",
+    "supplement": true,
+    "references": [
+      [
+        "OpenStax Biology 2e · Passive transport",
+        "https://openstax.org/books/biology-2e/pages/5-2-passive-transport"
+      ],
+      [
+        "OpenStax Biology 2e · Osmotic balance",
+        "https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance"
+      ]
+    ]
+  },
+  {
+    "topic": "Biophysics",
+    "title": "Thermodynamics and haemodynamics",
+    "source": "CVS_Modul102_WS25_26_finalized-11.xlsx",
+    "sections": [
+      {
+        "heading": "Energy, entropy and free energy",
+        "intro": "A process can conserve energy and still have a strongly preferred direction. Energy bookkeeping and thermodynamic favourability are separate checks.",
+        "steps": [
+          "For a system with heat Q entering and work W done by the system, ΔU = Q − W. Other sign conventions use work on the system as positive.",
+          "Spontaneous changes increase total entropy of system plus surroundings. For a reaction at fixed temperature and pressure, ΔG = ΔH − TΔS; negative ΔG favours the stated direction.",
+          "ΔG depends on concentrations and does not specify rate. An enzyme lowers the barrier to reaching equilibrium without changing equilibrium. Coupling an uphill reaction to ATP hydrolysis can make the combined ΔG negative."
+        ],
+        "points": [
+          "First law: ΔU = Q−W (work by system positive).",
+          "At fixed T/P: ΔG = ΔH−TΔS; negative favours forward.",
+          "Enzymes change rate; coupling changes combined ΔG."
+        ],
+        "cue": "Thermodynamics says which way; kinetics says how fast.",
+        "diagram": [
+          "Heat and work",
+          "Internal-energy accounting",
+          "Free-energy direction",
+          "Kinetic barrier"
+        ]
+      },
+      {
+        "heading": "Pressure, flow and continuity",
+        "intro": "Pressure difference drives flow, while mass conservation relates speed to area.",
+        "steps": [
+          "At steady flow Q = ΔP/R in a resistive segment. For incompressible flow, volume flow rate is Q = Av, where A is cross-sectional area and v is mean speed.",
+          "In one unbranched segment, narrowing raises local speed if flow is held fixed. If instead driving pressure is fixed, narrowing can lower total flow by increasing resistance.",
+          "Across parallel beds, flow divides; the total cross-sectional area matters when comparing large arteries with the whole capillary network."
+        ],
+        "points": [
+          "Q = ΔP/R and Q = Av.",
+          "Fixed Q: smaller area → higher v.",
+          "Fixed ΔP: larger R → lower Q.",
+          "In parallel, branch flows sum."
+        ],
+        "cue": "Ask what is fixed before predicting speed or flow.",
+        "diagram": [
+          "Pressure drop",
+          "Resistance",
+          "Flow Q",
+          "Local speed Q/A"
+        ]
+      },
+      {
+        "heading": "Resistance and the fourth power of radius",
+        "intro": "A small radius change can have a large effect under ideal flow assumptions.",
+        "steps": [
+          "For steady laminar Newtonian flow in a straight cylindrical tube, R = 8ηL/(πr⁴). Longer length and larger viscosity increase resistance linearly; radius enters to the fourth power.",
+          "At equal pressure difference, halving radius raises resistance sixteenfold and lowers flow to one-sixteenth in the model.",
+          "Real vessels are elastic and branching and blood can be non-Newtonian. Apply the ideal formula as a sensitivity model and state its assumptions."
+        ],
+        "points": [
+          "Poiseuille: R ∝ ηL/r⁴.",
+          "Half radius → 16× R → 1/16 Q at fixed ΔP.",
+          "Ideal steady laminar tube assumptions."
+        ],
+        "cue": "Radius gets four votes.",
+        "diagram": [
+          "Radius ↓",
+          "Resistance ↑ by fourth power",
+          "Flow ↓ at fixed pressure drop"
+        ]
+      },
+      {
+        "heading": "Reynolds number and vascular mechanical loads",
+        "intro": "Bulk flow behaviour and the forces experienced by a vessel wall need separate measurements.",
+        "steps": [
+          "Reynolds number Re = ρvD/η compares inertia with viscosity. Larger diameter, faster flow or lower viscosity increases Re when other terms stay fixed.",
+          "Turbulence depends on context and geometry as well as Re. An organised vortex can occur without turbulent flow.",
+          "Endothelial shear stress is tangential from flow. Circumferential wall stress is tensile from pressure. For a thin-walled cylinder it scales as P r/h; specify geometry before applying an exact prefactor."
+        ],
+        "points": [
+          "Re = ρvD/η.",
+          "Higher Re → inertial effects more prominent.",
+          "Shear drags along the wall; pressure stretches it around.",
+          "Thin-cylinder hoop stress ≈ Pr/h."
+        ],
+        "cue": "Shear strokes the lining; pressure stretches the ring.",
+        "diagram": [
+          "Blood flow",
+          "Tangential shear / pressure load",
+          "Endothelial and wall responses"
+        ]
+      }
+    ],
+    "dates": "Scheduled 6 March 2026 · no matching lecture handout supplied",
+    "supplement": true,
+    "references": [
+      [
+        "OpenStax College Physics 2e · Thermodynamics",
+        "https://openstax.org/books/college-physics-2e/pages/15-section-summary"
+      ],
+      [
+        "OpenStax College Physics 2e · Fluid dynamics",
+        "https://openstax.org/books/college-physics-2e/pages/12-section-summary"
+      ]
+    ]
+  },
+  {
+    "topic": "Seminar",
+    "title": "Cardiomyocyte proliferation in pressure versus volume overload",
+    "source": "Graded Seminar/Cell Biology Script.docx",
+    "sections": [
+      {
+        "heading": "Load, geometry and the study question",
+        "intro": "The same broad label, cardiac overload, can represent different mechanical stresses and responses to a proposed repair strategy.",
+        "steps": [
+          "Pressure overload increases afterload and typically favours disproportionate wall thickening. Volume overload increases filling and generally favours chamber dilation. The patterns can overlap over time.",
+          "Wall stress rises with pressure and radius and decreases as wall thickness increases, other factors held fixed. Adult cardiomyocytes normally respond predominantly by increasing size rather than producing many new cells.",
+          "The study asked whether pre-existing cell-cycle induction would improve outcomes in both haemodynamic settings."
+        ],
+        "points": [
+          "Pressure load → afterload, often concentric remodelling.",
+          "Volume load → preload, often eccentric dilation.",
+          "Increasing wall thickness can offset wall stress."
+        ],
+        "cue": "Pressure thickens the wall; volume widens the room.",
+        "diagram": [
+          "Pressure or volume load",
+          "Wall stress",
+          "Adaptive or maladaptive remodelling"
+        ],
+        "pages": "Supplied deck slides 2–7"
+      },
+      {
+        "heading": "Comparing the two mouse models",
+        "intro": "The study’s strongest comparison is the intervention effect within each type of overload.",
+        "steps": [
+          "The study compared cardiomyocyte-targeted cyclin D2 expression against control mice. Pressure overload was modelled by aortic constriction; volume overload by an aortocaval shunt.",
+          "Comparable control and intervention groups within each model help separate load-specific outcomes from baseline genotype effects.",
+          "Survival, ventricular function, histology and cell-cycle readouts address different levels of outcome. A change in one should not automatically be treated as a change in all."
+        ],
+        "points": [
+          "Cyclin D2 transgenic vs control.",
+          "Aortic constriction = pressure overload; shunt = volume overload.",
+          "Separate survival, function, histology, cell-cycle readouts."
+        ],
+        "cue": "Tight aorta raises pressure; shunt adds volume.",
+        "diagram": [
+          "Two genotypes",
+          "Two overload models",
+          "Functional, histological and molecular endpoints"
+        ],
+        "pages": "Supplied deck slides 5–8; supplied seminar script"
+      },
+      {
+        "heading": "Results and causal limits",
+        "intro": "Benefit in one model shows that effect can depend on the disease context.",
+        "steps": [
+          "After pressure overload, the cyclin D2 group showed improved survival and function alongside evidence of greater cardiomyocyte proliferation and altered remodelling.",
+          "In the shunt model, comparable benefit was not demonstrated. Cell-cycle readouts also differed across the load models.",
+          "A cell-cycle marker or S-phase label alone does not establish completed cytokinesis. Mechanistic correlations are useful evidence but do not establish that the same strategy would work in human heart failure."
+        ],
+        "points": [
+          "Pressure model: improved outcomes with cyclin D2.",
+          "Volume model: no corresponding benefit shown.",
+          "Multilevel evidence and context matter; mouse model ≠ clinical efficacy."
+        ],
+        "cue": "Same intervention, two loads, two answers.",
+        "diagram": [
+          "Pressure vs volume stress",
+          "Different cycling response",
+          "Different functional outcomes"
+        ],
+        "pages": "Supplied seminar script and Toischer et al. study"
+      }
+    ],
+    "dates": "10 March 2026",
+    "additionalSources": [
+      "Graded Seminar/Cell Biology_Seminar_10Mar26.pptx",
+      "Graded Seminar/Cardiomyocyte Proliferation and Heart Failure.docx"
+    ],
+    "references": [
+      [
+        "Toischer et al. · Journal of Clinical Investigation",
+        "https://doi.org/10.1172/JCI81870"
+      ]
+    ]
+  }
+]

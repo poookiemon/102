@@ -1,0 +1,1527 @@
+[
+  {
+    "topic": "Epigenetics",
+    "title": "Genome evolution and genetic variation",
+    "source": "Cell biology/13th Feb - Xu_Genome_evolve_20250207.pdf",
+    "dates": "13 February 2026",
+    "sections": [
+      {
+        "heading": "Coding changes and their consequences",
+        "intro": "Distinguish a changed DNA letter from a changed protein and from a changed phenotype.",
+        "steps": [
+          "Point mutations arise from damage, copying or repair errors.",
+          "Within coding DNA a substitution can be synonymous, missense or nonsense.",
+          "Insertions and deletions that are not multiples of three can shift the reading frame.",
+          "The sickle-cell example changes glutamate to valine in β-globin; deoxygenated HbS tends to polymerize.",
+          "Regulatory variants can change gene dosage or timing without changing its protein sequence."
+        ],
+        "points": [
+          "Substitution: synonymous/missense/stop",
+          "non-triplet indel → frameshift. HbS Glu→Val → deoxygenated polymerization. Regulatory variation changes expression."
+        ],
+        "cue": "A typo can change the word, the sentence frame, or the amount printed.",
+        "diagram": [
+          "DNA variant",
+          "RNA/protein consequence",
+          "Cellular phenotype"
+        ],
+        "pages": "3–13"
+      },
+      {
+        "heading": "Duplications, domains and mobile DNA",
+        "intro": "Genes can acquire new combinations or roles without inventing every sequence from scratch.",
+        "steps": [
+          "Duplication creates two copies that may retain dosage, acquire separate expression or diverge in function.",
+          "Exon shuffling can recombine existing functional domains.",
+          "DNA transposons change location as DNA; retrotransposons use an RNA intermediate that is copied back into DNA.",
+          "Mobile elements can interrupt genes, supply regulatory sites or promote rearrangements."
+        ],
+        "points": [
+          "Duplication provides spare copies. Exon shuffling recombines domains. Retrotransposons copy through RNA. Insertions can alter gene structure or regulation."
+        ],
+        "cue": "Duplicate, remix, relocate.",
+        "diagram": [
+          "Duplication",
+          "Relaxed constraint on one copy",
+          "Possible divergence"
+        ],
+        "pages": "14–21, 30–35"
+      },
+      {
+        "heading": "Comparative genomics and inheritance",
+        "intro": "Conservation points to possible constraint, not identity of function.",
+        "steps": [
+          "Compare homologous sequences after alignment; high conservation can indicate functional constraint.",
+          "Orthologs diverged by speciation, whereas paralogs arose by duplication.",
+          "Conserved gene order can help locate homologous regions.",
+          "Only germline variants are potentially passed to offspring; somatic mutations contribute to mosaicism within the individual.",
+          "Recombination changes combinations of inherited alleles."
+        ],
+        "points": [
+          "Ortholog: speciation. Paralog: duplication. Conservation suggests constraint. Germline variants can be inherited",
+          "somatic variants generally are not."
+        ],
+        "cue": "Ortho crosses species; para sits alongside.",
+        "diagram": [
+          "Common gene",
+          "Speciation: orthologs",
+          "Duplication: paralogs"
+        ],
+        "pages": "22–29"
+      },
+      {
+        "heading": "Genome architecture and variant detection",
+        "intro": "The appropriate experiment depends on the type of variation.",
+        "steps": [
+          "Coding exons represent only a fraction of the human genome.",
+          "Annotation combines genomic sequence with transcripts and other evidence; RNA-seq can support exon structure and splice junctions but misses unexpressed transcripts in the sampled condition.",
+          "SNPs affect one position, short tandem repeats differ in repeat number and copy-number variants change dosage across a segment.",
+          "Genome-wide variation is not confined to protein-coding sequence."
+        ],
+        "points": [
+          "SNP = one base",
+          "STR = repeat length",
+          "CNV = segment dosage. RNA-seq supports expressed exon structure."
+        ],
+        "cue": "Letter, repeat, or whole block.",
+        "diagram": [
+          "Variant class",
+          "Expected change in reads",
+          "Appropriate measurement"
+        ],
+        "pages": "40–49"
+      }
+    ]
+  },
+  {
+    "topic": "Epigenetics",
+    "title": "Basic analysis of sequencing data",
+    "source": "Epigenetics/Basic_Analysis_Sequencing_Data_Paul_20260220.pdf",
+    "dates": "20 February 2026",
+    "sections": [
+      {
+        "heading": "Read preprocessing and quality",
+        "intro": "A sequence file is a measurement with errors and artefacts.",
+        "steps": [
+          "FASTQ stores reads and base-quality scores; quality scores are not expression values.",
+          "Inspect per-base quality, adapters, library complexity and unusual composition before interpreting differences.",
+          "Trim genuine adapters with an appropriate method; excessive trimming can discard informative signal.",
+          "Evaluate alignment or assignment and identify outlier samples before statistical comparisons."
+        ],
+        "points": [
+          "FASTQ = bases + qualities. Check adapters, quality, assignment and outliers. Trimming should target actual artefacts."
+        ],
+        "cue": "Read the ruler before claiming a difference.",
+        "diagram": [
+          "FASTQ",
+          "Read QC",
+          "Trim if warranted",
+          "Check mapping"
+        ],
+        "pages": "4–7, 15"
+      },
+      {
+        "heading": "Reference alignment and feature calling",
+        "intro": "Counting uses an explicit reference and a unit of measurement.",
+        "steps": [
+          "Alignment places reads at plausible reference locations.",
+          "Mismatches and indels are represented by alignment operations.",
+          "RNA-seq reads can span introns, so splice-aware alignment matters.",
+          "Multi-mappers complicate attribution among similar loci.",
+          "Count reads over annotated genes for expression; identify enriched intervals or peaks for assays such as ChIP-seq.",
+          "Reference graphs can represent known alternatives."
+        ],
+        "points": [
+          "RNA-seq needs splice-aware placement",
+          "multi-mappers ambiguous. Gene counts and enrichment peaks answer different questions."
+        ],
+        "cue": "Place the read before counting the feature.",
+        "diagram": [
+          "Reads",
+          "Reference alignment",
+          "Gene counts or peak calls"
+        ],
+        "pages": "8–17"
+      },
+      {
+        "heading": "Normalization, differential abundance and batches",
+        "intro": "The statistical contrast should reflect biology rather than library load.",
+        "steps": [
+          "Library size and composition influence raw counts; use a normalization appropriate to the assay before comparisons.",
+          "Statistical models separate effect estimates from sampling uncertainty and should use biological replicates.",
+          "Include known batch variables or use designs that balance them.",
+          "Perfect condition–batch confounding cannot be rescued by simply fitting both terms.",
+          "Control false discoveries when testing many features."
+        ],
+        "points": [
+          "Normalize library depth/composition. Model biological replication and batches. Perfect confounding is unidentifiable. FDR controls multiplicity."
+        ],
+        "cue": "Depth changes the number counted, not necessarily biology.",
+        "diagram": [
+          "Count matrix",
+          "Normalization",
+          "Design model",
+          "Effect size + adjusted P"
+        ],
+        "pages": "18–23"
+      },
+      {
+        "heading": "Reference-free assembly",
+        "intro": "With no suitable reference, overlap patterns can reconstruct longer sequences.",
+        "steps": [
+          "A de Bruijn graph splits reads into overlapping k-mers; edges encode sequence overlap.",
+          "The assembly can be formulated as traversing graph edges in a compatible order.",
+          "Repeats cause branches and errors can create false paths.",
+          "Read length, paired-end information and coverage influence how far a reconstruction can be resolved."
+        ],
+        "points": [
+          "k-mers → graph → contigs. Repeats cause ambiguity",
+          "coverage and longer links help."
+        ],
+        "cue": "Puzzle pieces join by overlapping edges.",
+        "diagram": [
+          "Reads",
+          "Overlapping k-mers",
+          "Graph traversal",
+          "Contigs"
+        ],
+        "pages": "24–26"
+      }
+    ]
+  },
+  {
+    "topic": "Epigenetics",
+    "title": "Advanced analysis of sequencing data",
+    "source": "Epigenetics/Advanced_Analysis_Sequencing_Data_Paul_20260223.pdf",
+    "dates": "23 February 2026",
+    "sections": [
+      {
+        "heading": "Master regulator and enrichment analysis",
+        "intro": "A list of changed genes can suggest upstream regulators without proving causality.",
+        "steps": [
+          "Compare significantly changed genes with known target sets and a valid background of measurable genes.",
+          "The hypergeometric test asks how surprising the overlap is under sampling without replacement.",
+          "Ranked gene-set analysis examines coordinated trends without relying entirely on a binary hit cutoff.",
+          "Regulation predictions depend on target annotation, tissue context and correlation; independent perturbation remains necessary."
+        ],
+        "points": [
+          "Target enrichment ≠ demonstrated regulator. Choose measurable background. Ranked analysis uses coordinated trends."
+        ],
+        "cue": "An overlap nominates a suspect, not a culprit.",
+        "diagram": [
+          "Differential signal",
+          "Known target sets",
+          "Enrichment",
+          "Test regulator"
+        ],
+        "pages": "5–13"
+      },
+      {
+        "heading": "Single-cell barcoding and quality control",
+        "intro": "Cells and molecules need distinct labels to interpret sparse measurements.",
+        "steps": [
+          "Cell barcodes group reads by cell or partition; unique molecular identifiers help collapse amplified copies of one original molecule.",
+          "Doublets can mix cell signatures.",
+          "Low detected features or a high mitochondrial-read fraction may flag compromised cells, but thresholds are context-dependent.",
+          "Capture failures create zeros even when a transcript is present."
+        ],
+        "points": [
+          "Cell barcode = cell origin",
+          "UMI = molecule identity. Doublets mix profiles. Zero may reflect sparse capture."
+        ],
+        "cue": "Address first, molecule serial number second.",
+        "diagram": [
+          "Capture",
+          "Cell barcode + UMI",
+          "Count matrix",
+          "QC"
+        ],
+        "pages": "14–24"
+      },
+      {
+        "heading": "PCA, clustering and cell-type annotation",
+        "intro": "A cluster is a pattern that must be interpreted, not a cell identity delivered by the algorithm.",
+        "steps": [
+          "Identify informative genes and reduce dimension with PCA.",
+          "Use a neighbour graph for clustering; visualization helps inspection but distances on a 2D embedding are not literal biological distances.",
+          "Annotate using multiple marker genes and sample context.",
+          "For between-condition inference, cells nested within one donor do not constitute independent donors; use replicate-aware methods."
+        ],
+        "points": [
+          "Variable genes → PCA → graph → clusters → marker annotation. Multiple markers and donor-level replication matter."
+        ],
+        "cue": "Clusters group; markers name; donors replicate.",
+        "diagram": [
+          "Expression matrix",
+          "PCA",
+          "Neighbour graph",
+          "Clusters",
+          "Marker-supported identity"
+        ],
+        "pages": "25–32"
+      },
+      {
+        "heading": "Trajectory inference and pseudotime",
+        "intro": "Ordering a snapshot can suggest a transition but does not directly observe time.",
+        "steps": [
+          "Trajectory methods infer a path or branching topology through similar cell states.",
+          "Direction depends on the chosen root and underlying assumptions.",
+          "Pseudotime is a relative ordering along an inferred path rather than hours elapsed.",
+          "Perturbation or time-course data can test alternative interpretations."
+        ],
+        "points": [
+          "Pseudotime = inferred relative order",
+          "root sets direction. Branches require independent support."
+        ],
+        "cue": "A storyboard order is not a stopwatch.",
+        "diagram": [
+          "Snapshot cells",
+          "State topology",
+          "Chosen root",
+          "Pseudotime"
+        ],
+        "pages": "33–36"
+      }
+    ]
+  },
+  {
+    "topic": "Epigenetics",
+    "title": "Epigenetic regulation and cell identity",
+    "source": "Epigenetics/CVS_Epigenetics_basic_2026_Xiaoying_Tan.pdf",
+    "dates": "24 February 2026",
+    "sections": [
+      {
+        "heading": "Cell identity and reprogramming",
+        "intro": "Different cell types express different parts of effectively the same genome.",
+        "steps": [
+          "DNA encodes molecular potential; transcription factors bind control elements and recruit gene-regulatory machinery.",
+          "Chromatin and environmental signals influence which genes are accessible.",
+          "Differentiation can stabilize a regulatory state.",
+          "Reprogramming shows parts of that state can be reset and does not imply DNA sequence is normally replaced."
+        ],
+        "points": [
+          "Same sequence, different expression and chromatin. Differentiation stabilizes identity",
+          "reprogramming can reset it."
+        ],
+        "cue": "Same library, different books open.",
+        "diagram": [
+          "Signal",
+          "Regulator and chromatin state",
+          "Expression program",
+          "Cell identity"
+        ],
+        "pages": "3–26"
+      },
+      {
+        "heading": "DNA methylation and demethylation",
+        "intro": "The position of a methyl mark matters for its regulatory effect.",
+        "steps": [
+          "DNMTs transfer a methyl group to cytosine, commonly in CpG contexts.",
+          "DNMT1 helps maintain methylation after replication; de novo DNMTs establish marks.",
+          "TET enzymes oxidize 5mC through intermediates that can contribute to active or replication-dependent loss of the mark.",
+          "Dense promoter CpG methylation often associates with silencing; methylation elsewhere is not interpreted identically."
+        ],
+        "points": [
+          "DNMT adds 5mC",
+          "DNMT1 maintenance",
+          "TET oxidation. Promoter CpG methylation often represses",
+          "location matters."
+        ],
+        "cue": "DNMT writes; TET starts the eraser route.",
+        "diagram": [
+          "CpG cytosine",
+          "DNMT → 5mC",
+          "TET oxidation",
+          "Possible demethylation"
+        ],
+        "pages": "27–31"
+      },
+      {
+        "heading": "Nucleosomes and histone marks",
+        "intro": "Wrapping DNA changes the access of transcriptional machinery.",
+        "steps": [
+          "A nucleosome contains DNA around a core histone octamer.",
+          "Histone acetylation neutralizes lysine positive charge and recruits acetylation readers; it commonly supports accessibility.",
+          "Histone methylation does not have a universal outcome: H3K4me3 often marks active promoters, H3K27me3 Polycomb repression.",
+          "Kinases can add phosphorylation to histones.",
+          "Writers, erasers and readers perform different roles."
+        ],
+        "points": [
+          "Nucleosome = DNA + octamer. Acetylation often opens. H3K4me3 active promoter",
+          "H3K27me3 repression. Context determines effect."
+        ],
+        "cue": "K4 often opens the front door; K27 often closes it.",
+        "diagram": [
+          "Mark written",
+          "Reader recruited",
+          "Chromatin interpreted",
+          "Expression changes"
+        ],
+        "pages": "32–41"
+      },
+      {
+        "heading": "Noncoding RNAs and imprinting",
+        "intro": "Regulation can travel through RNA without producing a protein.",
+        "steps": [
+          "miRNA-guided complexes reduce target output through translation inhibition and/or RNA destabilization.",
+          "Long noncoding RNAs can guide protein complexes, scaffold interactions or act through their transcription.",
+          "Imprinting is parent-of-origin-dependent expression maintained by regulatory state; it differs from inheriting a different coding variant."
+        ],
+        "points": [
+          "miRNA → repression/decay. lncRNA → diverse regulatory mechanisms. Imprinting depends on parental origin."
+        ],
+        "cue": "RNA can be a guide, a scaffold or a brake.",
+        "diagram": [
+          "Regulatory RNA",
+          "Recognize target or partner",
+          "Change output"
+        ],
+        "pages": "42–47"
+      },
+      {
+        "heading": "Perturbations establish mechanism",
+        "intro": "Changing a mark or a regulator is stronger evidence than observing a correlation.",
+        "steps": [
+          "A focused regulatory perturbation can distinguish a proposed causal mark from changes downstream of expression.",
+          "Compare matched controls and measure both the intended local modification and transcript output.",
+          "In mixed cell populations, changes in composition can mimic an apparent change in bulk epigenetic state.",
+          "Disease associations still require careful replication."
+        ],
+        "points": [
+          "Correlation nominates marks",
+          "controlled perturbation and local mark + RNA measurements test mechanism. Cell mixtures can confound bulk signal."
+        ],
+        "cue": "Check the switch moved before trusting the lamp.",
+        "diagram": [
+          "Candidate mark",
+          "Controlled perturbation",
+          "Local target check",
+          "Output check"
+        ],
+        "pages": "49–55"
+      }
+    ]
+  },
+  {
+    "topic": "Epigenetics",
+    "title": "Control of gene expression",
+    "source": "Cell biology/Xu_Control_of_Gene_expression.pdf",
+    "dates": "26 February 2026",
+    "sections": [
+      {
+        "heading": "Repressible versus inducible operons",
+        "intro": "Bacterial genes can be controlled together to match nutrient conditions.",
+        "steps": [
+          "The trp operon is normally available for biosynthesis; tryptophan acts as corepressor, enabling repressor binding when the product is plentiful.",
+          "At the lac operon an inducer relieves repressor binding when lactose is available; maximal expression also favours low glucose, which increases cAMP and CAP activation.",
+          "Negative control removes permission; positive control increases transcription."
+        ],
+        "points": [
+          "trp: high Trp turns synthesis down. lac: lactose relieves repression",
+          "low glucose → cAMP–CAP boosts output."
+        ],
+        "cue": "Trp says enough; lac needs milk and little glucose.",
+        "diagram": [
+          "Nutrient",
+          "Repressor/activator state",
+          "Promoter output"
+        ],
+        "pages": "3–14"
+      },
+      {
+        "heading": "Eukaryotic control elements and transcription",
+        "intro": "Enhancers integrate signals across multiple regulatory proteins.",
+        "steps": [
+          "General transcription factors assemble near promoters; specific activators bind enhancer elements and influence initiation through coactivators such as Mediator.",
+          "DNA looping permits a distant enhancer to influence a promoter.",
+          "Cell-type-specific combinations explain how the same factor can have different effects in different contexts.",
+          "Chromatin accessibility gates binding."
+        ],
+        "points": [
+          "Promoter initiates",
+          "enhancer/activator tunes. Looping and combinatorial control confer specificity."
+        ],
+        "cue": "Promoter starts; enhancer turns up the volume.",
+        "diagram": [
+          "Signal",
+          "Enhancer-bound activators",
+          "Promoter complex",
+          "Transcription"
+        ],
+        "pages": "15–30"
+      },
+      {
+        "heading": "RNA processing, translation and protein turnover",
+        "intro": "RNA abundance is only one part of total functional protein.",
+        "steps": [
+          "Splicing changes exon combinations; polyadenylation and capping affect processing and stability.",
+          "Changes in mRNA half-life alter steady-state expression independently of transcription rates.",
+          "Translation initiation controls protein synthesis; processing and degradation control the abundance of functional product.",
+          "Different RNA and protein levels may reflect any intervening stage."
+        ],
+        "points": [
+          "RNA processing + lifetime",
+          "translation efficiency",
+          "protein turnover. RNA and protein need not track."
+        ],
+        "cue": "Readout depends on every step of the assembly line.",
+        "diagram": [
+          "Transcription",
+          "Processing",
+          "Translation",
+          "Protein processing and turnover"
+        ],
+        "pages": "31–37"
+      },
+      {
+        "heading": "Noncoding RNA and development",
+        "intro": "Cell-state changes require activation and repression in a defined sequence.",
+        "steps": [
+          "miRNA and siRNA guide Argonaute-containing complexes to target RNAs; pairing and context influence repression or cleavage.",
+          "In development, inherited determinants and extracellular inductive signals establish different transcriptional states.",
+          "Master regulators can coordinate many genes, but their effects depend on accessibility and other factors."
+        ],
+        "points": [
+          "Small RNA guides repression. Determinants + induction → sequential gene programs. Master regulators work in context."
+        ],
+        "cue": "Signals set location; gene programs set fate.",
+        "diagram": [
+          "Determinants + nearby signals",
+          "Regulatory factors",
+          "Cell-specific expression"
+        ],
+        "pages": "38–50"
+      }
+    ]
+  },
+  {
+    "topic": "Epigenetics",
+    "title": "State-of-the-art epigenetics methods",
+    "source": "Epigenetics/CVS_State_of_the_art_Methods_2026_Xiaoying_Tan_new.pdf",
+    "dates": "27 February 2026",
+    "sections": [
+      {
+        "heading": "PCR, qPCR and sequencing chemistry",
+        "intro": "Match amplification or sequencing chemistry to the measurement sought.",
+        "steps": [
+          "PCR amplifies a chosen fragment through repeated denaturation, priming and extension. qPCR follows accumulation using fluorescence; a lower threshold cycle indicates more starting template under matched efficiency.",
+          "Sanger uses terminating ddNTPs to create size-resolved fragments; short-read sequencing reads many molecules in parallel, whereas long reads can resolve longer or repetitive regions."
+        ],
+        "points": [
+          "PCR amplifies",
+          "qPCR estimates template from threshold",
+          "ddNTP stops Sanger extension",
+          "short reads scale, long reads span."
+        ],
+        "cue": "Lower threshold cycle means less amplification needed.",
+        "diagram": [
+          "Template",
+          "Amplify or sequence",
+          "Signal",
+          "Infer abundance or order"
+        ],
+        "pages": "2–18"
+      },
+      {
+        "heading": "DNA methylation measurements",
+        "intro": "Enrichment, base-level calls and accessibility are separate readouts.",
+        "steps": [
+          "MeDIP pulls down methylated DNA fragments and gives region-level enrichment.",
+          "Bisulfite converts unmodified cytosine to a base read as T and typically retains 5mC as C; standard bisulfite does not distinguish 5mC from 5hmC.",
+          "MS-HRM exploits melting differences in converted products and depends on calibrated standards.",
+          "ATAC-seq detects accessible DNA, not methylation directly."
+        ],
+        "points": [
+          "MeDIP enrichment",
+          "bisulfite modification-sensitive base calls",
+          "MS-HRM melt profile",
+          "ATAC accessibility."
+        ],
+        "cue": "Ask what the reagent recognizes before reading its signal.",
+        "diagram": [
+          "Question",
+          "Choose enrichment, conversion, or accessibility",
+          "Interpret the correct readout"
+        ],
+        "pages": "23–34"
+      },
+      {
+        "heading": "ChIP, cleavage-based mapping and accessibility",
+        "intro": "Antibody-targeted binding maps differ from open-chromatin maps.",
+        "steps": [
+          "ChIP enriches fragments bound by a protein or carrying a histone mark; assess antibody specificity and input/background.",
+          "CUT&RUN localizes nuclease cleavage near a targeted protein, while CUT&Tag uses targeted transposition to mark nearby DNA.",
+          "ATAC uses transposase accessibility without antibody targeting.",
+          "Compare matching samples before interpreting a change in signal."
+        ],
+        "points": [
+          "ChIP enriches bound fragments. CUT&RUN cleaves near target",
+          "CUT&Tag tags near target. ATAC measures access."
+        ],
+        "cue": "ChIP pulls; RUN cuts; Tag labels; ATAC enters.",
+        "diagram": [
+          "Chromatin target",
+          "Assay-specific capture or tagging",
+          "Map reads",
+          "Interrogate genomic regions"
+        ],
+        "pages": "33–43"
+      },
+      {
+        "heading": "RNA function, signal and causality",
+        "intro": "A noncoding RNA’s location, partners and function are different questions.",
+        "steps": [
+          "qPCR or sequencing measures abundance; in situ approaches address location.",
+          "Interaction assays support molecular associations.",
+          "Perturbation with appropriate controls and rescue can clarify function.",
+          "In targeted epigenetic studies compare target, off-target and phenotypic readouts rather than treating expression recovery alone as complete specificity evidence."
+        ],
+        "points": [
+          "Measure abundance, localization, partners and function separately. Test specificity and rescue when possible."
+        ],
+        "cue": "Find it, link it, perturb it, rescue it.",
+        "diagram": [
+          "Candidate",
+          "Measure and localize",
+          "Test partners",
+          "Functional perturbation"
+        ],
+        "pages": "44–58"
+      }
+    ]
+  },
+  {
+    "topic": "Epigenetics",
+    "title": "Genomic organization and chromatin in cardiovascular disease",
+    "source": "Epigenetics/4th march CVS_2026.pdf",
+    "dates": "4 March 2026",
+    "sections": [
+      {
+        "heading": "Chromatin packing and accessible genes",
+        "intro": "Physical genome packaging helps explain which loci are available for transcription.",
+        "steps": [
+          "Nucleosomes compact genomic DNA; accessibility is shaped by remodeling and covalent modifications.",
+          "Histone tails and histone core surfaces support different interactions.",
+          "Chromosomal organization is three-dimensional and can bring distant regulatory elements near a promoter.",
+          "Expression effects depend on locus and cell type."
+        ],
+        "points": [
+          "Nucleosomes compact",
+          "histone modifications and remodeling change access. Three-dimensional contacts can support distal regulation."
+        ],
+        "cue": "Far on the sequence can be near in the nucleus.",
+        "diagram": [
+          "DNA",
+          "Nucleosomes",
+          "Three-dimensional contacts",
+          "Regulatory access"
+        ],
+        "pages": "2–7"
+      },
+      {
+        "heading": "Fibroblast activation and epigenetic memory",
+        "intro": "A transient stress can leave a persistent fibrotic state.",
+        "steps": [
+          "Injury recruits and activates fibroblasts, increasing extracellular-matrix production.",
+          "Persistent reprogramming can maintain activated states even after an initiating signal fades.",
+          "The lecture discusses RASAL1 repression associated with methylation as a mechanistic example; distinguish model evidence from established clinical benefit.",
+          "Kidney fibrosis can contribute to progressive chronic kidney disease and cardiovascular risk."
+        ],
+        "points": [
+          "Injury → fibroblast activation → matrix. Repressive marks can sustain activation. Model result ≠ treatment proof."
+        ],
+        "cue": "The signal can leave before the mark does.",
+        "diagram": [
+          "Injury",
+          "Activated fibroblast",
+          "Epigenetic persistence",
+          "Fibrosis"
+        ],
+        "pages": "8–24"
+      },
+      {
+        "heading": "Cell-free DNA and biomarkers",
+        "intro": "A cell-free DNA result reflects release, source, clearance and measurement.",
+        "steps": [
+          "Tissue injury may release DNA into the circulation.",
+          "Abundance can rise without uniquely identifying tissue of origin; tissue-associated methylation patterns can add information.",
+          "Uptake or inflammatory associations do not alone prove pathogenicity.",
+          "A predictive model needs independent validation and performance assessment before clinical application."
+        ],
+        "points": [
+          "cfDNA release is nonspecific",
+          "methylation can inform origin. Biomarkers need validation and causal claims need experiments."
+        ],
+        "cue": "DNA in blood gives a clue, not an address by itself.",
+        "diagram": [
+          "Tissue release",
+          "Circulating DNA",
+          "Methylation or abundance signal",
+          "Validated interpretation"
+        ],
+        "pages": "25–36"
+      }
+    ]
+  },
+  {
+    "topic": "Signal_Transduction",
+    "title": "Junctional membrane complexes and local calcium signaling",
+    "source": "Signal transduction/27th Feb - Junctional_complexes_Lehnart-Handout.pdf",
+    "dates": "27 February 2026",
+    "sections": [
+      {
+        "heading": "Dyads couple membrane voltage to SR calcium",
+        "intro": "Heart muscle must release calcium at nearly the same time throughout a cell.",
+        "steps": [
+          "A T-tubule carries the surface depolarization into the cell.",
+          "L-type Ca²⁺ channels in its membrane admit a small calcium trigger into the narrow dyadic space.",
+          "Nearby RyR2 clusters in junctional SR sense that trigger and release SR calcium.",
+          "Ca²⁺ binds troponin C and promotes contraction; SERCA and NCX help restore low cytosolic Ca²⁺."
+        ],
+        "points": [
+          "T-tubule voltage → CaV1.2 influx → local RyR2 release → troponin C. SERCA refills SR",
+          "NCX extrudes Ca²⁺."
+        ],
+        "cue": "CaV knocks, RyR opens the store.",
+        "diagram": [
+          "Depolarization",
+          "Trigger Ca²⁺ from outside",
+          "RyR2 opens",
+          "SR Ca²⁺",
+          "Contraction"
+        ],
+        "pages": "1–4, 9–11"
+      },
+      {
+        "heading": "Sparks, release units and arrhythmia",
+        "intro": "A spark reports local release, while a wave can disturb the whole cell electrically.",
+        "steps": [
+          "A release unit comprises several RyR2 channels that can open together.",
+          "Their brief local release is a calcium spark; coordinated sparks underpin the normal whole-cell transient.",
+          "Abnormal diastolic release can propagate as a calcium wave.",
+          "Forward NCX removes Ca²⁺ in exchange for three incoming Na⁺, creating net inward current that may initiate a delayed afterdepolarization."
+        ],
+        "points": [
+          "Spark = local RyR cluster. Synchronized sparks → transient. Diastolic wave → forward NCX inward current → potential DAD."
+        ],
+        "cue": "Spark is local; wave can push voltage.",
+        "diagram": [
+          "RyR2 leak",
+          "Propagating Ca²⁺ wave",
+          "Inward NCX current",
+          "Delayed afterdepolarization"
+        ],
+        "pages": "5–15"
+      },
+      {
+        "heading": "Junctophilin links membranes",
+        "intro": "The distance between the calcium trigger and release channel is a functional feature.",
+        "steps": [
+          "Junctophilin-2 spans or associates with different membranes via distinct regions, tethering junctional SR near the T-tubule.",
+          "Its MORN motifs interact with plasma-membrane lipids and its transmembrane region anchors to SR.",
+          "Local geometry and regulation support efficient CaV1.2-to-RyR2 communication.",
+          "Altered positioning can cause heterogeneous release even if both channel types are present."
+        ],
+        "points": [
+          "JPH2 MORN motifs engage membrane",
+          "SR anchor maintains narrow dyad. Geometry governs trigger efficiency."
+        ],
+        "cue": "Junctophilin keeps the junction close.",
+        "diagram": [
+          "JPH2 tether",
+          "Narrow cleft",
+          "High local trigger concentration",
+          "Synchronized release"
+        ],
+        "pages": "16–22"
+      },
+      {
+        "heading": "JPH2 remodeling and measurement",
+        "intro": "Dyadic disruption has structural, electrical and molecular readouts.",
+        "steps": [
+          "After injury, changes in JPH2 or proteolytic cleavage can reorganize T-tubules and RyR2 clustering.",
+          "A cleavage fragment can have a different role and cellular destination from full-length junctional JPH2.",
+          "Colocalization supports spatial association, but functional measurements of sparks or transients test the consequence.",
+          "Disease models establish a plausible contribution, not a universal mechanism across all heart failure."
+        ],
+        "points": [
+          "JPH2 loss/remodeling → disrupted dyads",
+          "cleavage fragments may move. Structure and function provide different evidence."
+        ],
+        "cue": "Check the tether, then check the calcium.",
+        "diagram": [
+          "Disease stress",
+          "JPH2 remodeling",
+          "Microdomain reorganization",
+          "Changed calcium release"
+        ],
+        "pages": "23–26"
+      }
+    ]
+  },
+  {
+    "topic": "Signal_Transduction",
+    "title": "Titin isoforms and dilated cardiomyopathy",
+    "source": "Signal transduction/27th Feb - Molecular_force_generation_and_muscle_cells-Titin-Handout.pdf",
+    "dates": "27 February 2026",
+    "sections": [
+      {
+        "heading": "Titin as an elastic sarcomere scaffold",
+        "intro": "Titin connects structural alignment with passive stiffness.",
+        "steps": [
+          "Titin spans from Z-disc to M-line in a half-sarcomere.",
+          "Its extensible I-band region contributes passive force as the sarcomere extends.",
+          "Cardiac splice isoforms differ in extensible segment length; longer spring regions generally support greater compliance.",
+          "Titin's functions complement, rather than replace, actin–myosin active force generation."
+        ],
+        "points": [
+          "Titin Z→M",
+          "extensible I-band spring. Longer isoform generally more compliant. Myosin provides active force."
+        ],
+        "cue": "Titin springs; myosin pulls.",
+        "diagram": [
+          "Z-disc",
+          "Titin spring",
+          "Thick filament support",
+          "M-line"
+        ],
+        "pages": "1–2"
+      },
+      {
+        "heading": "Why transcript usage matters for TTN variants",
+        "intro": "A truncating DNA variant matters most when the affected sequence is used in the heart.",
+        "steps": [
+          "TTN has many exons and splice isoforms.",
+          "An exon included in most cardiac transcripts has much more opportunity to produce a disease-relevant truncation than one commonly skipped.",
+          "Truncating variants can lead to loss of functional titin and/or abnormal truncated products, with context-dependent effects on assembly and turnover.",
+          "Variant location alone should not be treated as a definitive individual diagnosis."
+        ],
+        "points": [
+          "High exon inclusion increases potential cardiac impact. Loss of full-length titin and truncated protein effects may coexist."
+        ],
+        "cue": "A lost chapter matters if the heart reads it.",
+        "diagram": [
+          "TTN variant",
+          "Cardiac exon inclusion",
+          "Full-length/truncated balance",
+          "Sarcomere effect"
+        ],
+        "pages": "1–3"
+      }
+    ]
+  },
+  {
+    "topic": "Signal_Transduction",
+    "title": "Receptor kinases and kinase signaling",
+    "source": "Signal transduction/2nd March - CVS_Lecture_Receptor_kinases.pdf",
+    "dates": "2 March 2026",
+    "sections": [
+      {
+        "heading": "Why phosphorylation transmits a signal",
+        "intro": "A phosphorylation event can recruit new partners, change enzyme activity or alter localization.",
+        "steps": [
+          "A kinase transfers phosphate, often from ATP, to a suitable residue.",
+          "A phosphatase removes it.",
+          "Receptor kinases convert extracellular binding into intracellular phosphorylation; adaptor domains then recognize selected phosphosites.",
+          "Pathway output depends on substrate recognition, localization, feedback and opposing phosphatases."
+        ],
+        "points": [
+          "Kinase adds",
+          "phosphatase removes. Sites act as activity switches or docking addresses."
+        ],
+        "cue": "A phosphate can be a switch or a name tag.",
+        "diagram": [
+          "Ligand",
+          "Receptor activation",
+          "Phosphorylated sites",
+          "Selected partners"
+        ],
+        "pages": "3–8"
+      },
+      {
+        "heading": "RTKs and adaptor docking",
+        "intro": "Tyrosine phosphorylation can create a platform for several responses to one ligand.",
+        "steps": [
+          "Many RTKs dimerize or rearrange after ligand engagement and phosphorylate tyrosines across the dimer.",
+          "SH2- or PTB-containing proteins recognize selected phosphotyrosine contexts.",
+          "Docked adaptors can recruit enzyme cascades without themselves being enzymes.",
+          "Insulin-family receptors differ in their preassembled organization but still use activation-linked tyrosine phosphorylation."
+        ],
+        "points": [
+          "RTK activation → trans-autophosphorylation → SH2/PTB docking → cascades. Receptors need not all use the same activation geometry."
+        ],
+        "cue": "Pair, phosphorylate, park the adaptor.",
+        "diagram": [
+          "Ligand",
+          "RTK rearrangement",
+          "pTyr docking sites",
+          "Adaptors and effectors"
+        ],
+        "pages": "7–13"
+      },
+      {
+        "heading": "RAS–MAPK versus PI3K–AKT",
+        "intro": "Branching explains why blocking one kinase need not stop an entire receptor response.",
+        "steps": [
+          "Grb2/SOS can turn on Ras by promoting GTP loading; Ras engages Raf, MEK and ERK.",
+          "PI3K instead produces membrane PIP₃, which recruits effectors used in AKT activation.",
+          "PTEN opposes PIP₃ formation.",
+          "A receptor can activate both pathways, and output depends on duration, cell type and feedback.",
+          "Keep GTP loading, protein phosphorylation and lipid phosphorylation separate."
+        ],
+        "points": [
+          "Grb2/SOS → Ras-GTP → Raf → MEK → ERK. PI3K → PIP₃ → AKT",
+          "PTEN opposes. Branches can run concurrently."
+        ],
+        "cue": "RAS runs a relay; PI3K paints a lipid landing pad.",
+        "diagram": [
+          "Activated RTK",
+          "RAS–MAPK arm or PI3K–AKT arm",
+          "Context-dependent output"
+        ],
+        "pages": "13–18"
+      },
+      {
+        "heading": "Cardiac survival, growth and cytokine signaling",
+        "intro": "The same pathway may support adaptation in one setting and remodeling in another.",
+        "steps": [
+          "Cardiac growth and survival are shaped by interacting receptors, kinase cascades and stress.",
+          "Many cytokine receptors lack intrinsic kinase activity and recruit JAK kinases instead.",
+          "Activated JAKs phosphorylate receptor motifs and STATs; STATs can dimerize and alter transcription.",
+          "The lecture discusses individual STATs and stress models, so do not equate any STAT activation with an identical effect on the heart."
+        ],
+        "points": [
+          "Cytokine receptor + JAK → pSTAT → dimer → transcription. RTK and cytokine pathways differ at the receptor. Context matters for adaptation versus injury."
+        ],
+        "cue": "JAK joins a receptor; STAT starts a transcription response.",
+        "diagram": [
+          "Cytokine",
+          "Receptor-associated JAK",
+          "pSTAT dimer",
+          "Nuclear gene program"
+        ],
+        "pages": "19–32"
+      }
+    ]
+  },
+  {
+    "topic": "Signal_Transduction",
+    "title": "GPCR signaling and desensitization",
+    "source": "Signal transduction/Lutz_GPCR_2026.pdf",
+    "dates": "2 March 2026",
+    "sections": [
+      {
+        "heading": "Receptor classes and ligand efficacy",
+        "intro": "Binding strength and ability to activate a receptor are different properties.",
+        "steps": [
+          "GPCRs are seven-transmembrane receptors; distinct families and conformations explain diversity of ligands and responses.",
+          "A full agonist can produce the system's maximal response, a partial agonist has lower efficacy, an antagonist blocks agonist action and an inverse agonist reduces constitutive activity.",
+          "Apparent potency depends on assay and receptor reserve, so do not infer efficacy solely from EC50."
+        ],
+        "points": [
+          "7-TM receptors",
+          "affinity ≠ efficacy. Partial agonist lower maximum. Antagonist blocks",
+          "inverse agonist lowers basal activity."
+        ],
+        "cue": "Affinity is grip; efficacy is what happens after gripping.",
+        "diagram": [
+          "Ligand occupancy",
+          "Receptor conformation",
+          "Coupling",
+          "Measured response"
+        ],
+        "pages": "1–14"
+      },
+      {
+        "heading": "GDP–GTP cycling and G-protein families",
+        "intro": "A GPCR is a switch controller, while G proteins transmit its state.",
+        "steps": [
+          "Activated receptor accelerates GDP release on Gα, allowing GTP binding.",
+          "Gα-GTP and Gβγ can each regulate effectors.",
+          "Gαs typically activates adenylyl cyclase, Gαi inhibits it and Gαq activates PLCβ; downstream IP₃ and DAG convey Ca²⁺ and PKC signals.",
+          "Gα hydrolyses GTP to GDP; RGS proteins accelerate shutdown as GAPs.",
+          "Receptor, tissue and coupling determine output."
+        ],
+        "points": [
+          "GPCR acts as GEF",
+          "Gα-GTP and Gβγ signal. Gs ↑AC",
+          "Gi ↓AC",
+          "Gq→PLCβ. RGS speeds hydrolysis."
+        ],
+        "cue": "s stimulates, i inhibits, q cuts PIP₂.",
+        "diagram": [
+          "Agonist",
+          "Gα GDP release",
+          "GTP binding",
+          "Effector",
+          "GTP hydrolysis"
+        ],
+        "pages": "15–22"
+      },
+      {
+        "heading": "Cardiac and smooth-muscle consequences",
+        "intro": "The same cAMP second messenger can lead to different organ-level effects.",
+        "steps": [
+          "Cardiac β-adrenoceptor signaling raises local cAMP and PKA activity, modifying channels and Ca²⁺ handling.",
+          "Smooth-muscle Gq activation can raise Ca²⁺ through IP₃, activate Ca²⁺–calmodulin and myosin light-chain kinase, and favour contraction.",
+          "In some smooth muscles cAMP/PKA reduces contractility through different substrates.",
+          "Match second messenger to cell-specific effector."
+        ],
+        "points": [
+          "Heart β/Gs/cAMP/PKA modifies Ca²⁺ handling. Smooth-muscle Gq/IP₃/Ca²⁺/MLCK promotes contraction. Substrates determine response."
+        ],
+        "cue": "Same messenger, different workshop.",
+        "diagram": [
+          "Receptor in specific tissue",
+          "Second messenger",
+          "Local effector",
+          "Organ response"
+        ],
+        "pages": "18–23"
+      },
+      {
+        "heading": "GRKs, arrestins and biased responses",
+        "intro": "Repeated exposure can shift both signal strength and the route it takes.",
+        "steps": [
+          "GRKs phosphorylate occupied GPCRs and recruit β-arrestin.",
+          "Arrestin can impair G-protein coupling, support internalization and scaffold alternative signaling.",
+          "Homologous desensitization preferentially affects the activated receptor; heterologous feedback through shared kinases may affect multiple receptors.",
+          "Biased agonism means relative preference among signaling outputs compared under matched conditions; expression level and amplification can mimic bias."
+        ],
+        "points": [
+          "GRK → receptor phosphorylation → β-arrestin → uncoupling/trafficking/scaffolding. Homologous specific",
+          "heterologous broader. Bias comparison needs matched context."
+        ],
+        "cue": "Arrestin redirects; it does not just arrest.",
+        "diagram": [
+          "Activated receptor",
+          "GRK phosphosites",
+          "β-arrestin",
+          "Uncouple, internalize or scaffold"
+        ],
+        "pages": "24–34"
+      }
+    ]
+  },
+  {
+    "topic": "Signal_Transduction",
+    "title": "Cyclic nucleotides and signaling microdomains",
+    "source": "Cell biology/2025-03-04_Cyclic_nucleotide_signaling-Handout.pdf",
+    "dates": "4 March 2026",
+    "sections": [
+      {
+        "heading": "Calcium and calmodulin decoding",
+        "intro": "Local calcium depends on where it enters or leaves and which sensor reads it.",
+        "steps": [
+          "Ca²⁺ changes in amplitude, duration and frequency encode distinct signals.",
+          "Ca²⁺ binding changes calmodulin conformation and enables target binding or regulation.",
+          "Cardiac calcium dysregulation can arise from variant sensors even if the proteins generating the initial stimulus remain present.",
+          "Buffers, uptake and extrusion shape the signal around a source."
+        ],
+        "points": [
+          "Ca²⁺ pattern → calmodulin conformation → target regulation. Sources and sinks set spatial reach."
+        ],
+        "cue": "Calcium is the key; calmodulin turns the lock.",
+        "diagram": [
+          "Ca²⁺ source",
+          "Local pulse",
+          "Calmodulin binding",
+          "Target response"
+        ],
+        "pages": "2–8"
+      },
+      {
+        "heading": "Cyclic nucleotide amplification",
+        "intro": "One receptor can change many local targets without staying active indefinitely.",
+        "steps": [
+          "Adenylyl cyclase converts ATP to cAMP; guanylyl cyclases make cGMP from GTP. cAMP can activate PKA and Epac, and cGMP can activate PKG; cyclic nucleotides can also regulate channels.",
+          "Activation cascades amplify signals, while phosphodiesterases hydrolyze cyclic nucleotides and suppress or terminate signals."
+        ],
+        "points": [
+          "AC: ATP→cAMP",
+          "GC: GTP→cGMP. cAMP→PKA/Epac",
+          "cGMP→PKG. PDEs hydrolyse."
+        ],
+        "cue": "Cyclases make the ring; PDEs break it.",
+        "diagram": [
+          "Receptor",
+          "Active cyclase",
+          "Cyclic nucleotide",
+          "Effector activation",
+          "PDE clearance"
+        ],
+        "pages": "9–13"
+      },
+      {
+        "heading": "AKAP and PDE compartmentation",
+        "intro": "The cell is not a single well-mixed compartment for cAMP.",
+        "steps": [
+          "AKAPs position PKA near a target and can organize associated regulatory enzymes.",
+          "PDEs create local degradation sinks that constrain cAMP spread.",
+          "Cardiac β-adrenergic input may regulate CaV1.2 at the T-tubule, RyR2 at the SR, and phospholamban/SERCA at another local complex.",
+          "Equal whole-cell cAMP can therefore produce distinct local phosphorylation and Ca²⁺ effects."
+        ],
+        "points": [
+          "AKAP positions PKA",
+          "PDE confines signal. Different microdomains regulate CaV1.2, RyR2 and PLN/SERCA."
+        ],
+        "cue": "AKAP anchors; PDE drains.",
+        "diagram": [
+          "Local synthesis",
+          "Restricted cAMP pool",
+          "Anchored effector",
+          "Local target"
+        ],
+        "pages": "14–19"
+      },
+      {
+        "heading": "FRET biosensors and controls",
+        "intro": "A distributed biosensor reports a different signal from a targeted one.",
+        "steps": [
+          "FRET depends on proximity and orientation of donor and acceptor fluorophores.",
+          "Ligand binding changes the sensor conformation; donor/acceptor intensity ratio reports that change.",
+          "A sensor targeted to a protein complex samples a local pool.",
+          "The sign of ratio change depends on sensor design, while photobleaching, expression and localization must be controlled."
+        ],
+        "points": [
+          "Binding changes FRET ratio. Targeted sensors report a microdomain. Check calibration, bleaching and localization."
+        ],
+        "cue": "Where the sensor sits is what it sees.",
+        "diagram": [
+          "Targeted sensor",
+          "Ligand binding",
+          "Conformation change",
+          "Donor/acceptor ratio"
+        ],
+        "pages": "20–24"
+      }
+    ]
+  },
+  {
+    "topic": "Signal_Transduction",
+    "title": "Redox signaling in cardiovascular cells",
+    "source": "Signal transduction/Lutz_Redox_signaling_2026.pdf",
+    "dates": "5 March 2026",
+    "sections": [
+      {
+        "heading": "Which species and which source?",
+        "intro": "Different reactive species travel, react and signal differently.",
+        "steps": [
+          "Superoxide can arise from NADPH oxidases, mitochondrial electron leak and uncoupled nitric oxide synthase.",
+          "Superoxide dismutation produces hydrogen peroxide; reaction with nitric oxide can produce peroxynitrite, reducing nitric oxide bioavailability.",
+          "NOX isoforms differ in localization, regulation and predominant detectable products.",
+          "Uncoupling can shift NOS from nitric oxide toward superoxide production."
+        ],
+        "points": [
+          "O₂•⁻ → H₂O₂ by dismutation, or combines with NO → ONOO⁻. Source and site determine effect."
+        ],
+        "cue": "Ask which species, which source, which site.",
+        "diagram": [
+          "Electron transfer",
+          "Superoxide",
+          "H₂O₂ or peroxynitrite",
+          "Local target"
+        ],
+        "pages": "2–12"
+      },
+      {
+        "heading": "Reversible switches versus damage",
+        "intro": "Oxidation can encode a signal or permanently damage a cell component.",
+        "steps": [
+          "Reactive cysteines can undergo modifications such as disulfide formation or sulfenylation.",
+          "Their susceptibility depends on local environment and accessibility, rather than total cysteine count.",
+          "Reducing systems can reverse many signaling modifications; extensive oxidation or protein carbonylation can be persistent damage.",
+          "Cardiovascular targets include ion-handling proteins and kinases, linking redox state to function."
+        ],
+        "points": [
+          "Cys environment controls susceptibility. Reversible thiol modifications can signal",
+          "carbonylation often marks persistent damage."
+        ],
+        "cue": "A reversible switch is different from a burned wire.",
+        "diagram": [
+          "Local oxidant",
+          "Cysteine state changes",
+          "Target activity changes",
+          "Recovery or injury"
+        ],
+        "pages": "13–21"
+      },
+      {
+        "heading": "Antioxidant systems and interpretation",
+        "intro": "Enzymes handle different oxidants and require recycling.",
+        "steps": [
+          "Superoxide dismutase converts superoxide to H₂O₂.",
+          "Catalase, glutathione peroxidases and peroxiredoxins help remove peroxides.",
+          "Glutathione and thioredoxin systems restore reducing capacity.",
+          "Broad antioxidant supplementation is not equivalent to selectively modifying a cellular redox microdomain, and biological findings do not establish clinical benefit."
+        ],
+        "points": [
+          "SOD makes H₂O₂ from superoxide",
+          "CAT/GPx/Prx handle peroxide",
+          "GSH/Trx restore reducing capacity."
+        ],
+        "cue": "SOD changes the species; peroxide enzymes finish the job.",
+        "diagram": [
+          "O₂•⁻",
+          "SOD",
+          "H₂O₂",
+          "CAT, GPx or Prx",
+          "Water"
+        ],
+        "pages": "22–26"
+      },
+      {
+        "heading": "Oxidant probes and causal controls",
+        "intro": "A fluorescent change can reflect probe behavior as well as an oxidant change.",
+        "steps": [
+          "Small-molecule fluorescent probes can respond indirectly or to multiple species.",
+          "Genetically encoded sensors can report local changes but may be affected by targeting, pH or expression.",
+          "Use sensor-appropriate calibrations and controls; use time courses and perturbations of the proposed source before claiming a specific pathway."
+        ],
+        "points": [
+          "Probe signal ≠ unambiguous species. Check pH, targeting, calibration and source-specific controls."
+        ],
+        "cue": "A bright probe is a clue, not a species label.",
+        "diagram": [
+          "Probe at known site",
+          "Fluorescence change",
+          "Control alternative explanations",
+          "Infer local redox response"
+        ],
+        "pages": "27–30"
+      }
+    ]
+  },
+  {
+    "topic": "Signal_Transduction",
+    "title": "Vascular cells and vascular inflammation",
+    "source": "Cell biology/Lecture_Eildermann_Vascular_cells_and_vascular_inflammation_20260309.pdf",
+    "dates": "9 March 2026",
+    "sections": [
+      {
+        "heading": "Endothelial barrier and communication",
+        "intro": "The endothelium governs exchange, signalling and local thrombosis.",
+        "steps": [
+          "Tight junctions restrict paracellular passage, adherens junctions link neighbouring cells to the actin cytoskeleton, integrins connect cells with extracellular matrix and gap junctions enable intercellular transfer of small signals.",
+          "Weibel–Palade bodies store endothelial proteins including von Willebrand factor.",
+          "Endothelial integrity supports a selectively permeable, antithrombotic surface."
+        ],
+        "points": [
+          "Tight seals",
+          "adherens connects cells",
+          "integrins connect matrix",
+          "gap junctions communicate. Weibel–Palade releases vWF."
+        ],
+        "cue": "Seal, hold, anchor, talk.",
+        "diagram": [
+          "Endothelial structure",
+          "Barrier and communication",
+          "Controlled vascular exchange"
+        ],
+        "pages": "13–23"
+      },
+      {
+        "heading": "Vascular injury and haemostasis",
+        "intro": "A quick local plug limits blood loss, but its activation must remain localized.",
+        "steps": [
+          "Vasoconstriction reduces local flow.",
+          "Exposed matrix recruits platelets, with vWF helping tether them to exposed collagen; activated platelets aggregate.",
+          "Coagulation leads to thrombin generation and fibrin, which reinforces the platelet plug.",
+          "A platelet-rich primary plug and fibrin-rich stabilization are linked but distinct targets."
+        ],
+        "points": [
+          "Vasoconstriction → platelet adhesion/activation/aggregation → thrombin → fibrin. vWF tethers platelets."
+        ],
+        "cue": "Platelets plug; fibrin fastens.",
+        "diagram": [
+          "Vascular injury",
+          "Platelet attachment and activation",
+          "Aggregation",
+          "Fibrin stabilization"
+        ],
+        "pages": "25–54"
+      },
+      {
+        "heading": "Acute inflammation and leukocyte recruitment",
+        "intro": "Recruitment uses distinct adhesive steps, and different molecular defects affect different stages.",
+        "steps": [
+          "Inflammatory signals increase endothelial adhesion molecules.",
+          "Selectins support rolling; chemokine signalling activates leukocyte integrins; firm adhesion then enables transmigration.",
+          "Once in tissue, leukocytes follow local gradients.",
+          "The inflammatory response can remove damage but also injure the vessel if sustained."
+        ],
+        "points": [
+          "Selectins roll → chemokines activate → integrins grip → transmigration. Sustained activation can damage tissue."
+        ],
+        "cue": "Roll, signal, grip, cross.",
+        "diagram": [
+          "Activated endothelium",
+          "Rolling",
+          "Firm adhesion",
+          "Transmigration"
+        ],
+        "pages": "55–89"
+      },
+      {
+        "heading": "Intimal hyperplasia and smooth-muscle plasticity",
+        "intro": "Different disease mechanisms can narrow vessels despite similar appearances.",
+        "steps": [
+          "Vascular injury or intervention can shift smooth-muscle cells away from a contractile phenotype toward migration, proliferation and matrix production.",
+          "Accumulation in the intima can narrow the lumen and contribute to restenosis.",
+          "Compare this with medial calcification, arteriolar wall thickening and atherosclerotic lipid-rich plaques; distinguish anatomical compartment and dominant process."
+        ],
+        "points": [
+          "Injury → synthetic/proliferative VSMCs → intimal growth/restenosis. Medial calcification and lipid-rich atheroma differ."
+        ],
+        "cue": "Intima grows inward; the media can stiffen.",
+        "diagram": [
+          "Injury",
+          "VSMC phenotype shift",
+          "Migration + matrix",
+          "Neointimal narrowing"
+        ],
+        "pages": "2–10, 90–102"
+      }
+    ]
+  },
+  {
+    "topic": "Signal_Transduction",
+    "title": "Systems biology and data-driven medicine",
+    "source": "Signal transduction/beissbarth20260310SysbioCVS.pdf",
+    "dates": "10 March 2026",
+    "sections": [
+      {
+        "heading": "From molecular data to biological questions",
+        "intro": "Different layers of the system have different uncertainties and meanings.",
+        "steps": [
+          "Genomic variation, RNA abundance, protein abundance and molecular interactions are complementary, not interchangeable.",
+          "Omics workflows first measure and process signals before generating features for analysis.",
+          "Integrating data can add context but also adds missingness, batch effects and mismatched units.",
+          "Formulate the question before choosing features."
+        ],
+        "points": [
+          "Omics layers measure different objects. Processing precedes feature construction. Multi-omics still requires aligned samples and design."
+        ],
+        "cue": "DNA potential, RNA message, protein machinery.",
+        "diagram": [
+          "Biological question",
+          "Appropriate omics layer",
+          "Processed features",
+          "Interpretation"
+        ],
+        "pages": "1–22"
+      },
+      {
+        "heading": "Differential expression and experimental design",
+        "intro": "Thousands of estimates invite false discoveries if variation and multiplicity are ignored.",
+        "steps": [
+          "Estimate biological effects while modelling variability across independent samples.",
+          "Control relevant covariates and normalize before interpreting count differences.",
+          "A small p-value is not a large effect, and many individual tests require multiplicity control.",
+          "Distinguish differential expression from prediction of future outcomes."
+        ],
+        "points": [
+          "Separate effect from uncertainty. Biological replicates and batch control matter. Adjust for many tests."
+        ],
+        "cue": "How big? How sure? How many tests?",
+        "diagram": [
+          "Expression matrix",
+          "Design and model",
+          "Effect + uncertainty",
+          "Multiplicity-adjusted results"
+        ],
+        "pages": "20–30"
+      },
+      {
+        "heading": "Training, validation and overfitting",
+        "intro": "A model can memorize its dataset rather than learn portable biology.",
+        "steps": [
+          "Train and tune on data separate from the final test set, keeping the patient or biological unit intact across splits.",
+          "Small samples and many features make overfitting easy.",
+          "Perform feature selection using training data within the validation procedure.",
+          "Biological networks can inform feature design, but external validation tests whether a model generalizes."
+        ],
+        "points": [
+          "Split by independent unit",
+          "learn features inside train",
+          "validate externally. High dimension risks overfit."
+        ],
+        "cue": "No peeking at the answer sheet during training.",
+        "diagram": [
+          "Train data",
+          "Feature selection and fit",
+          "Held-out evaluation",
+          "External validation"
+        ],
+        "pages": "31–46"
+      },
+      {
+        "heading": "Ontology and enrichment",
+        "intro": "Annotated groups can turn a list of genes into a testable hypothesis.",
+        "steps": [
+          "Gene Ontology terms describe molecular function, biological process or cellular component.",
+          "Overrepresentation tests compare selected genes with a defined background; a bad background biases results.",
+          "Ranked gene-set analysis examines coordinated shifts without requiring an arbitrary cutoff.",
+          "Overlap between ontology terms and incomplete annotations limit independence of results."
+        ],
+        "points": [
+          "GO: function, process, location. ORA uses a hit list + background",
+          "ranked analysis uses ordered changes. Enrichment suggests a theme."
+        ],
+        "cue": "Group genes by what, how and where.",
+        "diagram": [
+          "Gene changes",
+          "Appropriate gene sets",
+          "Enrichment test",
+          "Testable mechanism"
+        ],
+        "pages": "48–61"
+      }
+    ]
+  },
+  {
+    "topic": "Signal_Transduction",
+    "title": "Noncanonical G-protein signaling and Wnt",
+    "source": "Signal transduction/WNT_lecture_Modul_II_MCVS_2025.pdf",
+    "dates": "11 March 2026",
+    "sections": [
+      {
+        "heading": "Wnt secretion and receptor choice",
+        "intro": "One family of ligands can activate different pathways depending on its receptor partners.",
+        "steps": [
+          "Wnt proteins are lipid-modified, and trafficking proteins support their delivery.",
+          "Frizzled receptors have seven transmembrane segments; co-receptors can direct branch selection.",
+          "Frizzled plus LRP5/6 supports canonical β-catenin signaling, whereas alternative receptors and co-receptors can engage other outputs.",
+          "The receptor complex and cellular context matter as much as the ligand name."
+        ],
+        "points": [
+          "Wnt lipid processing enables signaling",
+          "Frizzled + LRP5/6 favours canonical branch. Alternative complexes yield alternative outputs."
+        ],
+        "cue": "Frizzled is the fork; co-receptors choose the road.",
+        "diagram": [
+          "Wnt ligand",
+          "Frizzled + co-receptor",
+          "Branch selection"
+        ],
+        "pages": "5–18"
+      },
+      {
+        "heading": "β-catenin destruction versus stabilization",
+        "intro": "Canonical signaling uses regulated protein stability to alter transcription.",
+        "steps": [
+          "Without pathway input, Axin/APC scaffold a destruction complex involving CK1 and GSK3; phosphorylation promotes β-catenin ubiquitination and degradation.",
+          "Wnt receptor signaling disrupts efficient destruction and allows β-catenin accumulation.",
+          "Nuclear β-catenin cooperates with TCF/LEF transcription factors.",
+          "The β-catenin pool used for adhesion is conceptually distinct from the signaling readout."
+        ],
+        "points": [
+          "Wnt off: Axin/APC/CK1/GSK3 → degradation. Wnt on: stabilized β-catenin → TCF/LEF transcription."
+        ],
+        "cue": "No Wnt, shred β-catenin; Wnt, save it.",
+        "diagram": [
+          "Wnt/Frizzled/LRP",
+          "Reduced destruction",
+          "β-catenin stabilizes",
+          "Nuclear transcription"
+        ],
+        "pages": "19–22"
+      },
+      {
+        "heading": "Planar polarity and calcium-linked signaling",
+        "intro": "A signaling branch can pattern cell orientation without using β-catenin as its endpoint.",
+        "steps": [
+          "Planar cell polarity organizes polarity across the tissue plane and can modify cytoskeletal behavior through Rho-family effectors.",
+          "Other noncanonical Wnt responses include Ca²⁺-linked pathways.",
+          "Extracellular antagonists may act at ligand or co-receptor level.",
+          "Different readouts, such as nuclear β-catenin versus planar orientation, test different branches."
+        ],
+        "points": [
+          "PCP = coordinated planar orientation",
+          "Ca²⁺ branch uses calcium effectors. Branch-specific readouts matter."
+        ],
+        "cue": "Canonical counts β-catenin; PCP points cells.",
+        "diagram": [
+          "Alternative receptor complex",
+          "Noncanonical effectors",
+          "Cytoskeletal orientation or Ca²⁺ response"
+        ],
+        "pages": "23–31"
+      },
+      {
+        "heading": "Wnt timing in cardiogenesis",
+        "intro": "The same pathway can be required early and restrained later.",
+        "steps": [
+          "Canonical signaling can promote early mesodermal induction, while later reduction can favour cardiomyocyte differentiation under many model conditions.",
+          "Stage, dose, cell identity and context alter interpretation.",
+          "Wnt also influences later cardiac patterning and remodeling.",
+          "An adult disease association cannot be read as a direct instruction to give a developmental intervention."
+        ],
+        "points": [
+          "Early Wnt supports mesoderm",
+          "later reduction favours many cardiac protocols. Time- and context-dependent effects."
+        ],
+        "cue": "Wnt on for mesoderm, down for heart fate.",
+        "diagram": [
+          "Early developmental input",
+          "Mesoderm induction",
+          "Signal changes",
+          "Cardiac differentiation"
+        ],
+        "pages": "33–39"
+      }
+    ]
+  },
+  {
+    "topic": "Seminar",
+    "title": "Cardiovascular G-protein signaling seminar",
+    "source": "Graded Seminar/Signal Transduction/Seminar_CVS102_2026.docx",
+    "dates": "4 and 12 March 2026",
+    "sections": [
+      {
+        "heading": "Mechanistic comparison across the five seminar themes",
+        "intro": "A strong oral explanation connects a defined receptor–coupling route to a testable outcome.",
+        "steps": [
+          "Start with receptor subtype and cell context.",
+          "Contrast β/Gs/cAMP/PKA and contractility with Gq/PLC/Ca²⁺/PKC pathways and growth, and Gi/Gβγ effects on excitability.",
+          "Compare β-arrestin recruitment alongside G-protein outputs.",
+          "For vascular topics distinguish endothelial-derived signals from smooth-muscle effectors.",
+          "End with physiological result, dysregulation, and an unresolved question supported by a mechanism."
+        ],
+        "points": [
+          "Receptor + coupling + cascade + cell effect + disease relevance. Separate G-protein and arrestin outputs",
+          "separate endothelium from VSMC."
+        ],
+        "cue": "Name the cell before naming the response.",
+        "diagram": [
+          "Receptor",
+          "Coupling",
+          "Effector",
+          "Cell response",
+          "Disease or therapeutic hypothesis"
+        ]
+      },
+      {
+        "heading": "Evidence and presentation structure",
+        "intro": "A pathway diagram should reflect the evidence behind every causal arrow.",
+        "steps": [
+          "Design a figure that separates measurements from inferred links.",
+          "Use primary literature or a high-quality review with precise attribution.",
+          "Explain normal operation before disease changes and describe a plausible comparison that would resolve an open question.",
+          "The seminar assigns responsibility for verification and disclosure of AI-assisted content to the presenting group."
+        ],
+        "points": [
+          "Cite sources",
+          "verify arrow direction and clinical claims. Distinguish observed data, proposed mechanism and open question."
+        ],
+        "cue": "Every arrow needs a reason.",
+        "diagram": [
+          "Observation",
+          "Hypothesis",
+          "Mechanistic comparison",
+          "Testable question"
+        ]
+      }
+    ]
+  }
+]

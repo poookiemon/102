@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" role="img">
+<title>Dyad calcium moves from an L-type channel to the cleft and activates SR release</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#4678a3"/></marker></defs>
+<rect width="760" height="280" rx="18" fill="#f3f8ff"/>
+<rect x="26" y="24" width="705" height="84" rx="14" fill="#dceefe"/>
+<rect x="26" y="205" width="705" height="51" rx="14" fill="#f6e5d7"/>
+<path d="M29 107h704m-704 98h704" stroke="#416789" stroke-width="4"/>
+<rect x="291" y="91" width="77" height="34" rx="7" fill="#538dc3"/><rect x="424" y="188" width="77" height="34" rx="7" fill="#be744c"/>
+<g fill="none" stroke="#4678a3" stroke-width="3" marker-end="url(#arrow)"><path d="M329 61v81"/><path d="M350 150h82"/><path d="M462 243v-85"/></g>
+<g font-family="system-ui,sans-serif" fill="#172f47" font-size="19">
+<text x="51" y="59">T-tubule lumen</text><text x="378" y="99">CaV1.2</text><text x="51" y="162">Dyadic cleft</text><text x="518" y="195">RyR2 release</text><text x="51" y="240">SR calcium store</text>
+</g></svg>
